@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-04T07:10:06Z",
+  "updatedAt": "2026-12-04T07:34:46.144Z",
   "actions": [
     {
       "changeType": "content_updated",
@@ -2751,6 +2751,63 @@
       ],
       "reviewStatus": "approved",
       "reviewedAt": "2026-11-23T17:08:33.837Z"
+    },
+    {
+      "actionId": "ACT-E6A3950BA644",
+      "entityId": "",
+      "brand": "Mammotion",
+      "country": "德国",
+      "countryCode": "DE",
+      "siteId": "pr-de-chip-mammotion",
+      "channel": "pr",
+      "actionType": "award_or_media",
+      "stage": "not_launch_related",
+      "discoveredAt": "2026-11-23T13:36:09.202Z",
+      "publishDate": "2026-11-23T11:52:00.000Z",
+      "title": "Diese 30 CHIP-Testsieger gibt es zum Black Friday günstiger",
+      "topicTags": [
+        "review",
+        "promotion"
+      ],
+      "summary": "Mammotion 媒体报道（CHIP）：Diese 30 CHIP-Testsieger gibt es zum Black Friday günstiger",
+      "confidence": "review_confirmed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://www.chip.de/deals/schnaeppchen/30-chip-testsieger-black-friday_90201b29-b341-4e70-b841-2f44df244dbb.html"
+      ],
+      "evidenceRefs": [
+        {
+          "listingUrl": "https://www.chip.de/sitemap-articles-index.xml",
+          "articleUrl": "https://www.chip.de/deals/schnaeppchen/30-chip-testsieger-black-friday_90201b29-b341-4e70-b841-2f44df244dbb.html",
+          "capturedAt": "2026-11-23T13:36:09.202Z",
+          "sourceType": "media",
+          "outlet": "CHIP",
+          "countryBasis": "publisher_market",
+          "matchedBrandTerms": [
+            "Mammotion"
+          ],
+          "titleSource": "jsonld.headline",
+          "dateSource": "jsonld.datePublished",
+          "dateCandidates": [
+            {
+              "source": "jsonld.datePublished",
+              "value": "2026-11-23T11:52:00.000Z"
+            },
+            {
+              "source": "meta.published_time",
+              "value": "2026-11-23T12:52:00+01:00"
+            },
+            {
+              "source": "time.datetime",
+              "value": "2026-11-23T11:52:00.000Z"
+            }
+          ],
+          "contentHash": "18bec8cb62fb998d34a230fc68adf6ffc75c17dab07626d52155ae6ba9119bdf",
+          "bodySource": "article"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:34:46.007Z"
     },
     {
       "actionId": "ACT-8D4949DB93F7",

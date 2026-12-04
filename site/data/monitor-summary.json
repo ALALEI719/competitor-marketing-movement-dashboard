@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-04T06:38:12.008Z",
+  "generatedAt": "2026-12-04T07:31:30.268Z",
   "dataMode": "real_sitemap",
   "brand": "all",
   "activeEvents": [
@@ -13,7 +13,7 @@
     "healthySites": 9,
     "pages": 9883,
     "pendingChanges": 48,
-    "productCandidates": 19,
+    "productCandidates": 4,
     "channelSources": 4,
     "healthyChannelSources": 4,
     "channelItems": 120,
@@ -22,7 +22,7 @@
     "prSources": 24,
     "healthyPrSources": 17,
     "prChanges": 122,
-    "pendingPrChanges": 33
+    "pendingPrChanges": 26
   },
   "sites": [
     {
@@ -9474,7 +9474,7 @@
         "eventTags": [],
         "confidence": "medium",
         "confidenceScore": 6,
-        "reviewStatus": "pending",
+        "reviewStatus": "rejected",
         "evidenceRefs": [
           {
             "url": "https://fr.mammotion.com/products/kit-dentretien-du-robot-tondeuse",
@@ -9490,7 +9490,8 @@
               "event": []
             }
           }
-        ]
+        ],
+        "reviewedAt": "2026-12-04T07:31:29.407Z"
       },
       {
         "entityId": "MAM-UNKNOWN-61DF6B4E",
@@ -9511,7 +9512,7 @@
         "eventTags": [],
         "confidence": "medium",
         "confidenceScore": 5,
-        "reviewStatus": "pending",
+        "reviewStatus": "rejected",
         "evidenceRefs": [
           {
             "url": "https://de.mammotion.com/products/mammotion-crossbody-tasche",
@@ -9525,7 +9526,8 @@
               "event": []
             }
           }
-        ]
+        ],
+        "reviewedAt": "2026-12-04T07:31:29.494Z"
       },
       {
         "entityId": "MAM-UNKNOWN-F2BA0554",
@@ -9546,7 +9548,7 @@
         "eventTags": [],
         "confidence": "medium",
         "confidenceScore": 5,
-        "reviewStatus": "pending",
+        "reviewStatus": "rejected",
         "evidenceRefs": [
           {
             "url": "https://de.mammotion.com/products/mammotion-faltbarer-reisebecher",
@@ -9560,7 +9562,8 @@
               "event": []
             }
           }
-        ]
+        ],
+        "reviewedAt": "2026-12-04T07:31:29.546Z"
       },
       {
         "entityId": "MAM-UNKNOWN-E09AB15A",
@@ -9581,7 +9584,7 @@
         "eventTags": [],
         "confidence": "medium",
         "confidenceScore": 5,
-        "reviewStatus": "pending",
+        "reviewStatus": "rejected",
         "evidenceRefs": [
           {
             "url": "https://de.mammotion.com/products/mammotion-reinigungsset-fur-mahroboter",
@@ -9595,7 +9598,8 @@
               "event": []
             }
           }
-        ]
+        ],
+        "reviewedAt": "2026-12-04T07:31:29.596Z"
       },
       {
         "entityId": "MAM-UNKNOWN-3427C8BE",
@@ -9617,7 +9621,7 @@
         "eventTags": [],
         "confidence": "medium",
         "confidenceScore": 6,
-        "reviewStatus": "pending",
+        "reviewStatus": "rejected",
         "evidenceRefs": [
           {
             "url": "https://us.mammotion.com/products/mammotion-mower-care-kit",
@@ -9647,7 +9651,8 @@
               "event": []
             }
           }
-        ]
+        ],
+        "reviewedAt": "2026-12-04T07:31:29.647Z"
       },
       {
         "entityId": "EUF-UNKNOWN-424BBC77",
@@ -9668,7 +9673,7 @@
         "eventTags": [],
         "confidence": "medium",
         "confidenceScore": 5,
-        "reviewStatus": "pending",
+        "reviewStatus": "rejected",
         "evidenceRefs": [
           {
             "url": "https://www.anker.com/de/products/bundle-t210mg11-1-t280b3a2-1-t292c011-1",
@@ -9682,7 +9687,8 @@
               "event": []
             }
           }
-        ]
+        ],
+        "reviewedAt": "2026-12-04T07:31:29.696Z"
       },
       {
         "entityId": "EUF-UNKNOWN-91DE7EE4",
@@ -9703,7 +9709,7 @@
         "eventTags": [],
         "confidence": "medium",
         "confidenceScore": 5,
-        "reviewStatus": "pending",
+        "reviewStatus": "rejected",
         "evidenceRefs": [
           {
             "url": "https://www.anker.com/de/products/bundle-t210mg11-1-t2880ha1-1-t292ga10-1",
@@ -9717,7 +9723,8 @@
               "event": []
             }
           }
-        ]
+        ],
+        "reviewedAt": "2026-12-04T07:31:29.746Z"
       },
       {
         "entityId": "EUF-UNKNOWN-DBCFE690",
@@ -9738,7 +9745,7 @@
         "eventTags": [],
         "confidence": "medium",
         "confidenceScore": 5,
-        "reviewStatus": "pending",
+        "reviewStatus": "rejected",
         "evidenceRefs": [
           {
             "url": "https://www.anker.com/de/products/bundle-t210qg11-1-t280b3a2-1-t292c011-1",
@@ -9752,7 +9759,8 @@
               "event": []
             }
           }
-        ]
+        ],
+        "reviewedAt": "2026-12-04T07:31:29.804Z"
       },
       {
         "entityId": "EUF-UNKNOWN-479E373F",
@@ -9773,7 +9781,7 @@
         "eventTags": [],
         "confidence": "medium",
         "confidenceScore": 5,
-        "reviewStatus": "pending",
+        "reviewStatus": "rejected",
         "evidenceRefs": [
           {
             "url": "https://www.anker.com/de/products/bundle-t210qg11-1-t2880ha1-1-t292ga10-1",
@@ -9787,7 +9795,8 @@
               "event": []
             }
           }
-        ]
+        ],
+        "reviewedAt": "2026-12-04T07:31:29.854Z"
       },
       {
         "entityId": "MAM-UNKNOWN-8FDF4908",
@@ -9808,7 +9817,7 @@
         "eventTags": [],
         "confidence": "medium",
         "confidenceScore": 6,
-        "reviewStatus": "pending",
+        "reviewStatus": "rejected",
         "evidenceRefs": [
           {
             "url": "https://fr.mammotion.com/products/gobelet-de-voyage-pliable",
@@ -9824,7 +9833,8 @@
               "event": []
             }
           }
-        ]
+        ],
+        "reviewedAt": "2026-12-04T07:31:29.908Z"
       },
       {
         "entityId": "MAM-UNKNOWN-166F05AA",
@@ -9845,7 +9855,7 @@
         "eventTags": [],
         "confidence": "medium",
         "confidenceScore": 6,
-        "reviewStatus": "pending",
+        "reviewStatus": "rejected",
         "evidenceRefs": [
           {
             "url": "https://fr.mammotion.com/products/sac-bandouliere",
@@ -9861,7 +9871,8 @@
               "event": []
             }
           }
-        ]
+        ],
+        "reviewedAt": "2026-12-04T07:31:29.975Z"
       },
       {
         "entityId": "MAM-UNKNOWN-89AA0133",
@@ -9882,7 +9893,7 @@
         "eventTags": [],
         "confidence": "medium",
         "confidenceScore": 6,
-        "reviewStatus": "pending",
+        "reviewStatus": "rejected",
         "evidenceRefs": [
           {
             "url": "https://uk.mammotion.com/products/mammotion-collapsible-travel-cup",
@@ -9898,7 +9909,8 @@
               "event": []
             }
           }
-        ]
+        ],
+        "reviewedAt": "2026-12-04T07:31:30.030Z"
       },
       {
         "entityId": "MAM-UNKNOWN-C5A248FA",
@@ -9919,7 +9931,7 @@
         "eventTags": [],
         "confidence": "medium",
         "confidenceScore": 6,
-        "reviewStatus": "pending",
+        "reviewStatus": "rejected",
         "evidenceRefs": [
           {
             "url": "https://uk.mammotion.com/products/mammotion-crossbody-bag",
@@ -9935,7 +9947,8 @@
               "event": []
             }
           }
-        ]
+        ],
+        "reviewedAt": "2026-12-04T07:31:30.085Z"
       },
       {
         "entityId": "MAM-UNKNOWN-5152FB69",
@@ -9956,7 +9969,7 @@
         "eventTags": [],
         "confidence": "medium",
         "confidenceScore": 6,
-        "reviewStatus": "pending",
+        "reviewStatus": "rejected",
         "evidenceRefs": [
           {
             "url": "https://us.mammotion.com/products/collapsible-travel-cup",
@@ -9972,7 +9985,8 @@
               "event": []
             }
           }
-        ]
+        ],
+        "reviewedAt": "2026-12-04T07:31:30.202Z"
       },
       {
         "entityId": "MAM-UNKNOWN-C82E6A26",
@@ -9993,7 +10007,7 @@
         "eventTags": [],
         "confidence": "medium",
         "confidenceScore": 6,
-        "reviewStatus": "pending",
+        "reviewStatus": "rejected",
         "evidenceRefs": [
           {
             "url": "https://us.mammotion.com/products/crossbody-bag",
@@ -10009,7 +10023,8 @@
               "event": []
             }
           }
-        ]
+        ],
+        "reviewedAt": "2026-12-04T07:31:30.268Z"
       },
       {
         "entityId": "MAM-UNKNOWN-5CFF299B",
@@ -18674,7 +18689,7 @@
         "countryCode": "DE",
         "channel": "pr",
         "changeType": "content_updated",
-        "reviewStatus": "pending",
+        "reviewStatus": "rejected",
         "title": "MOVA ViAX 500 Test: Handlicher KI-Mähroboter für Gärten bis 500 m²",
         "sourceUrl": "https://basic-tutorials.de/tests/technik-gadgets/mova-viax-500/",
         "publishDate": "2026-06-10T08:00:42+00:00",
@@ -18838,7 +18853,7 @@
         "countryCode": "DE",
         "channel": "pr",
         "changeType": "content_updated",
-        "reviewStatus": "pending",
+        "reviewStatus": "rejected",
         "title": "Eufy C15 im Test: Toller Mähroboter für Einsteiger",
         "sourceUrl": "https://basic-tutorials.de/tests/technik-gadgets/eufy-c15/",
         "publishDate": "2026-06-27T08:00:06+00:00",
@@ -18966,7 +18981,7 @@
         "countryCode": "DE",
         "channel": "pr",
         "changeType": "content_updated",
-        "reviewStatus": "pending",
+        "reviewStatus": "rejected",
         "title": "Diese 30 CHIP-Testsieger gibt es zum Black Friday günstiger",
         "sourceUrl": "https://www.chip.de/deals/schnaeppchen/30-chip-testsieger-black-friday_90201b29-b341-4e70-b841-2f44df244dbb.html",
         "publishDate": "2026-11-23T11:52:00.000Z",
@@ -19637,7 +19652,7 @@
         "countryCode": "UK",
         "channel": "pr",
         "changeType": "content_updated",
-        "reviewStatus": "pending",
+        "reviewStatus": "rejected",
         "title": "Mammotion unveils its latest LUBA robot mower – and it's coming for those missed edges",
         "sourceUrl": "https://www.t3.com/home-living/garden/mammotion-unveils-its-latest-luba-robot-mower-and-its-coming-for-those-missed-edges",
         "publishDate": "2026-09-03T11:55:00+00:00",
@@ -21579,7 +21594,7 @@
         "countryCode": "DE",
         "channel": "pr",
         "changeType": "new_coverage",
-        "reviewStatus": "pending",
+        "reviewStatus": "approved",
         "title": "Diese 30 CHIP-Testsieger gibt es zum Black Friday günstiger",
         "sourceUrl": "https://www.chip.de/deals/schnaeppchen/30-chip-testsieger-black-friday_90201b29-b341-4e70-b841-2f44df244dbb.html",
         "publishDate": "2026-11-23T11:52:00.000Z",
@@ -21684,7 +21699,7 @@
         "countryCode": "DE",
         "channel": "pr",
         "changeType": "new_coverage",
-        "reviewStatus": "pending",
+        "reviewStatus": "rejected",
         "title": "Diese 30 CHIP-Testsieger gibt es zum Black Friday günstiger",
         "sourceUrl": "https://www.chip.de/deals/schnaeppchen/30-chip-testsieger-black-friday_90201b29-b341-4e70-b841-2f44df244dbb.html",
         "publishDate": "2026-11-23T11:52:00.000Z",
@@ -21784,7 +21799,7 @@
         "countryCode": "DE",
         "channel": "pr",
         "changeType": "new_coverage",
-        "reviewStatus": "pending",
+        "reviewStatus": "rejected",
         "title": "Diese 30 CHIP-Testsieger gibt es zum Black Friday günstiger",
         "sourceUrl": "https://www.chip.de/deals/schnaeppchen/30-chip-testsieger-black-friday_90201b29-b341-4e70-b841-2f44df244dbb.html",
         "publishDate": "2026-11-23T11:52:00.000Z",
