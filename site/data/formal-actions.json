@@ -1,7 +1,194 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-04T07:41:23.673Z",
+  "updatedAt": "2026-12-04T08:02:14.978Z",
   "actions": [
+    {
+      "actionId": "ACT-8A29257EFC6F",
+      "entityId": "",
+      "brand": "Ecovacs",
+      "country": "美国",
+      "countryCode": "US",
+      "siteId": "pr-us-9to5toys-media",
+      "channel": "pr",
+      "actionType": "award_or_media",
+      "stage": "not_launch_related",
+      "discoveredAt": "2026-12-04T07:48:40.109Z",
+      "publishDate": "2026-12-03T17:39:57+00:00",
+      "title": "Automate lawn care with ECOVACS’ A2000 LiDAR Pro robot mower at a new $1,196 low (Reg. $2,000)",
+      "topicTags": [
+        "promotion"
+      ],
+      "summary": "Ecovacs 媒体报道（9to5Toys）：Automate lawn care with ECOVACS’ A2000 LiDAR Pro robot mower at a new $1,196 low (Reg. $2,000)",
+      "confidence": "review_confirmed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://9to5toys.com/2026/12/03/ecovacs-a2000-lidar-pro-robot-mower/"
+      ],
+      "evidenceRefs": [
+        {
+          "bodySource": "nine_to_five_toys_article_v1",
+          "articleUrl": "https://9to5toys.com/2026/12/03/ecovacs-a2000-lidar-pro-robot-mower/",
+          "outlet": "9to5Toys",
+          "countryBasis": "resource_database_US_and_publisher_US_price_context_not_product_availability",
+          "accessBasis": "complete_anonymous_rendered_editorial",
+          "htmlSha256": "aca7667a1d2f0ca30069eb7518bdbd633de591cf04abdd270c7fdcd168036d95",
+          "matchedBrandTerms": [
+            "Ecovacs"
+          ],
+          "excludedComponents": [
+            {
+              "type": "figure",
+              "className": "img-border featured-image",
+              "id": "",
+              "sha256": "edd3045ddac8840391a01c359f1106886b8c0314f9c52dce807bd800c77c1b9f",
+              "textLength": 19
+            },
+            {
+              "type": "div",
+              "className": "wp-block-media-text is-stacked-on-mobile",
+              "id": "",
+              "sha256": "a3598ec38c617c3254628de9559249733bf2375f80275b926aba8e565c426aed",
+              "textLength": 112
+            },
+            {
+              "type": "div",
+              "className": "wp-block-spacer",
+              "id": "",
+              "sha256": "b1f509cbeabbdf98ab277dcae6f2aa8c3efbcdeb6414493baa79753a9669722e",
+              "textLength": 0
+            },
+            {
+              "type": "div",
+              "className": "wp-block-media-text is-stacked-on-mobile",
+              "id": "",
+              "sha256": "8a54b6bff20c14d3e5ecac025fc1cbb2070fd60bc0644e12847d9a7efad578a9",
+              "textLength": 118
+            },
+            {
+              "type": "div",
+              "className": "wp-block-spacer",
+              "id": "",
+              "sha256": "b1f509cbeabbdf98ab277dcae6f2aa8c3efbcdeb6414493baa79753a9669722e",
+              "textLength": 0
+            },
+            {
+              "type": "div",
+              "className": "wp-block-media-text is-stacked-on-mobile",
+              "id": "",
+              "sha256": "7fb838a46115468a6a6a5ca842c2bbac126e8249b62e1b970ca202060f030592",
+              "textLength": 105
+            },
+            {
+              "type": "div",
+              "className": "wp-block-spacer",
+              "id": "",
+              "sha256": "b1f509cbeabbdf98ab277dcae6f2aa8c3efbcdeb6414493baa79753a9669722e",
+              "textLength": 0
+            },
+            {
+              "type": "div",
+              "className": "wp-block-media-text is-stacked-on-mobile",
+              "id": "",
+              "sha256": "096613c2116e428e71366c87d87f1a6c016e473eb255071960004820691718d2",
+              "textLength": 114
+            },
+            {
+              "type": "div",
+              "className": "wp-block-spacer",
+              "id": "",
+              "sha256": "b1f509cbeabbdf98ab277dcae6f2aa8c3efbcdeb6414493baa79753a9669722e",
+              "textLength": 0
+            },
+            {
+              "type": "div",
+              "className": "wp-block-media-text is-stacked-on-mobile",
+              "id": "",
+              "sha256": "b81b72cdc1be7323a0f4662531017752ddbc12749c98cc8d46533f750b713678",
+              "textLength": 116
+            },
+            {
+              "type": "div",
+              "className": "wp-block-spacer",
+              "id": "",
+              "sha256": "b1f509cbeabbdf98ab277dcae6f2aa8c3efbcdeb6414493baa79753a9669722e",
+              "textLength": 0
+            },
+            {
+              "type": "div",
+              "className": "wp-block-media-text is-stacked-on-mobile",
+              "id": "",
+              "sha256": "c63a4021d72678f4f22098315193bc62b3bbd38e19a6eff7ebf3dc7b71da57c8",
+              "textLength": 90
+            },
+            {
+              "type": "div",
+              "className": "wp-block-spacer",
+              "id": "",
+              "sha256": "b1f509cbeabbdf98ab277dcae6f2aa8c3efbcdeb6414493baa79753a9669722e",
+              "textLength": 0
+            },
+            {
+              "type": "div",
+              "className": "wp-block-media-text is-stacked-on-mobile",
+              "id": "",
+              "sha256": "d5054044c05b815299660ef9ffa47d0a3cb9af1e8d1b58644be1d3f75d58182c",
+              "textLength": 82
+            },
+            {
+              "type": "div",
+              "className": "google-preferred-source-badge",
+              "id": "",
+              "sha256": "5ff5d7249fbcb8d0efd8643dfd31767cb10e52b20949384f0d5c7ba5e494116d",
+              "textLength": 0
+            },
+            {
+              "type": "div",
+              "className": "ad-disclaimer-container",
+              "id": "",
+              "sha256": "1066db74c3526bef0090bbf9a9344625e5b67f36d68d4e99568186d6bcf6be9f",
+              "textLength": 114
+            },
+            {
+              "type": "div",
+              "className": "",
+              "id": "after_disclaimer_placement",
+              "sha256": "f93d33d2694a0296da0df6aa71ad49507e037d3f43526d08ac0f75c853f81dbc",
+              "textLength": 350
+            }
+          ],
+          "relatedCardsIncluded": false,
+          "keywordProfile": "competitor_lawn_v1",
+          "keywordProfileHash": "568f616541c4aac9e973c5d4eed3b3642ee4cfd437bad02fdaa0cb158e629d80",
+          "matchedBrands": [
+            {
+              "brand": "Ecovacs",
+              "terms": [
+                "Ecovacs"
+              ]
+            }
+          ],
+          "topicMatches": [
+            "robot lawn mower",
+            "robot mower"
+          ],
+          "contentHash": "6f815a3581b2db1a4bbd174dfa4f075f2a834090d9bb3f629a4064fb59460e93",
+          "listingUrl": "https://9to5toys.com/wp-json/wp/v2/posts",
+          "capturedAt": "2026-12-04T07:48:40.109Z",
+          "sourceType": "media",
+          "dateSource": "jsonld_original_publication",
+          "titleSource": "jsonld_and_rendered_h1",
+          "brandMatch": {
+            "brand": "Ecovacs",
+            "status": "matched",
+            "terms": [
+              "Ecovacs"
+            ]
+          }
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T08:02:14.829Z"
+    },
     {
       "changeType": "content_updated",
       "updatedAt": "2026-11-26T18:17:33-08:00",

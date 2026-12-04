@@ -22,7 +22,7 @@
     "prSources": 24,
     "healthyPrSources": 19,
     "prChanges": 128,
-    "pendingPrChanges": 32
+    "pendingPrChanges": 28
   },
   "sites": [
     {
@@ -17147,7 +17147,7 @@
         "countryCode": "US",
         "channel": "pr",
         "changeType": "new_coverage",
-        "reviewStatus": "pending",
+        "reviewStatus": "approved",
         "title": "Automate lawn care with ECOVACS’ A2000 LiDAR Pro robot mower at a new $1,196 low (Reg. $2,000)",
         "sourceUrl": "https://9to5toys.com/2026/12/03/ecovacs-a2000-lidar-pro-robot-mower/",
         "publishDate": "2026-12-03T17:39:57+00:00",
@@ -17330,7 +17330,7 @@
         "countryCode": "US",
         "channel": "pr",
         "changeType": "new_coverage",
-        "reviewStatus": "pending",
+        "reviewStatus": "rejected",
         "title": "Black Friday Green Deals hub 2026: EVs, power stations, tools, appliances, and more",
         "sourceUrl": "https://9to5toys.com/2026/11/27/thanksgiving-green-deals-hub-2026-evs-power-stations-tools-appliances-and-more/",
         "publishDate": "2026-11-27T21:19:45+00:00",
@@ -17472,7 +17472,7 @@
         "countryCode": "US",
         "channel": "pr",
         "changeType": "new_coverage",
-        "reviewStatus": "pending",
+        "reviewStatus": "rejected",
         "title": "Black Friday Green Deals hub 2026: EVs, power stations, tools, appliances, and more",
         "sourceUrl": "https://9to5toys.com/2026/11/27/thanksgiving-green-deals-hub-2026-evs-power-stations-tools-appliances-and-more/",
         "publishDate": "2026-11-27T21:19:45+00:00",
@@ -17614,7 +17614,7 @@
         "countryCode": "US",
         "channel": "pr",
         "changeType": "new_coverage",
-        "reviewStatus": "pending",
+        "reviewStatus": "rejected",
         "title": "Black Friday Green Deals hub 2026: EVs, power stations, tools, appliances, and more",
         "sourceUrl": "https://9to5toys.com/2026/11/27/thanksgiving-green-deals-hub-2026-evs-power-stations-tools-appliances-and-more/",
         "publishDate": "2026-11-27T21:19:45+00:00",
