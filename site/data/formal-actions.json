@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-04T08:13:22.508Z",
+  "updatedAt": "2026-12-04T08:17:11.589Z",
   "actions": [
     {
       "actionId": "ACT-8A29257EFC6F",
@@ -15722,6 +15722,48 @@
         "actualFinalUrl": null,
         "redirectChain": []
       }
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "3d94fd9e62f97d8d2a499da1ac0c46fa6078e14257e09999f3ddc233da27eb6f",
+        "afterHash": "fb344465ca45b3405b29ed39df260eedb1715c579a5f8b0af8e9d77cdfff6645",
+        "changedFields": [
+          "headings",
+          "cta",
+          "offer",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-52A5F5CEA7FB",
+      "entityId": "",
+      "brand": "Mova",
+      "country": "德国",
+      "countryCode": "",
+      "siteId": "mova-de",
+      "channel": "official_site",
+      "actionType": "page_change",
+      "stage": "not_launch_related",
+      "discoveredAt": "2026-11-17T03:04:55.885Z",
+      "publishDate": "",
+      "title": "德国 MOVA 混合商品集合页增加割草机卡片",
+      "summary": "德国 MOVA 混合商品集合页在 11 月 16 至 17 日完整留存版本间，由四张割草机卡扩为至少七张，新增 MOVA 600、MOVA 600 Kit 与 MOVA 1000/600 组合卡；部分卡片 CTA 从“Jetzt kaufen”改为“Details ansehen”。同名原有割草机价码未见可核对的新调价，页面后来仍保留这些卡片；只记陈列变化，不认首次上市或现时库存。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://de.mova.tech/collections/mahroboter-saugroboter-nass-und-trockensauger"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "mova-de",
+          "url": "https://de.mova.tech/collections/mahroboter-saugroboter-nass-und-trockensauger",
+          "capturedAt": "2026-11-17T06:31:39.998Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T08:17:11.589Z"
     },
     {
       "actionId": "ACT-3C2414189CF0",
