@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-04T07:34:46.144Z",
+  "updatedAt": "2026-12-04T07:41:23.673Z",
   "actions": [
     {
       "changeType": "content_updated",
@@ -6553,6 +6553,126 @@
       ],
       "reviewStatus": "approved",
       "reviewedAt": "2026-11-23T08:40:08.189Z"
+    },
+    {
+      "changeType": "new_page",
+      "actionId": "ACT-DA57E7221577",
+      "entityId": "",
+      "brand": "Mammotion",
+      "country": "法国",
+      "countryCode": "",
+      "siteId": "mammotion-fr",
+      "channel": "official_site",
+      "actionType": "content_publication",
+      "stage": "announcement",
+      "discoveredAt": "2026-11-20T20:36:02.509Z",
+      "publishDate": "",
+      "title": "法国 Mammotion 官网保存 YUKA mini 2 500 商品页",
+      "summary": "法国官网新发现 YUKA mini 2 500 整机商品页，页面标价 599 欧元，参考价 799 欧元，并介绍三摄 AI 和 NetRTK。与同日首页型号价卡是同一产品展示事件；无页面发布日期证据，不称当日首发、重新调价或确认可售库存。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://fr.mammotion.com/products/robot-tondeuse-yuka-mini-2-500"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "mammotion-fr",
+          "url": "https://fr.mammotion.com/products/robot-tondeuse-yuka-mini-2-500",
+          "capturedAt": "2026-11-20T20:36:05.331Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:41:20.896Z"
+    },
+    {
+      "changeType": "new_page",
+      "actionId": "ACT-547CFE73DFB4",
+      "entityId": "",
+      "brand": "Mammotion",
+      "country": "法国",
+      "countryCode": "",
+      "siteId": "mammotion-fr",
+      "channel": "official_site",
+      "actionType": "content_publication",
+      "stage": "announcement",
+      "discoveredAt": "2026-11-20T20:36:02.509Z",
+      "publishDate": "",
+      "title": "法国 Mammotion 官网保存 YUKA mini 2 800 LiDAR 商品页",
+      "summary": "法国官网新发现 YUKA mini 2 800 LiDAR 整机商品页，页面标价 799 欧元，参考价 1099 欧元，并介绍LiDAR 及 AI 视觉。与同日首页型号价卡是同一产品展示事件；无页面发布日期证据，不称当日首发、重新调价或确认可售库存。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://fr.mammotion.com/products/robot-tondeuse-yuka-mini-2-800-lidar"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "mammotion-fr",
+          "url": "https://fr.mammotion.com/products/robot-tondeuse-yuka-mini-2-800-lidar",
+          "capturedAt": "2026-11-20T20:36:06.102Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:41:21.924Z"
+    },
+    {
+      "changeType": "new_page",
+      "actionId": "ACT-1537235F8748",
+      "entityId": "",
+      "brand": "Mammotion",
+      "country": "德国",
+      "countryCode": "",
+      "siteId": "mammotion-de",
+      "channel": "official_site",
+      "actionType": "content_publication",
+      "stage": "announcement",
+      "discoveredAt": "2026-11-20T20:35:54.293Z",
+      "publishDate": "",
+      "title": "德国 Mammotion 官网保存 YUKA mini 2 500 商品页",
+      "summary": "德国官网新发现 YUKA mini 2 500 整机商品页，页面标价 599 欧元，参考价 799 欧元，并介绍三摄 AI 和 NetRTK。与同日首页型号价卡是同一产品展示事件；无页面发布日期证据，不称当日首发、重新调价或确认可售库存。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://de.mammotion.com/products/yuka-mini-2-500-maehroboter"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "mammotion-de",
+          "url": "https://de.mammotion.com/products/yuka-mini-2-500-maehroboter",
+          "capturedAt": "2026-11-20T20:35:56.990Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:41:22.850Z"
+    },
+    {
+      "changeType": "new_page",
+      "actionId": "ACT-1F762E448D64",
+      "entityId": "",
+      "brand": "Mammotion",
+      "country": "德国",
+      "countryCode": "",
+      "siteId": "mammotion-de",
+      "channel": "official_site",
+      "actionType": "content_publication",
+      "stage": "announcement",
+      "discoveredAt": "2026-11-20T20:35:54.293Z",
+      "publishDate": "",
+      "title": "德国 Mammotion 官网保存 YUKA mini 2 800 LiDAR 商品页",
+      "summary": "德国官网新发现 YUKA mini 2 800 LiDAR 整机商品页，页面标价 799 欧元，参考价 1099 欧元，并介绍LiDAR 及 AI 视觉。与同日首页型号价卡是同一产品展示事件；无页面发布日期证据，不称当日首发、重新调价或确认可售库存。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://de.mammotion.com/products/yuka-mini-2-800-lidar-maehroboter"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "mammotion-de",
+          "url": "https://de.mammotion.com/products/yuka-mini-2-800-lidar-maehroboter",
+          "capturedAt": "2026-11-20T20:35:57.593Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:41:23.673Z"
     },
     {
       "actionId": "ACT-0F457065FDF4",

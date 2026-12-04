@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-04T07:34:46.144Z",
+  "updatedAt": "2026-12-04T07:41:23.673Z",
   "events": [
     {
       "eventId": "EVT-CEB65E040DBF",
@@ -53,6 +53,62 @@
       "actionIds": [
         "ACT-7FE3B10E4140",
         "ACT-4F6B663F93B0"
+      ],
+      "actionCount": 2,
+      "confidenceScore": 0,
+      "status": "confirmed"
+    },
+    {
+      "eventId": "EVT-6A3529F533F8",
+      "entityId": "",
+      "actionPeriod": [
+        "2026-11-20"
+      ],
+      "brand": "Mammotion",
+      "title": "Mammotion 营销事件",
+      "eventType": "marketing_movement",
+      "firstSeenAt": "2026-11-20T20:36:02.509Z",
+      "lastSeenAt": "2026-11-20T20:36:02.509Z",
+      "channels": [
+        "official_site"
+      ],
+      "countries": [
+        "法国"
+      ],
+      "stages": [
+        "announcement"
+      ],
+      "actionIds": [
+        "ACT-DA57E7221577",
+        "ACT-547CFE73DFB4"
+      ],
+      "actionCount": 2,
+      "confidenceScore": 0,
+      "status": "confirmed"
+    },
+    {
+      "eventId": "EVT-737E71E31520",
+      "entityId": "",
+      "actionPeriod": [
+        "2026-11-20"
+      ],
+      "brand": "Mammotion",
+      "title": "Mammotion 营销事件",
+      "eventType": "marketing_movement",
+      "firstSeenAt": "2026-11-20T20:35:54.293Z",
+      "lastSeenAt": "2026-11-20T20:35:54.293Z",
+      "channels": [
+        "official_site"
+      ],
+      "countries": [
+        "德国"
+      ],
+      "stages": [
+        "announcement"
+      ],
+      "actionIds": [
+        "ACT-1537235F8748",
+        "ACT-1F762E448D64"
       ],
       "actionCount": 2,
       "confidenceScore": 0,
