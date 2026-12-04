@@ -20,9 +20,9 @@
     "blogChanges": 130,
     "pendingChannelChanges": 6,
     "prSources": 24,
-    "healthyPrSources": 17,
-    "prChanges": 122,
-    "pendingPrChanges": 26
+    "healthyPrSources": 19,
+    "prChanges": 128,
+    "pendingPrChanges": 32
   },
   "sites": [
     {
@@ -16168,7 +16168,7 @@
     ]
   },
   "prMonitoring": {
-    "checkedAt": "2026-12-04T06:39:44.195Z",
+    "checkedAt": "2026-12-04T07:48:40.109Z",
     "sources": [
       {
         "source": {
@@ -16188,12 +16188,12 @@
             "Eufy"
           ]
         },
-        "checkedAt": "2026-12-04T06:39:44.195Z",
+        "checkedAt": "2026-12-04T07:48:40.109Z",
         "status": "ok",
         "baseline": false,
         "itemCount": 6,
-        "discoveredUrlCount": 2589,
-        "pendingArticleCount": 252,
+        "discoveredUrlCount": 2588,
+        "pendingArticleCount": 158,
         "fetchedCount": 100,
         "bulkLastmodIgnored": true,
         "historicalSeedsBootstrapped": [],
@@ -16217,20 +16217,20 @@
         "keywordTransition": {
           "planId": "72bf7df318884e40c14fac712863c5898a9f20f2a530f277c66abb2becdf98d2",
           "articleReads": 100,
-          "bodyBytes": 42954716,
+          "bodyBytes": 46211319,
           "firstBaselines": 94,
-          "addedBrandRecords": 6,
+          "addedBrandRecords": 0,
           "archiveReceipt": {
             "kind": "pr_keyword_baseline_archive_v1",
-            "batchId": "097dabcd-0ba5-4165-8e99-ea933f746aa8",
+            "batchId": "74603592-48b1-4d4f-ba72-582b624d0fd0",
             "sourceId": "pr-de-chip-mammotion",
             "sourceHash": "819aab7ac3dd68dfba0b38423195762c9ef84b978f05fcf48172dbcc6418258e",
             "planId": "72bf7df318884e40c14fac712863c5898a9f20f2a530f277c66abb2becdf98d2",
-            "checkedAt": "2026-12-04T06:39:44.195Z",
-            "indexFile": ".pr-private/keyword-baseline/097dabcd-0ba5-4165-8e99-ea933f746aa8/pr-de-chip-mammotion/index.json",
-            "indexSha256": "096911419bbe453d0f8e46918646afc802d27e4ffeee54fcaa5d09d85801f80f",
+            "checkedAt": "2026-12-04T07:48:40.109Z",
+            "indexFile": ".pr-private/keyword-baseline/74603592-48b1-4d4f-ba72-582b624d0fd0/pr-de-chip-mammotion/index.json",
+            "indexSha256": "6974f50449acbd1ab12f2655cf8456d7f1b7ef7769943a8923164d2fbb042dff",
             "baselineCount": 94,
-            "runtimeHash": "fad7c4b8071de1debab428ab2e43e4e265ce69c2f5b08129a287b8e1066c6fe0"
+            "runtimeHash": "1bff0bdbefb9711e53789d70d3f7f230f5a28685f160e9856bea90b24999dbe5"
           }
         },
         "verifiedRedirects": []
@@ -16253,7 +16253,7 @@
             "Eufy"
           ]
         },
-        "checkedAt": "2026-12-04T06:39:44.195Z",
+        "checkedAt": "2026-12-04T07:48:40.109Z",
         "status": "ok",
         "baseline": false,
         "itemCount": 0,
@@ -16265,20 +16265,20 @@
         "keywordTransition": {
           "planId": "009216e50223200fa1ab7db10e47b6c0817eaf0a146a0a6ed8023b322a68511f",
           "articleReads": 20,
-          "bodyBytes": 9024591,
-          "firstBaselines": 2,
+          "bodyBytes": 9024458,
+          "firstBaselines": 0,
           "addedBrandRecords": 0,
           "archiveReceipt": {
             "kind": "pr_keyword_baseline_archive_v1",
-            "batchId": "add2f61f-603b-40b2-9af9-8464ff24eb04",
+            "batchId": "55cc9f8f-4b08-4cbd-89fe-0bf1b73db113",
             "sourceId": "pr-de-computerbild-news-mammotion",
             "sourceHash": "1d82adb256d622fdd0518ee5ee9a73b0ec5c730df69a92579403d319a52ba29b",
             "planId": "009216e50223200fa1ab7db10e47b6c0817eaf0a146a0a6ed8023b322a68511f",
-            "checkedAt": "2026-12-04T06:39:44.195Z",
-            "indexFile": ".pr-private/keyword-baseline/add2f61f-603b-40b2-9af9-8464ff24eb04/pr-de-computerbild-news-mammotion/index.json",
-            "indexSha256": "a76023df9c7c97024f9d2233b5d1687684619c2e9dcb110dd06c61b43798c659",
-            "baselineCount": 2,
-            "runtimeHash": "fad7c4b8071de1debab428ab2e43e4e265ce69c2f5b08129a287b8e1066c6fe0"
+            "checkedAt": "2026-12-04T07:48:40.109Z",
+            "indexFile": ".pr-private/keyword-baseline/55cc9f8f-4b08-4cbd-89fe-0bf1b73db113/pr-de-computerbild-news-mammotion/index.json",
+            "indexSha256": "c92ed5af8ba3b87537b7f0c19e812a76d04d29334ec021afa8e8b8eb387f30d8",
+            "baselineCount": 0,
+            "runtimeHash": "1bff0bdbefb9711e53789d70d3f7f230f5a28685f160e9856bea90b24999dbe5"
           }
         },
         "verifiedRedirects": []
@@ -16301,7 +16301,7 @@
             "Eufy"
           ]
         },
-        "checkedAt": "2026-12-04T06:39:44.195Z",
+        "checkedAt": "2026-12-04T07:48:40.109Z",
         "status": "ok",
         "baseline": false,
         "itemCount": 0,
@@ -16313,20 +16313,20 @@
         "keywordTransition": {
           "planId": "33737d7bcdc6dca1cd86b20bc19acaf1f3bdb01e4a76b26082dd4ce9d589081a",
           "articleReads": 16,
-          "bodyBytes": 5448698,
-          "firstBaselines": 10,
+          "bodyBytes": 5447261,
+          "firstBaselines": 1,
           "addedBrandRecords": 0,
           "archiveReceipt": {
             "kind": "pr_keyword_baseline_archive_v1",
-            "batchId": "5633f1b9-7484-400b-b26d-b459e02e77ac",
+            "batchId": "48339d45-d8dc-4a76-af2d-b6cac74b7141",
             "sourceId": "pr-de-computerbild-reviews-mammotion",
             "sourceHash": "98b2bbe1402a19e9edfa714f82bf5cd87142df1856fdb4c662bcefd84f082165",
             "planId": "33737d7bcdc6dca1cd86b20bc19acaf1f3bdb01e4a76b26082dd4ce9d589081a",
-            "checkedAt": "2026-12-04T06:39:44.195Z",
-            "indexFile": ".pr-private/keyword-baseline/5633f1b9-7484-400b-b26d-b459e02e77ac/pr-de-computerbild-reviews-mammotion/index.json",
-            "indexSha256": "16a729465ba729e33baa87b23032dde97e00c705289193f7a60b16e891455ba0",
-            "baselineCount": 10,
-            "runtimeHash": "fad7c4b8071de1debab428ab2e43e4e265ce69c2f5b08129a287b8e1066c6fe0"
+            "checkedAt": "2026-12-04T07:48:40.109Z",
+            "indexFile": ".pr-private/keyword-baseline/48339d45-d8dc-4a76-af2d-b6cac74b7141/pr-de-computerbild-reviews-mammotion/index.json",
+            "indexSha256": "b2af5d96add85a3e497392dcc6ec0be1c909c69d3ac4b3efa97d46ea6aa8ca55",
+            "baselineCount": 1,
+            "runtimeHash": "1bff0bdbefb9711e53789d70d3f7f230f5a28685f160e9856bea90b24999dbe5"
           }
         },
         "verifiedRedirects": []
@@ -16342,13 +16342,13 @@
           "channel": "pr",
           "url": "https://www.popularmechanics.com/en/sitemaps/content.2017-10-10T18:24:12.xml.gz"
         },
-        "checkedAt": "2026-12-04T06:39:44.195Z",
+        "checkedAt": "2026-12-04T07:48:40.109Z",
         "status": "ok",
         "baseline": false,
         "itemCount": 2,
         "discoveredUrlCount": 349,
         "pendingArticleCount": 0,
-        "fetchedCount": 6,
+        "fetchedCount": 2,
         "bulkLastmodIgnored": false,
         "historicalSeedsBootstrapped": [],
         "verifiedRedirects": []
@@ -16364,13 +16364,13 @@
           "channel": "pr",
           "url": "https://www.t3.com/sitemap.xml"
         },
-        "checkedAt": "2026-12-04T06:39:44.195Z",
+        "checkedAt": "2026-12-04T07:48:40.109Z",
         "status": "ok",
         "baseline": false,
         "itemCount": 2,
         "discoveredUrlCount": 3,
         "pendingArticleCount": 0,
-        "fetchedCount": 3,
+        "fetchedCount": 2,
         "bulkLastmodIgnored": false,
         "historicalSeedsBootstrapped": [],
         "verifiedRedirects": []
@@ -16393,32 +16393,32 @@
             "Eufy"
           ]
         },
-        "checkedAt": "2026-12-04T06:39:44.195Z",
+        "checkedAt": "2026-12-04T07:48:40.109Z",
         "status": "ok",
         "baseline": false,
         "itemCount": 2,
         "discoveredUrlCount": 8,
         "pendingArticleCount": 0,
-        "fetchedCount": 3,
+        "fetchedCount": 2,
         "bulkLastmodIgnored": false,
         "historicalSeedsBootstrapped": [],
         "keywordTransition": {
           "planId": "9c24cf9dc71ab42ed44a20f4bfc9a8439f75637f1dd3c21fb06050bf0d2434d0",
-          "articleReads": 3,
-          "bodyBytes": 6251167,
-          "firstBaselines": 1,
-          "addedBrandRecords": 2,
+          "articleReads": 2,
+          "bodyBytes": 4204018,
+          "firstBaselines": 0,
+          "addedBrandRecords": 0,
           "archiveReceipt": {
             "kind": "pr_keyword_baseline_archive_v1",
-            "batchId": "580d2000-0b0e-4ce4-9899-0bc0d3370e9b",
+            "batchId": "b1fb8b94-3a3a-4a42-b796-1be942d6802d",
             "sourceId": "pr-us-tomsguide-mammotion",
             "sourceHash": "a4bc222a891cfda214479a11aeb92952c1513aef37f2bd32764bbdd7ec2d942f",
             "planId": "9c24cf9dc71ab42ed44a20f4bfc9a8439f75637f1dd3c21fb06050bf0d2434d0",
-            "checkedAt": "2026-12-04T06:39:44.195Z",
-            "indexFile": ".pr-private/keyword-baseline/580d2000-0b0e-4ce4-9899-0bc0d3370e9b/pr-us-tomsguide-mammotion/index.json",
-            "indexSha256": "0d280c6764b9f46c9951e05783f46ce232c76bd2593b444417454fa4b927982a",
-            "baselineCount": 1,
-            "runtimeHash": "fad7c4b8071de1debab428ab2e43e4e265ce69c2f5b08129a287b8e1066c6fe0"
+            "checkedAt": "2026-12-04T07:48:40.109Z",
+            "indexFile": ".pr-private/keyword-baseline/b1fb8b94-3a3a-4a42-b796-1be942d6802d/pr-us-tomsguide-mammotion/index.json",
+            "indexSha256": "ceeacba2cddbc9034a435ac5024236f16951fa7c12cfc667846a3a588c1e87ae",
+            "baselineCount": 0,
+            "runtimeHash": "1bff0bdbefb9711e53789d70d3f7f230f5a28685f160e9856bea90b24999dbe5"
           }
         },
         "verifiedRedirects": []
@@ -16441,33 +16441,33 @@
             "Eufy"
           ]
         },
-        "checkedAt": "2026-12-04T06:39:44.195Z",
+        "checkedAt": "2026-12-04T07:48:40.109Z",
         "status": "ok",
         "baseline": false,
         "itemCount": 2,
         "discoveredUrlCount": 77,
         "pendingArticleCount": 0,
-        "fetchedCount": 17,
+        "fetchedCount": 2,
         "bulkLastmodIgnored": false,
         "historicalSeedsBootstrapped": [],
         "discoveryScopesBootstrapped": [],
         "keywordTransition": {
           "planId": "530caf3cd63f55729ab57ac12d7e549a8ea366bd23d6b90f74db1787247706c9",
-          "articleReads": 17,
-          "bodyBytes": 36006316,
-          "firstBaselines": 15,
-          "addedBrandRecords": 1,
+          "articleReads": 2,
+          "bodyBytes": 4161593,
+          "firstBaselines": 0,
+          "addedBrandRecords": 0,
           "archiveReceipt": {
             "kind": "pr_keyword_baseline_archive_v1",
-            "batchId": "79baf95c-3245-40cc-9809-db8b5499af26",
+            "batchId": "82260894-21f7-4a0c-b5f2-44bed6d35be2",
             "sourceId": "pr-uk-techradar-mammotion",
             "sourceHash": "495378caec3d536319c39f95da1a213c853bad2c51053aa0994b328bc875309f",
             "planId": "530caf3cd63f55729ab57ac12d7e549a8ea366bd23d6b90f74db1787247706c9",
-            "checkedAt": "2026-12-04T06:39:44.195Z",
-            "indexFile": ".pr-private/keyword-baseline/79baf95c-3245-40cc-9809-db8b5499af26/pr-uk-techradar-mammotion/index.json",
-            "indexSha256": "b4a770d922109a29c6742989c323485908656c25a233cce7a753bf79b3302c73",
-            "baselineCount": 15,
-            "runtimeHash": "fad7c4b8071de1debab428ab2e43e4e265ce69c2f5b08129a287b8e1066c6fe0"
+            "checkedAt": "2026-12-04T07:48:40.109Z",
+            "indexFile": ".pr-private/keyword-baseline/82260894-21f7-4a0c-b5f2-44bed6d35be2/pr-uk-techradar-mammotion/index.json",
+            "indexSha256": "221a7206efa9cede2fcdaafb567620a38df9a786bd91de247d966be72a6473c2",
+            "baselineCount": 0,
+            "runtimeHash": "1bff0bdbefb9711e53789d70d3f7f230f5a28685f160e9856bea90b24999dbe5"
           }
         },
         "verifiedRedirects": []
@@ -16483,7 +16483,7 @@
           "channel": "pr",
           "url": "https://www.radins.com/sitemap.xml"
         },
-        "checkedAt": "2026-12-04T06:39:44.195Z",
+        "checkedAt": "2026-12-04T07:48:40.109Z",
         "status": "ok",
         "baseline": false,
         "itemCount": 1,
@@ -16505,7 +16505,7 @@
           "channel": "pr",
           "url": "https://www.20minutes.fr/guide-achat/guide-jardinage/"
         },
-        "checkedAt": "2026-12-04T06:39:44.195Z",
+        "checkedAt": "2026-12-04T07:48:40.109Z",
         "status": "ok",
         "baseline": false,
         "itemCount": 1,
@@ -16522,10 +16522,37 @@
           "sourceType": "media",
           "outlet": "Appgefahren.de",
           "brand": "多竞品",
+          "brands": [
+            "Mammotion",
+            "Mova",
+            "Dreame",
+            "Ecovacs",
+            "Eufy"
+          ],
           "country": "德国",
           "countryCode": "DE",
           "channel": "pr",
-          "url": "https://www.appgefahren.de/wp-json/wp/v2/posts",
+          "url": "https://www.appgefahren.de/wp-json/wp/v2/posts"
+        },
+        "checkedAt": "2026-12-04T07:48:40.109Z",
+        "status": "error",
+        "error": "PR metadata is not public JSON",
+        "requestUrl": "https://www.appgefahren.de/wp-json/wp/v2/posts",
+        "httpStatus": 200,
+        "redirectTarget": null,
+        "failurePhase": "headers",
+        "itemCount": 1
+      },
+      {
+        "source": {
+          "id": "pr-de-homeandsmart-mammotion",
+          "sourceType": "media",
+          "outlet": "Home and Smart",
+          "brand": "多竞品",
+          "country": "德国",
+          "countryCode": "DE",
+          "channel": "pr",
+          "url": "https://www.homeandsmart.de/sitemap_index.xml",
           "brands": [
             "Mammotion",
             "Mova",
@@ -16534,99 +16561,46 @@
             "Eufy"
           ]
         },
-        "checkedAt": "2026-12-04T06:39:44.195Z",
+        "checkedAt": "2026-12-04T07:48:40.109Z",
         "status": "ok",
         "baseline": false,
-        "itemCount": 1,
-        "discoveredUrlCount": 300,
-        "pendingArticleCount": 0,
-        "fetchedCount": 86,
-        "bulkLastmodIgnored": false,
+        "itemCount": 5,
+        "discoveredUrlCount": 1322,
+        "pendingArticleCount": 627,
+        "fetchedCount": 100,
+        "bulkLastmodIgnored": true,
         "historicalSeedsBootstrapped": [],
-        "metadataDiscovery": {
-          "version": "appgefahren_public_posts_v1",
-          "feedUrl": "https://www.appgefahren.de/wp-json/wp/v2/posts",
-          "initializedAt": "2026-11-09T12:04:15.138Z",
-          "snapshotAt": "2026-12-04T06:39:44.195Z",
-          "pages": 3,
-          "publishedWindowOldest": "2026-11-08T08:00:45.000Z",
-          "publishedWindowNewest": "2026-12-04T06:28:50Z",
-          "historicalMemberships": [],
-          "protectedPosts": [],
-          "legacySitemapBridge": {
-            "previousStateSemanticSha256": "1e97d9d6e973fa11d115b7c6a49e7982ca4ad417ce94fd6b0a5836b72b06eadc",
-            "previousCheckedAt": "2026-10-26T09:19:50.355Z",
-            "retainedSeenUrls": 1709,
-            "olderUrlsSilentlyBootstrapped": 0
-          },
-          "pagesRead": [
-            {
-              "url": "https://www.appgefahren.de/wp-json/wp/v2/posts?per_page=100&page=1&_fields=id%2Clink%2Cdate_gmt%2Cmodified_gmt%2Cstatus%2Ctype%2Ccontent.protected&orderby=date&order=desc",
-              "items": 100,
-              "responseSha256": "11a01293a08e2debd640163cc56cc7fb722d0a11df04249d62e38298105f1e0e",
-              "responseBytes": 26252
-            },
-            {
-              "url": "https://www.appgefahren.de/wp-json/wp/v2/posts?per_page=100&page=2&_fields=id%2Clink%2Cdate_gmt%2Cmodified_gmt%2Cstatus%2Ctype%2Ccontent.protected&orderby=date&order=desc",
-              "items": 100,
-              "responseSha256": "35bbaa64b70449de4ba91ddb2c38f81b687ec1e9a507b72660cc32d47ec03ae2",
-              "responseBytes": 26198
-            },
-            {
-              "url": "https://www.appgefahren.de/wp-json/wp/v2/posts?per_page=100&page=3&_fields=id%2Clink%2Cdate_gmt%2Cmodified_gmt%2Cstatus%2Ctype%2Ccontent.protected&orderby=date&order=desc",
-              "items": 100,
-              "responseSha256": "cc26a48ddf874d5abc033e02e91e7471f3972cb6ec931ae27d82bcbdffdca08d",
-              "responseBytes": 25949
-            }
-          ],
-          "scopeBaselineUrlCount": 0
-        },
         "keywordTransition": {
-          "planId": "28819460ead6595fd05be7b12f1512c9b59353f0421f9c352cac0de57574b9de",
-          "articleReads": 86,
-          "bodyBytes": 53581180,
-          "firstBaselines": 80,
-          "addedBrandRecords": 0,
+          "planId": "af7c2badc63c725173b6be855e79d3df4c5e48ec4087f1941cae524be4ceeda3",
+          "articleReads": 100,
+          "bodyBytes": 26963258,
+          "firstBaselines": 95,
+          "addedBrandRecords": 1,
           "archiveReceipt": {
             "kind": "pr_keyword_baseline_archive_v1",
-            "batchId": "33c478ec-0575-4fde-9a2d-7e9b5e7198b7",
-            "sourceId": "pr-de-appgefahren-mammotion",
-            "sourceHash": "4ede1dfa0c52af4339bc1723e9bf8e05bde2467a23387b4edef8a539110ec2dc",
-            "planId": "28819460ead6595fd05be7b12f1512c9b59353f0421f9c352cac0de57574b9de",
-            "checkedAt": "2026-12-04T06:39:44.195Z",
-            "indexFile": ".pr-private/keyword-baseline/33c478ec-0575-4fde-9a2d-7e9b5e7198b7/pr-de-appgefahren-mammotion/index.json",
-            "indexSha256": "025e2d2ea44c81afd4e253c782ba2dd005babce509b28bc2664257212747d856",
-            "baselineCount": 80,
-            "runtimeHash": "fad7c4b8071de1debab428ab2e43e4e265ce69c2f5b08129a287b8e1066c6fe0"
+            "batchId": "96cca9df-b20e-477c-a323-b0fb288e333b",
+            "sourceId": "pr-de-homeandsmart-mammotion",
+            "sourceHash": "f77cd1645307e9b3c1c147146d65220030b0bb737b21eabf88c04cae02adce5f",
+            "planId": "af7c2badc63c725173b6be855e79d3df4c5e48ec4087f1941cae524be4ceeda3",
+            "checkedAt": "2026-12-04T07:48:40.109Z",
+            "indexFile": ".pr-private/keyword-baseline/96cca9df-b20e-477c-a323-b0fb288e333b/pr-de-homeandsmart-mammotion/index.json",
+            "indexSha256": "1a1e12625b9ca7343b59435eaac78faeb103022edd103bd6f6abbfd8e25de631",
+            "baselineCount": 95,
+            "runtimeHash": "1bff0bdbefb9711e53789d70d3f7f230f5a28685f160e9856bea90b24999dbe5"
           }
         },
-        "verifiedRedirects": []
-      },
-      {
-        "source": {
-          "id": "pr-de-homeandsmart-mammotion",
-          "sourceType": "media",
-          "outlet": "Home and Smart",
-          "brand": "多竞品",
-          "brands": [
-            "Mammotion",
-            "Mova",
-            "Dreame",
-            "Ecovacs",
-            "Eufy"
-          ],
-          "country": "德国",
-          "countryCode": "DE",
-          "channel": "pr",
-          "url": "https://www.homeandsmart.de/sitemap_index.xml"
-        },
-        "checkedAt": "2026-12-04T06:39:44.195Z",
-        "status": "error",
-        "error": "Unverified, chained or out-of-scope private article alias",
-        "requestUrl": "",
-        "httpStatus": null,
-        "redirectTarget": null,
-        "itemCount": 4
+        "verifiedRedirects": [
+          {
+            "from": "https://www.homeandsmart.de/dreame-maehroboter-black-friday-deal-a1-pro-a2-019014",
+            "to": "https://www.homeandsmart.de/dreame-a1-pro-oder-a2-1200-cyber-monday-deal-0005-019014",
+            "httpStatus": 301
+          },
+          {
+            "from": "https://www.homeandsmart.de/maehroboter-garage-roboter-ladestation-schuetzen-0032-973608",
+            "to": "https://www.homeandsmart.de/maehroboter-garage-kaufen-worauf-achten-0032-973608",
+            "httpStatus": 301
+          }
+        ]
       },
       {
         "source": {
@@ -16639,13 +16613,13 @@
           "channel": "pr",
           "url": "https://www.idealhome.co.uk/sitemap.xml"
         },
-        "checkedAt": "2026-12-04T06:39:44.195Z",
+        "checkedAt": "2026-12-04T07:48:40.109Z",
         "status": "ok",
         "baseline": false,
         "itemCount": 1,
-        "discoveredUrlCount": 49,
+        "discoveredUrlCount": 50,
         "pendingArticleCount": 0,
-        "fetchedCount": 11,
+        "fetchedCount": 2,
         "bulkLastmodIgnored": false,
         "historicalSeedsBootstrapped": [],
         "verifiedRedirects": []
@@ -16668,32 +16642,32 @@
             "Eufy"
           ]
         },
-        "checkedAt": "2026-12-04T06:39:44.195Z",
+        "checkedAt": "2026-12-04T07:48:40.109Z",
         "status": "ok",
         "baseline": false,
         "itemCount": 5,
-        "discoveredUrlCount": 1509,
+        "discoveredUrlCount": 1512,
         "pendingArticleCount": 0,
-        "fetchedCount": 43,
+        "fetchedCount": 8,
         "bulkLastmodIgnored": false,
         "historicalSeedsBootstrapped": [],
         "keywordTransition": {
           "planId": "1be82a8b03408dadd4670f78d2c904461b422090f6ebb7c45c3035955fc20d1f",
-          "articleReads": 43,
-          "bodyBytes": 13380806,
-          "firstBaselines": 38,
-          "addedBrandRecords": 3,
+          "articleReads": 8,
+          "bodyBytes": 2511373,
+          "firstBaselines": 3,
+          "addedBrandRecords": 0,
           "archiveReceipt": {
             "kind": "pr_keyword_baseline_archive_v1",
-            "batchId": "1d5f1399-ffb4-48f2-8d66-2b7b50e12f8e",
+            "batchId": "b9de430b-c5cf-44b2-a822-617df399fdfa",
             "sourceId": "pr-de-basic-tutorials-mammotion",
             "sourceHash": "542c0275bc9bdf0300b15c57910c8b6e549203a5547b7226fdc30f511b1e6f64",
             "planId": "1be82a8b03408dadd4670f78d2c904461b422090f6ebb7c45c3035955fc20d1f",
-            "checkedAt": "2026-12-04T06:39:44.195Z",
-            "indexFile": ".pr-private/keyword-baseline/1d5f1399-ffb4-48f2-8d66-2b7b50e12f8e/pr-de-basic-tutorials-mammotion/index.json",
-            "indexSha256": "66efa26f362db06c69cf24121cc33abc31a241e7b35f5c86748658e181e8281f",
-            "baselineCount": 38,
-            "runtimeHash": "fad7c4b8071de1debab428ab2e43e4e265ce69c2f5b08129a287b8e1066c6fe0"
+            "checkedAt": "2026-12-04T07:48:40.109Z",
+            "indexFile": ".pr-private/keyword-baseline/b9de430b-c5cf-44b2-a822-617df399fdfa/pr-de-basic-tutorials-mammotion/index.json",
+            "indexSha256": "0e45143c3f0392fbe9864f34c6bec3811c74f997a8681555f03ff6a483416139",
+            "baselineCount": 3,
+            "runtimeHash": "1bff0bdbefb9711e53789d70d3f7f230f5a28685f160e9856bea90b24999dbe5"
           }
         },
         "verifiedRedirects": []
@@ -16709,14 +16683,14 @@
           "channel": "pr",
           "url": "https://stadt-bremerhaven.de/wp-sitemap.xml"
         },
-        "checkedAt": "2026-12-04T06:39:44.195Z",
+        "checkedAt": "2026-12-04T07:48:40.109Z",
         "status": "ok",
         "baseline": false,
         "itemCount": 2,
-        "discoveredUrlCount": 2482,
-        "pendingArticleCount": 157,
+        "discoveredUrlCount": 2484,
+        "pendingArticleCount": 61,
         "fetchedCount": 100,
-        "bulkLastmodIgnored": true,
+        "bulkLastmodIgnored": false,
         "historicalSeedsBootstrapped": [],
         "verifiedRedirects": []
       },
@@ -16731,13 +16705,13 @@
           "channel": "pr",
           "url": "https://www.ifun.de/sitemap.xml"
         },
-        "checkedAt": "2026-12-04T06:39:44.195Z",
+        "checkedAt": "2026-12-04T07:48:40.109Z",
         "status": "ok",
         "baseline": false,
         "itemCount": 1,
         "discoveredUrlCount": 1998,
         "pendingArticleCount": 0,
-        "fetchedCount": 61,
+        "fetchedCount": 2,
         "bulkLastmodIgnored": false,
         "historicalSeedsBootstrapped": [],
         "verifiedRedirects": []
@@ -16753,13 +16727,13 @@
           "channel": "pr",
           "url": "https://www.homesandgardens.com/uk/sitemap.xml"
         },
-        "checkedAt": "2026-12-04T06:39:44.195Z",
+        "checkedAt": "2026-12-04T07:48:40.109Z",
         "status": "ok",
         "baseline": false,
         "itemCount": 1,
         "discoveredUrlCount": 100,
         "pendingArticleCount": 0,
-        "fetchedCount": 28,
+        "fetchedCount": 1,
         "bulkLastmodIgnored": false,
         "historicalSeedsBootstrapped": [],
         "verifiedRedirects": []
@@ -16782,7 +16756,7 @@
           "channel": "pr",
           "url": "https://www.androidcentral.com/sitemap.xml"
         },
-        "checkedAt": "2026-12-04T06:39:44.195Z",
+        "checkedAt": "2026-12-04T07:48:40.109Z",
         "status": "error",
         "error": "Android Central article identity, edition or editorial mismatch: metadata",
         "requestUrl": "",
@@ -16808,7 +16782,7 @@
           "channel": "pr",
           "url": "https://www.capital.fr/sitemap/articles.xml"
         },
-        "checkedAt": "2026-12-04T06:39:44.195Z",
+        "checkedAt": "2026-12-04T07:48:40.109Z",
         "status": "error",
         "error": "Capital visible and structured full editorial bodies disagree",
         "requestUrl": "",
@@ -16834,7 +16808,7 @@
           "channel": "pr",
           "url": "https://www.mein-schoener-garten.de/article/sitemap.xml"
         },
-        "checkedAt": "2026-12-04T06:39:44.195Z",
+        "checkedAt": "2026-12-04T07:48:40.109Z",
         "status": "error",
         "error": "Garten related-plant teaser has unverified content",
         "requestUrl": "",
@@ -16860,13 +16834,13 @@
           "channel": "pr",
           "url": "https://turfbusiness.co.uk/wp-sitemap.xml"
         },
-        "checkedAt": "2026-12-04T06:39:44.195Z",
+        "checkedAt": "2026-12-04T07:48:40.109Z",
         "status": "ok",
         "baseline": false,
         "itemCount": 0,
         "discoveredUrlCount": 2649,
         "pendingArticleCount": 0,
-        "fetchedCount": 18,
+        "fetchedCount": 0,
         "bulkLastmodIgnored": false,
         "historicalSeedsBootstrapped": [],
         "discoveryCheckpoint": {
@@ -16901,13 +16875,62 @@
           "channel": "pr",
           "url": "https://9to5toys.com/wp-json/wp/v2/posts"
         },
-        "checkedAt": "2026-12-04T06:39:44.195Z",
-        "status": "error",
-        "error": "9to5Toys unverified post component",
-        "requestUrl": "",
-        "httpStatus": null,
-        "redirectTarget": null,
-        "itemCount": 4
+        "checkedAt": "2026-12-04T07:48:40.109Z",
+        "status": "ok",
+        "baseline": false,
+        "itemCount": 6,
+        "discoveredUrlCount": 3,
+        "pendingArticleCount": 0,
+        "fetchedCount": 6,
+        "bulkLastmodIgnored": false,
+        "historicalSeedsBootstrapped": [],
+        "metadataDiscovery": {
+          "version": "nine_to_five_toys_public_posts_v1",
+          "feedUrl": "https://9to5toys.com/wp-json/wp/v2/posts",
+          "snapshotAt": "2026-12-04T07:48:40.109Z",
+          "windowAfter": "2026-11-24T10:04:29",
+          "pages": 5,
+          "publicationOldest": "2026-11-24T18:12:07.000Z",
+          "totalPosts": 469,
+          "screenedPosts": 469,
+          "screenedMatches": 3,
+          "crossNetworkPosts": [],
+          "historicalMemberships": [],
+          "pagesRead": [
+            {
+              "url": "https://9to5toys.com/wp-json/wp/v2/posts?after=2026-11-24T10%3A04%3A29&per_page=100&page=1&orderby=date&order=desc&_fields=id%2Clink%2Cdate_gmt%2Cmodified_gmt%2Cstatus%2Ctype%2Ctitle.rendered%2Ccontent.rendered%2Ccontent.protected",
+              "items": 100,
+              "responseSha256": "d2db74212024faa9fb7be73365f4881f36962626a72bb7bb07040c17debf23b5",
+              "responseBytes": 876035
+            },
+            {
+              "url": "https://9to5toys.com/wp-json/wp/v2/posts?after=2026-11-24T10%3A04%3A29&per_page=100&page=2&orderby=date&order=desc&_fields=id%2Clink%2Cdate_gmt%2Cmodified_gmt%2Cstatus%2Ctype%2Ctitle.rendered%2Ccontent.rendered%2Ccontent.protected",
+              "items": 100,
+              "responseSha256": "03d685ce9baa215177691b7bd7148a90f6c633e78f0884e00e10d7245f53dba8",
+              "responseBytes": 1741535
+            },
+            {
+              "url": "https://9to5toys.com/wp-json/wp/v2/posts?after=2026-11-24T10%3A04%3A29&per_page=100&page=3&orderby=date&order=desc&_fields=id%2Clink%2Cdate_gmt%2Cmodified_gmt%2Cstatus%2Ctype%2Ctitle.rendered%2Ccontent.rendered%2Ccontent.protected",
+              "items": 100,
+              "responseSha256": "966e018946bf38f759f9ac5f0338aaf300153ef3be720c44e55437107b323cdb",
+              "responseBytes": 2355740
+            },
+            {
+              "url": "https://9to5toys.com/wp-json/wp/v2/posts?after=2026-11-24T10%3A04%3A29&per_page=100&page=4&orderby=date&order=desc&_fields=id%2Clink%2Cdate_gmt%2Cmodified_gmt%2Cstatus%2Ctype%2Ctitle.rendered%2Ccontent.rendered%2Ccontent.protected",
+              "items": 100,
+              "responseSha256": "2e8e6877fbc8e552d0afcffee476600ede73080cd81c30cc469f3d1dbda2a7c5",
+              "responseBytes": 1620378
+            },
+            {
+              "url": "https://9to5toys.com/wp-json/wp/v2/posts?after=2026-11-24T10%3A04%3A29&per_page=100&page=5&orderby=date&order=desc&_fields=id%2Clink%2Cdate_gmt%2Cmodified_gmt%2Cstatus%2Ctype%2Ctitle.rendered%2Ccontent.rendered%2Ccontent.protected",
+              "items": 69,
+              "responseSha256": "933a7653c99fad6929d95d07149bfe87caacb48b0328aade54ef13949984e049",
+              "responseBytes": 860034
+            }
+          ],
+          "scopeBaselineUrlCount": 0
+        },
+        "verifiedRedirects": []
       },
       {
         "source": {
@@ -16927,13 +16950,13 @@
           "channel": "pr",
           "url": "https://www.abavala.com/sitemap_index.xml"
         },
-        "checkedAt": "2026-12-04T06:39:44.195Z",
+        "checkedAt": "2026-12-04T07:48:40.109Z",
         "status": "ok",
         "baseline": false,
         "itemCount": 1,
         "discoveredUrlCount": 1699,
         "pendingArticleCount": 0,
-        "fetchedCount": 4,
+        "fetchedCount": 1,
         "bulkLastmodIgnored": false,
         "historicalSeedsBootstrapped": [],
         "verifiedRedirects": []
@@ -16956,7 +16979,7 @@
           "channel": "pr",
           "url": "https://turfmatters.co.uk/sitemap.xml"
         },
-        "checkedAt": "2026-12-04T06:39:44.195Z",
+        "checkedAt": "2026-12-04T07:48:40.109Z",
         "status": "error",
         "error": "Turf Matters editorial component changed",
         "requestUrl": "",
@@ -16982,17 +17005,747 @@
           "channel": "pr",
           "url": "https://turfpro.co.uk/sitemap_index.xml"
         },
-        "checkedAt": "2026-12-04T06:39:44.195Z",
-        "status": "error",
-        "error": "PR HTTP 504",
-        "requestUrl": "https://turfpro.co.uk/planning-for-winter-weather-fronts/",
-        "httpStatus": 504,
-        "redirectTarget": null,
-        "failurePhase": "headers",
-        "itemCount": 2
+        "checkedAt": "2026-12-04T07:48:40.109Z",
+        "status": "ok",
+        "baseline": false,
+        "itemCount": 2,
+        "discoveredUrlCount": 1427,
+        "pendingArticleCount": 0,
+        "fetchedCount": 9,
+        "bulkLastmodIgnored": false,
+        "historicalSeedsBootstrapped": [],
+        "verifiedRedirects": []
       }
     ],
     "recentRecords": [
+      {
+        "recordId": "PR-F56D7DEF578D",
+        "sourceId": "pr-de-homeandsmart-mammotion",
+        "sourceType": "media",
+        "outlet": "Home and Smart",
+        "brand": "Mammotion",
+        "country": "德国",
+        "countryCode": "DE",
+        "channel": "pr",
+        "changeType": "content_updated",
+        "reviewStatus": "pending",
+        "title": "Mähroboter-Garage 2026: Worauf es beim Kauf wirklich ankommt",
+        "sourceUrl": "https://www.homeandsmart.de/maehroboter-garage-kaufen-worauf-achten-0032-973608",
+        "publishDate": "2026-11-27T05:21:12+00:00",
+        "discoveredAt": "2026-12-04T07:48:40.109Z",
+        "themeAssessment": {
+          "tags": [
+            "promotion"
+          ],
+          "method": "keyword_v1",
+          "reviewRequired": true
+        },
+        "evidence": {
+          "listingUrl": "https://www.homeandsmart.de/sitemap_index.xml",
+          "articleUrl": "https://www.homeandsmart.de/maehroboter-garage-kaufen-worauf-achten-0032-973608",
+          "capturedAt": "2026-12-04T07:48:40.109Z",
+          "sourceType": "media",
+          "outlet": "Home and Smart",
+          "countryBasis": "publisher_market",
+          "matchedBrandTerms": [
+            "Mammotion"
+          ],
+          "titleSource": "jsonld.headline",
+          "dateSource": "jsonld.datePublished",
+          "dateCandidates": [
+            {
+              "source": "jsonld.datePublished",
+              "value": "2026-11-27T05:21:12+00:00"
+            },
+            {
+              "source": "time.datetime",
+              "value": "2026-11-27T06:21:12+01:00"
+            }
+          ],
+          "contentHash": "dc031186dcfba758c15460eb86c6ae6fa9fe94639eb853bc63c8ecf942535d41",
+          "bodySource": "homeandsmart_article_v1"
+        }
+      },
+      {
+        "recordId": "PR-BA63A3EE6320",
+        "sourceId": "pr-de-homeandsmart-mammotion",
+        "sourceType": "media",
+        "outlet": "Home and Smart",
+        "brand": "Dreame",
+        "country": "德国",
+        "countryCode": "DE",
+        "channel": "pr",
+        "changeType": "content_updated",
+        "reviewStatus": "pending",
+        "title": "Nie wieder Begrenzungskabel verlegen: Dreame A1 Pro oder A2 1200 – welcher Mähroboter passt zu dir?",
+        "sourceUrl": "https://www.homeandsmart.de/dreame-a1-pro-oder-a2-1200-cyber-monday-deal-0005-019014",
+        "publishDate": "2026-11-30T11:22:55+00:00",
+        "discoveredAt": "2026-12-04T07:48:40.109Z",
+        "themeAssessment": {
+          "tags": [
+            "review"
+          ],
+          "method": "keyword_v1",
+          "reviewRequired": true
+        },
+        "evidence": {
+          "listingUrl": "https://www.homeandsmart.de/sitemap_index.xml",
+          "articleUrl": "https://www.homeandsmart.de/dreame-a1-pro-oder-a2-1200-cyber-monday-deal-0005-019014",
+          "capturedAt": "2026-12-04T07:48:40.109Z",
+          "sourceType": "media",
+          "outlet": "Home and Smart",
+          "countryBasis": "publisher_market",
+          "matchedBrandTerms": [
+            "Dreame"
+          ],
+          "keywordProfile": "competitor_lawn_v1",
+          "keywordProfileHash": "568f616541c4aac9e973c5d4eed3b3642ee4cfd437bad02fdaa0cb158e629d80",
+          "matchedBrands": [
+            {
+              "brand": "Dreame",
+              "terms": [
+                "Dreame"
+              ]
+            }
+          ],
+          "topicMatches": [
+            "Mähroboter"
+          ],
+          "titleSource": "jsonld.headline",
+          "dateSource": "jsonld.datePublished",
+          "dateCandidates": [
+            {
+              "source": "jsonld.datePublished",
+              "value": "2026-11-30T11:22:55+00:00"
+            },
+            {
+              "source": "time.datetime",
+              "value": "2026-11-30T12:22:55+01:00"
+            }
+          ],
+          "contentHash": "12c3318c064be714cecffeb69291cb2e7c4e2324f8877b48d2684317f302bb40",
+          "bodySource": "homeandsmart_article_v1",
+          "brandMatch": {
+            "brand": "Dreame",
+            "status": "matched",
+            "terms": [
+              "Dreame"
+            ],
+            "previousTerms": [
+              "Dreame"
+            ]
+          }
+        }
+      },
+      {
+        "recordId": "PR-79B96F6061AC",
+        "sourceId": "pr-us-9to5toys-media",
+        "sourceType": "media",
+        "outlet": "9to5Toys",
+        "brand": "Ecovacs",
+        "country": "美国",
+        "countryCode": "US",
+        "channel": "pr",
+        "changeType": "new_coverage",
+        "reviewStatus": "pending",
+        "title": "Automate lawn care with ECOVACS’ A2000 LiDAR Pro robot mower at a new $1,196 low (Reg. $2,000)",
+        "sourceUrl": "https://9to5toys.com/2026/12/03/ecovacs-a2000-lidar-pro-robot-mower/",
+        "publishDate": "2026-12-03T17:39:57+00:00",
+        "discoveredAt": "2026-12-04T07:48:40.109Z",
+        "themeAssessment": {
+          "tags": [
+            "promotion"
+          ],
+          "method": "keyword_v1",
+          "reviewRequired": true
+        },
+        "evidence": {
+          "bodySource": "nine_to_five_toys_article_v1",
+          "articleUrl": "https://9to5toys.com/2026/12/03/ecovacs-a2000-lidar-pro-robot-mower/",
+          "outlet": "9to5Toys",
+          "countryBasis": "resource_database_US_and_publisher_US_price_context_not_product_availability",
+          "accessBasis": "complete_anonymous_rendered_editorial",
+          "htmlSha256": "aca7667a1d2f0ca30069eb7518bdbd633de591cf04abdd270c7fdcd168036d95",
+          "matchedBrandTerms": [
+            "Ecovacs"
+          ],
+          "excludedComponents": [
+            {
+              "type": "figure",
+              "className": "img-border featured-image",
+              "id": "",
+              "sha256": "edd3045ddac8840391a01c359f1106886b8c0314f9c52dce807bd800c77c1b9f",
+              "textLength": 19
+            },
+            {
+              "type": "div",
+              "className": "wp-block-media-text is-stacked-on-mobile",
+              "id": "",
+              "sha256": "a3598ec38c617c3254628de9559249733bf2375f80275b926aba8e565c426aed",
+              "textLength": 112
+            },
+            {
+              "type": "div",
+              "className": "wp-block-spacer",
+              "id": "",
+              "sha256": "b1f509cbeabbdf98ab277dcae6f2aa8c3efbcdeb6414493baa79753a9669722e",
+              "textLength": 0
+            },
+            {
+              "type": "div",
+              "className": "wp-block-media-text is-stacked-on-mobile",
+              "id": "",
+              "sha256": "8a54b6bff20c14d3e5ecac025fc1cbb2070fd60bc0644e12847d9a7efad578a9",
+              "textLength": 118
+            },
+            {
+              "type": "div",
+              "className": "wp-block-spacer",
+              "id": "",
+              "sha256": "b1f509cbeabbdf98ab277dcae6f2aa8c3efbcdeb6414493baa79753a9669722e",
+              "textLength": 0
+            },
+            {
+              "type": "div",
+              "className": "wp-block-media-text is-stacked-on-mobile",
+              "id": "",
+              "sha256": "7fb838a46115468a6a6a5ca842c2bbac126e8249b62e1b970ca202060f030592",
+              "textLength": 105
+            },
+            {
+              "type": "div",
+              "className": "wp-block-spacer",
+              "id": "",
+              "sha256": "b1f509cbeabbdf98ab277dcae6f2aa8c3efbcdeb6414493baa79753a9669722e",
+              "textLength": 0
+            },
+            {
+              "type": "div",
+              "className": "wp-block-media-text is-stacked-on-mobile",
+              "id": "",
+              "sha256": "096613c2116e428e71366c87d87f1a6c016e473eb255071960004820691718d2",
+              "textLength": 114
+            },
+            {
+              "type": "div",
+              "className": "wp-block-spacer",
+              "id": "",
+              "sha256": "b1f509cbeabbdf98ab277dcae6f2aa8c3efbcdeb6414493baa79753a9669722e",
+              "textLength": 0
+            },
+            {
+              "type": "div",
+              "className": "wp-block-media-text is-stacked-on-mobile",
+              "id": "",
+              "sha256": "b81b72cdc1be7323a0f4662531017752ddbc12749c98cc8d46533f750b713678",
+              "textLength": 116
+            },
+            {
+              "type": "div",
+              "className": "wp-block-spacer",
+              "id": "",
+              "sha256": "b1f509cbeabbdf98ab277dcae6f2aa8c3efbcdeb6414493baa79753a9669722e",
+              "textLength": 0
+            },
+            {
+              "type": "div",
+              "className": "wp-block-media-text is-stacked-on-mobile",
+              "id": "",
+              "sha256": "c63a4021d72678f4f22098315193bc62b3bbd38e19a6eff7ebf3dc7b71da57c8",
+              "textLength": 90
+            },
+            {
+              "type": "div",
+              "className": "wp-block-spacer",
+              "id": "",
+              "sha256": "b1f509cbeabbdf98ab277dcae6f2aa8c3efbcdeb6414493baa79753a9669722e",
+              "textLength": 0
+            },
+            {
+              "type": "div",
+              "className": "wp-block-media-text is-stacked-on-mobile",
+              "id": "",
+              "sha256": "d5054044c05b815299660ef9ffa47d0a3cb9af1e8d1b58644be1d3f75d58182c",
+              "textLength": 82
+            },
+            {
+              "type": "div",
+              "className": "google-preferred-source-badge",
+              "id": "",
+              "sha256": "5ff5d7249fbcb8d0efd8643dfd31767cb10e52b20949384f0d5c7ba5e494116d",
+              "textLength": 0
+            },
+            {
+              "type": "div",
+              "className": "ad-disclaimer-container",
+              "id": "",
+              "sha256": "1066db74c3526bef0090bbf9a9344625e5b67f36d68d4e99568186d6bcf6be9f",
+              "textLength": 114
+            },
+            {
+              "type": "div",
+              "className": "",
+              "id": "after_disclaimer_placement",
+              "sha256": "f93d33d2694a0296da0df6aa71ad49507e037d3f43526d08ac0f75c853f81dbc",
+              "textLength": 350
+            }
+          ],
+          "relatedCardsIncluded": false,
+          "keywordProfile": "competitor_lawn_v1",
+          "keywordProfileHash": "568f616541c4aac9e973c5d4eed3b3642ee4cfd437bad02fdaa0cb158e629d80",
+          "matchedBrands": [
+            {
+              "brand": "Ecovacs",
+              "terms": [
+                "Ecovacs"
+              ]
+            }
+          ],
+          "topicMatches": [
+            "robot lawn mower",
+            "robot mower"
+          ],
+          "contentHash": "6f815a3581b2db1a4bbd174dfa4f075f2a834090d9bb3f629a4064fb59460e93",
+          "listingUrl": "https://9to5toys.com/wp-json/wp/v2/posts",
+          "capturedAt": "2026-12-04T07:48:40.109Z",
+          "sourceType": "media",
+          "dateSource": "jsonld_original_publication",
+          "titleSource": "jsonld_and_rendered_h1",
+          "brandMatch": {
+            "brand": "Ecovacs",
+            "status": "matched",
+            "terms": [
+              "Ecovacs"
+            ]
+          }
+        }
+      },
+      {
+        "recordId": "PR-C9405726E82E",
+        "sourceId": "pr-us-9to5toys-media",
+        "sourceType": "media",
+        "outlet": "9to5Toys",
+        "brand": "Mammotion",
+        "country": "美国",
+        "countryCode": "US",
+        "channel": "pr",
+        "changeType": "new_coverage",
+        "reviewStatus": "pending",
+        "title": "Black Friday Green Deals hub 2026: EVs, power stations, tools, appliances, and more",
+        "sourceUrl": "https://9to5toys.com/2026/11/27/thanksgiving-green-deals-hub-2026-evs-power-stations-tools-appliances-and-more/",
+        "publishDate": "2026-11-27T21:19:45+00:00",
+        "discoveredAt": "2026-12-04T07:48:40.109Z",
+        "themeAssessment": {
+          "tags": [
+            "product_launch",
+            "review",
+            "promotion"
+          ],
+          "method": "keyword_v1",
+          "reviewRequired": true
+        },
+        "evidence": {
+          "bodySource": "nine_to_five_toys_article_v1",
+          "articleUrl": "https://9to5toys.com/2026/11/27/thanksgiving-green-deals-hub-2026-evs-power-stations-tools-appliances-and-more/",
+          "outlet": "9to5Toys",
+          "countryBasis": "resource_database_US_and_publisher_US_price_context_not_product_availability",
+          "accessBasis": "complete_anonymous_rendered_editorial",
+          "htmlSha256": "5060634d4fbc628f393f047a150d9d8f1036fb809329e5b635c4562032709342",
+          "matchedBrandTerms": [
+            "Mammotion"
+          ],
+          "excludedComponents": [
+            {
+              "type": "figure",
+              "className": "img-border featured-image",
+              "id": "",
+              "sha256": "622d1f47560b3bda6fe73031e47849a43813521e13764ba79e390a5d22400565",
+              "textLength": 17
+            },
+            {
+              "type": "div",
+              "className": "wp-block-yoast-seo-table-of-contents yoast-table-of-contents",
+              "id": "",
+              "sha256": "2470d62e28f19abe3dc9c83be05f080f63612ad323479ba5c94428b08efb9a48",
+              "textLength": 170
+            },
+            {
+              "type": "figure",
+              "className": "wp-block-image alignwide size-full",
+              "id": "",
+              "sha256": "e33740893e460795d46b55ee46d2a026bfd958a5b1658f6870bd7a4e60b6038f",
+              "textLength": 0
+            },
+            {
+              "type": "figure",
+              "className": "wp-block-image alignwide size-full",
+              "id": "",
+              "sha256": "374610bb321e1d26a9f66adff1b6e64a0ce5b47de15540a1b4867c791ba66556",
+              "textLength": 0
+            },
+            {
+              "type": "figure",
+              "className": "wp-block-image alignwide size-full",
+              "id": "",
+              "sha256": "5d498421dcf2e82bc8235981ef9beee55255dd40d25de2ce5057e427444b1097",
+              "textLength": 0
+            },
+            {
+              "type": "figure",
+              "className": "wp-block-image alignwide size-full",
+              "id": "",
+              "sha256": "8c6e29fe2e27a7c324c59d58899109de10feec2fb77b76b996e739c6b44a4877",
+              "textLength": 0
+            },
+            {
+              "type": "div",
+              "className": "google-preferred-source-badge",
+              "id": "",
+              "sha256": "5ff5d7249fbcb8d0efd8643dfd31767cb10e52b20949384f0d5c7ba5e494116d",
+              "textLength": 0
+            },
+            {
+              "type": "div",
+              "className": "ad-disclaimer-container",
+              "id": "",
+              "sha256": "1066db74c3526bef0090bbf9a9344625e5b67f36d68d4e99568186d6bcf6be9f",
+              "textLength": 114
+            },
+            {
+              "type": "div",
+              "className": "",
+              "id": "after_disclaimer_placement",
+              "sha256": "f93d33d2694a0296da0df6aa71ad49507e037d3f43526d08ac0f75c853f81dbc",
+              "textLength": 350
+            }
+          ],
+          "relatedCardsIncluded": false,
+          "keywordProfile": "competitor_lawn_v1",
+          "keywordProfileHash": "568f616541c4aac9e973c5d4eed3b3642ee4cfd437bad02fdaa0cb158e629d80",
+          "matchedBrands": [
+            {
+              "brand": "Mammotion",
+              "terms": [
+                "Mammotion"
+              ]
+            },
+            {
+              "brand": "Ecovacs",
+              "terms": [
+                "Ecovacs"
+              ]
+            },
+            {
+              "brand": "Eufy",
+              "terms": [
+                "Eufy"
+              ]
+            }
+          ],
+          "topicMatches": [
+            "robot mower",
+            "robot mowers",
+            "robot lawn mowers"
+          ],
+          "contentHash": "5d341798e0bf070f2891f9fe41c2487cce96183da988b943b1745ca8eec9abaf",
+          "listingUrl": "https://9to5toys.com/wp-json/wp/v2/posts",
+          "capturedAt": "2026-12-04T07:48:40.109Z",
+          "sourceType": "media",
+          "dateSource": "jsonld_original_publication",
+          "titleSource": "jsonld_and_rendered_h1",
+          "brandMatch": {
+            "brand": "Mammotion",
+            "status": "matched",
+            "terms": [
+              "Mammotion"
+            ]
+          }
+        }
+      },
+      {
+        "recordId": "PR-A1C73B6486CF",
+        "sourceId": "pr-us-9to5toys-media",
+        "sourceType": "media",
+        "outlet": "9to5Toys",
+        "brand": "Ecovacs",
+        "country": "美国",
+        "countryCode": "US",
+        "channel": "pr",
+        "changeType": "new_coverage",
+        "reviewStatus": "pending",
+        "title": "Black Friday Green Deals hub 2026: EVs, power stations, tools, appliances, and more",
+        "sourceUrl": "https://9to5toys.com/2026/11/27/thanksgiving-green-deals-hub-2026-evs-power-stations-tools-appliances-and-more/",
+        "publishDate": "2026-11-27T21:19:45+00:00",
+        "discoveredAt": "2026-12-04T07:48:40.109Z",
+        "themeAssessment": {
+          "tags": [
+            "product_launch",
+            "review",
+            "promotion"
+          ],
+          "method": "keyword_v1",
+          "reviewRequired": true
+        },
+        "evidence": {
+          "bodySource": "nine_to_five_toys_article_v1",
+          "articleUrl": "https://9to5toys.com/2026/11/27/thanksgiving-green-deals-hub-2026-evs-power-stations-tools-appliances-and-more/",
+          "outlet": "9to5Toys",
+          "countryBasis": "resource_database_US_and_publisher_US_price_context_not_product_availability",
+          "accessBasis": "complete_anonymous_rendered_editorial",
+          "htmlSha256": "5060634d4fbc628f393f047a150d9d8f1036fb809329e5b635c4562032709342",
+          "matchedBrandTerms": [
+            "Ecovacs"
+          ],
+          "excludedComponents": [
+            {
+              "type": "figure",
+              "className": "img-border featured-image",
+              "id": "",
+              "sha256": "622d1f47560b3bda6fe73031e47849a43813521e13764ba79e390a5d22400565",
+              "textLength": 17
+            },
+            {
+              "type": "div",
+              "className": "wp-block-yoast-seo-table-of-contents yoast-table-of-contents",
+              "id": "",
+              "sha256": "2470d62e28f19abe3dc9c83be05f080f63612ad323479ba5c94428b08efb9a48",
+              "textLength": 170
+            },
+            {
+              "type": "figure",
+              "className": "wp-block-image alignwide size-full",
+              "id": "",
+              "sha256": "e33740893e460795d46b55ee46d2a026bfd958a5b1658f6870bd7a4e60b6038f",
+              "textLength": 0
+            },
+            {
+              "type": "figure",
+              "className": "wp-block-image alignwide size-full",
+              "id": "",
+              "sha256": "374610bb321e1d26a9f66adff1b6e64a0ce5b47de15540a1b4867c791ba66556",
+              "textLength": 0
+            },
+            {
+              "type": "figure",
+              "className": "wp-block-image alignwide size-full",
+              "id": "",
+              "sha256": "5d498421dcf2e82bc8235981ef9beee55255dd40d25de2ce5057e427444b1097",
+              "textLength": 0
+            },
+            {
+              "type": "figure",
+              "className": "wp-block-image alignwide size-full",
+              "id": "",
+              "sha256": "8c6e29fe2e27a7c324c59d58899109de10feec2fb77b76b996e739c6b44a4877",
+              "textLength": 0
+            },
+            {
+              "type": "div",
+              "className": "google-preferred-source-badge",
+              "id": "",
+              "sha256": "5ff5d7249fbcb8d0efd8643dfd31767cb10e52b20949384f0d5c7ba5e494116d",
+              "textLength": 0
+            },
+            {
+              "type": "div",
+              "className": "ad-disclaimer-container",
+              "id": "",
+              "sha256": "1066db74c3526bef0090bbf9a9344625e5b67f36d68d4e99568186d6bcf6be9f",
+              "textLength": 114
+            },
+            {
+              "type": "div",
+              "className": "",
+              "id": "after_disclaimer_placement",
+              "sha256": "f93d33d2694a0296da0df6aa71ad49507e037d3f43526d08ac0f75c853f81dbc",
+              "textLength": 350
+            }
+          ],
+          "relatedCardsIncluded": false,
+          "keywordProfile": "competitor_lawn_v1",
+          "keywordProfileHash": "568f616541c4aac9e973c5d4eed3b3642ee4cfd437bad02fdaa0cb158e629d80",
+          "matchedBrands": [
+            {
+              "brand": "Mammotion",
+              "terms": [
+                "Mammotion"
+              ]
+            },
+            {
+              "brand": "Ecovacs",
+              "terms": [
+                "Ecovacs"
+              ]
+            },
+            {
+              "brand": "Eufy",
+              "terms": [
+                "Eufy"
+              ]
+            }
+          ],
+          "topicMatches": [
+            "robot mower",
+            "robot mowers",
+            "robot lawn mowers"
+          ],
+          "contentHash": "5d341798e0bf070f2891f9fe41c2487cce96183da988b943b1745ca8eec9abaf",
+          "listingUrl": "https://9to5toys.com/wp-json/wp/v2/posts",
+          "capturedAt": "2026-12-04T07:48:40.109Z",
+          "sourceType": "media",
+          "dateSource": "jsonld_original_publication",
+          "titleSource": "jsonld_and_rendered_h1",
+          "brandMatch": {
+            "brand": "Ecovacs",
+            "status": "matched",
+            "terms": [
+              "Ecovacs"
+            ]
+          }
+        }
+      },
+      {
+        "recordId": "PR-5A1BE83CFEE3",
+        "sourceId": "pr-us-9to5toys-media",
+        "sourceType": "media",
+        "outlet": "9to5Toys",
+        "brand": "Eufy",
+        "country": "美国",
+        "countryCode": "US",
+        "channel": "pr",
+        "changeType": "new_coverage",
+        "reviewStatus": "pending",
+        "title": "Black Friday Green Deals hub 2026: EVs, power stations, tools, appliances, and more",
+        "sourceUrl": "https://9to5toys.com/2026/11/27/thanksgiving-green-deals-hub-2026-evs-power-stations-tools-appliances-and-more/",
+        "publishDate": "2026-11-27T21:19:45+00:00",
+        "discoveredAt": "2026-12-04T07:48:40.109Z",
+        "themeAssessment": {
+          "tags": [
+            "product_launch",
+            "review",
+            "promotion"
+          ],
+          "method": "keyword_v1",
+          "reviewRequired": true
+        },
+        "evidence": {
+          "bodySource": "nine_to_five_toys_article_v1",
+          "articleUrl": "https://9to5toys.com/2026/11/27/thanksgiving-green-deals-hub-2026-evs-power-stations-tools-appliances-and-more/",
+          "outlet": "9to5Toys",
+          "countryBasis": "resource_database_US_and_publisher_US_price_context_not_product_availability",
+          "accessBasis": "complete_anonymous_rendered_editorial",
+          "htmlSha256": "5060634d4fbc628f393f047a150d9d8f1036fb809329e5b635c4562032709342",
+          "matchedBrandTerms": [
+            "Eufy"
+          ],
+          "excludedComponents": [
+            {
+              "type": "figure",
+              "className": "img-border featured-image",
+              "id": "",
+              "sha256": "622d1f47560b3bda6fe73031e47849a43813521e13764ba79e390a5d22400565",
+              "textLength": 17
+            },
+            {
+              "type": "div",
+              "className": "wp-block-yoast-seo-table-of-contents yoast-table-of-contents",
+              "id": "",
+              "sha256": "2470d62e28f19abe3dc9c83be05f080f63612ad323479ba5c94428b08efb9a48",
+              "textLength": 170
+            },
+            {
+              "type": "figure",
+              "className": "wp-block-image alignwide size-full",
+              "id": "",
+              "sha256": "e33740893e460795d46b55ee46d2a026bfd958a5b1658f6870bd7a4e60b6038f",
+              "textLength": 0
+            },
+            {
+              "type": "figure",
+              "className": "wp-block-image alignwide size-full",
+              "id": "",
+              "sha256": "374610bb321e1d26a9f66adff1b6e64a0ce5b47de15540a1b4867c791ba66556",
+              "textLength": 0
+            },
+            {
+              "type": "figure",
+              "className": "wp-block-image alignwide size-full",
+              "id": "",
+              "sha256": "5d498421dcf2e82bc8235981ef9beee55255dd40d25de2ce5057e427444b1097",
+              "textLength": 0
+            },
+            {
+              "type": "figure",
+              "className": "wp-block-image alignwide size-full",
+              "id": "",
+              "sha256": "8c6e29fe2e27a7c324c59d58899109de10feec2fb77b76b996e739c6b44a4877",
+              "textLength": 0
+            },
+            {
+              "type": "div",
+              "className": "google-preferred-source-badge",
+              "id": "",
+              "sha256": "5ff5d7249fbcb8d0efd8643dfd31767cb10e52b20949384f0d5c7ba5e494116d",
+              "textLength": 0
+            },
+            {
+              "type": "div",
+              "className": "ad-disclaimer-container",
+              "id": "",
+              "sha256": "1066db74c3526bef0090bbf9a9344625e5b67f36d68d4e99568186d6bcf6be9f",
+              "textLength": 114
+            },
+            {
+              "type": "div",
+              "className": "",
+              "id": "after_disclaimer_placement",
+              "sha256": "f93d33d2694a0296da0df6aa71ad49507e037d3f43526d08ac0f75c853f81dbc",
+              "textLength": 350
+            }
+          ],
+          "relatedCardsIncluded": false,
+          "keywordProfile": "competitor_lawn_v1",
+          "keywordProfileHash": "568f616541c4aac9e973c5d4eed3b3642ee4cfd437bad02fdaa0cb158e629d80",
+          "matchedBrands": [
+            {
+              "brand": "Mammotion",
+              "terms": [
+                "Mammotion"
+              ]
+            },
+            {
+              "brand": "Ecovacs",
+              "terms": [
+                "Ecovacs"
+              ]
+            },
+            {
+              "brand": "Eufy",
+              "terms": [
+                "Eufy"
+              ]
+            }
+          ],
+          "topicMatches": [
+            "robot mower",
+            "robot mowers",
+            "robot lawn mowers"
+          ],
+          "contentHash": "5d341798e0bf070f2891f9fe41c2487cce96183da988b943b1745ca8eec9abaf",
+          "listingUrl": "https://9to5toys.com/wp-json/wp/v2/posts",
+          "capturedAt": "2026-12-04T07:48:40.109Z",
+          "sourceType": "media",
+          "dateSource": "jsonld_original_publication",
+          "titleSource": "jsonld_and_rendered_h1",
+          "brandMatch": {
+            "brand": "Eufy",
+            "status": "matched",
+            "terms": [
+              "Eufy"
+            ]
+          }
+        }
+      },
       {
         "recordId": "PR-7C3E0370A444",
         "sourceId": "pr-de-chip-mammotion",
@@ -23590,306 +24343,6 @@
           ],
           "contentHash": "e7f4272a071f89552c3650a951c9ea8acef2715b82aff3de85cd5d99624382bc",
           "bodySource": "homesandgardens_article_v1"
-        }
-      },
-      {
-        "recordId": "PR-7386C6971329",
-        "sourceId": "pr-uk-t3-mammotion",
-        "sourceType": "media",
-        "outlet": "T3",
-        "brand": "Mammotion",
-        "country": "英国",
-        "countryCode": "UK",
-        "channel": "pr",
-        "changeType": "content_updated",
-        "reviewStatus": "rejected",
-        "title": "Anthbot N8 robot lawn mower review: Arguably the most versatile wireless robot mower on the market right now",
-        "sourceUrl": "https://www.t3.com/home-living/garden/anthbot-n8-robot-lawn-mower-review",
-        "publishDate": "2026-10-26T08:00:00Z",
-        "discoveredAt": "2026-11-09T12:04:15.138Z",
-        "themeAssessment": {
-          "tags": [
-            "review",
-            "promotion"
-          ],
-          "method": "keyword_v1",
-          "reviewRequired": true
-        },
-        "evidence": {
-          "listingUrl": "https://www.t3.com/sitemap.xml",
-          "articleUrl": "https://www.t3.com/home-living/garden/anthbot-n8-robot-lawn-mower-review",
-          "capturedAt": "2026-11-09T12:04:15.138Z",
-          "sourceType": "media",
-          "outlet": "T3",
-          "countryBasis": "publisher_market",
-          "matchedBrandTerms": [
-            "Mammotion"
-          ],
-          "titleSource": "h1",
-          "dateSource": "meta.published_time",
-          "dateCandidates": [
-            {
-              "source": "meta.published_time",
-              "value": "2026-10-26T08:00:00Z"
-            },
-            {
-              "source": "time.datetime",
-              "value": "2026-10-26T08:00:00Z"
-            }
-          ],
-          "contentHash": "abdacb5aa7045739006975f0da8a710d9996bfd4f1ec00da6619a59c27269502",
-          "bodySource": "div.article-body"
-        }
-      },
-      {
-        "recordId": "PR-12318AED631A",
-        "sourceId": "pr-us-tomsguide-mammotion",
-        "sourceType": "media",
-        "outlet": "Tom's Guide",
-        "brand": "Mammotion",
-        "country": "美国",
-        "countryCode": "US",
-        "channel": "pr",
-        "changeType": "content_updated",
-        "reviewStatus": "rejected",
-        "title": "Best robot lawnmowers of CES",
-        "sourceUrl": "https://www.tomsguide.com/home/lawn-care/best-robot-lawnmowers-of-ces",
-        "publishDate": "2026-01-08T12:30:00+00:00",
-        "discoveredAt": "2026-11-09T12:04:15.138Z",
-        "themeAssessment": {
-          "tags": [
-            "product_launch",
-            "promotion",
-            "event"
-          ],
-          "method": "keyword_v1",
-          "reviewRequired": true
-        },
-        "evidence": {
-          "listingUrl": "https://www.tomsguide.com/sitemap.xml",
-          "articleUrl": "https://www.tomsguide.com/home/lawn-care/best-robot-lawnmowers-of-ces",
-          "capturedAt": "2026-11-09T12:04:15.138Z",
-          "sourceType": "media",
-          "outlet": "Tom's Guide",
-          "countryBasis": "publisher_market",
-          "matchedBrandTerms": [
-            "Mammotion"
-          ],
-          "titleSource": "jsonld.headline",
-          "dateSource": "jsonld.datePublished",
-          "dateCandidates": [
-            {
-              "source": "jsonld.datePublished",
-              "value": "2026-01-08T12:30:00+00:00"
-            },
-            {
-              "source": "meta.published_time",
-              "value": "2026-01-08T12:30:00Z"
-            },
-            {
-              "source": "time.datetime",
-              "value": "2026-01-08T12:30:00Z"
-            }
-          ],
-          "contentHash": "1bf09e921457da887796e7c4be8da8ea05ecee543cdae67b17460c610548962f",
-          "bodySource": "div.article-body"
-        }
-      },
-      {
-        "recordId": "PR-00A5B16FD744",
-        "sourceId": "pr-de-homeandsmart-mammotion",
-        "sourceType": "media",
-        "outlet": "Home and Smart",
-        "brand": "Mammotion",
-        "country": "德国",
-        "countryCode": "DE",
-        "channel": "pr",
-        "changeType": "content_updated",
-        "reviewStatus": "rejected",
-        "title": "Kein Mähroboter nachts: Igel-Schutz bringt neue Regeln für den Rasen",
-        "sourceUrl": "https://www.homeandsmart.de/igel-maehroboter-problematik-0045-140018",
-        "publishDate": "2026-11-07T12:22:26+00:00",
-        "discoveredAt": "2026-11-09T12:04:15.138Z",
-        "themeAssessment": {
-          "tags": [
-            "other"
-          ],
-          "method": "keyword_v1",
-          "reviewRequired": true
-        },
-        "evidence": {
-          "listingUrl": "https://www.homeandsmart.de/sitemap_index.xml",
-          "articleUrl": "https://www.homeandsmart.de/igel-maehroboter-problematik-0045-140018",
-          "capturedAt": "2026-11-09T12:04:15.138Z",
-          "sourceType": "media",
-          "outlet": "Home and Smart",
-          "countryBasis": "publisher_market",
-          "matchedBrandTerms": [
-            "Mammotion"
-          ],
-          "titleSource": "jsonld.headline",
-          "dateSource": "jsonld.datePublished",
-          "dateCandidates": [
-            {
-              "source": "jsonld.datePublished",
-              "value": "2026-11-07T12:22:26+00:00"
-            },
-            {
-              "source": "time.datetime",
-              "value": "2026-11-07T13:22:26+01:00"
-            }
-          ],
-          "contentHash": "e774fafb7646b12606f69d2e3dda41f618b118810e90306540f513c70a813e23",
-          "bodySource": "homeandsmart_article_v1"
-        }
-      },
-      {
-        "recordId": "PR-411D32A68EEC",
-        "sourceId": "pr-de-homeandsmart-mammotion",
-        "sourceType": "media",
-        "outlet": "Home and Smart",
-        "brand": "Mammotion",
-        "country": "德国",
-        "countryCode": "DE",
-        "channel": "pr",
-        "changeType": "content_updated",
-        "reviewStatus": "rejected",
-        "title": "Unsere Mähroboter-Tests zeigen: Darauf müssen Eltern achten",
-        "sourceUrl": "https://www.homeandsmart.de/maehroboter-tests-eltern-tipps-0019-426322",
-        "publishDate": "2026-11-08T15:22:01+00:00",
-        "discoveredAt": "2026-11-09T12:04:15.138Z",
-        "themeAssessment": {
-          "tags": [
-            "review"
-          ],
-          "method": "keyword_v1",
-          "reviewRequired": true
-        },
-        "evidence": {
-          "listingUrl": "https://www.homeandsmart.de/sitemap_index.xml",
-          "articleUrl": "https://www.homeandsmart.de/maehroboter-tests-eltern-tipps-0019-426322",
-          "capturedAt": "2026-11-09T12:04:15.138Z",
-          "sourceType": "media",
-          "outlet": "Home and Smart",
-          "countryBasis": "publisher_market",
-          "matchedBrandTerms": [
-            "Mammotion"
-          ],
-          "titleSource": "jsonld.headline",
-          "dateSource": "jsonld.datePublished",
-          "dateCandidates": [
-            {
-              "source": "jsonld.datePublished",
-              "value": "2026-11-08T15:22:01+00:00"
-            },
-            {
-              "source": "time.datetime",
-              "value": "2026-11-08T16:22:01+01:00"
-            }
-          ],
-          "contentHash": "79c30aae4898b130a96eaf3d6935d223d0b3871d515580ade669baa05c0e87f6",
-          "bodySource": "homeandsmart_article_v1"
-        }
-      },
-      {
-        "recordId": "PR-80FDF25847A1",
-        "sourceId": "pr-de-homeandsmart-mammotion",
-        "sourceType": "media",
-        "outlet": "Home and Smart",
-        "brand": "Mammotion",
-        "country": "德国",
-        "countryCode": "DE",
-        "channel": "pr",
-        "changeType": "content_updated",
-        "reviewStatus": "rejected",
-        "title": "Mähroboter-Garage: Darum ist sie oft sinnvoller als gedacht",
-        "sourceUrl": "https://www.homeandsmart.de/maehroboter-garage-sinnvoll-0023-973608",
-        "publishDate": "2026-11-08T17:22:17+00:00",
-        "discoveredAt": "2026-11-09T12:04:15.138Z",
-        "themeAssessment": {
-          "tags": [
-            "promotion"
-          ],
-          "method": "keyword_v1",
-          "reviewRequired": true
-        },
-        "evidence": {
-          "listingUrl": "https://www.homeandsmart.de/sitemap_index.xml",
-          "articleUrl": "https://www.homeandsmart.de/maehroboter-garage-sinnvoll-0023-973608",
-          "capturedAt": "2026-11-09T12:04:15.138Z",
-          "sourceType": "media",
-          "outlet": "Home and Smart",
-          "countryBasis": "publisher_market",
-          "matchedBrandTerms": [
-            "Mammotion"
-          ],
-          "titleSource": "jsonld.headline",
-          "dateSource": "jsonld.datePublished",
-          "dateCandidates": [
-            {
-              "source": "jsonld.datePublished",
-              "value": "2026-11-08T17:22:17+00:00"
-            },
-            {
-              "source": "time.datetime",
-              "value": "2026-11-08T18:22:17+01:00"
-            }
-          ],
-          "contentHash": "c60fbb7d0ca5fed55041c69702da98c1edbaa5619a64acd155a74c4c2ae7409e",
-          "bodySource": "homeandsmart_article_v1"
-        }
-      },
-      {
-        "recordId": "PR-188568D36954",
-        "sourceId": "pr-uk-t3-mammotion",
-        "sourceType": "media",
-        "outlet": "T3",
-        "brand": "Mammotion",
-        "country": "英国",
-        "countryCode": "UK",
-        "channel": "pr",
-        "changeType": "content_updated",
-        "reviewStatus": "rejected",
-        "title": "Mammotion unveils its latest LUBA robot mower – and it's coming for those missed edges",
-        "sourceUrl": "https://www.t3.com/home-living/garden/mammotion-unveils-its-latest-luba-robot-mower-and-its-coming-for-those-missed-edges",
-        "publishDate": "2026-09-03T11:55:00+00:00",
-        "discoveredAt": "2026-11-02T11:39:11.487Z",
-        "themeAssessment": {
-          "tags": [
-            "product_launch",
-            "event"
-          ],
-          "method": "keyword_v1",
-          "reviewRequired": true
-        },
-        "evidence": {
-          "listingUrl": "https://www.t3.com/sitemap.xml",
-          "articleUrl": "https://www.t3.com/home-living/garden/mammotion-unveils-its-latest-luba-robot-mower-and-its-coming-for-those-missed-edges",
-          "capturedAt": "2026-11-02T11:39:11.487Z",
-          "sourceType": "media",
-          "outlet": "T3",
-          "countryBasis": "publisher_market",
-          "matchedBrandTerms": [
-            "Mammotion"
-          ],
-          "titleSource": "jsonld.headline",
-          "dateSource": "jsonld.datePublished",
-          "dateCandidates": [
-            {
-              "source": "jsonld.datePublished",
-              "value": "2026-09-03T11:55:00+00:00"
-            },
-            {
-              "source": "meta.published_time",
-              "value": "2026-09-03T11:55:00Z"
-            },
-            {
-              "source": "time.datetime",
-              "value": "2026-09-03T11:55:00Z"
-            }
-          ],
-          "contentHash": "bed57e19e5fd4eb718158680cebbde12e9ec9f21af55273588483bc8385b549b",
-          "bodySource": "div.article-body"
         }
       }
     ]
