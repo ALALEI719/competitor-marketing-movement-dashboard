@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-04T08:02:14.978Z",
+  "updatedAt": "2026-12-04T08:10:43.859Z",
   "actions": [
     {
       "actionId": "ACT-8A29257EFC6F",
@@ -6621,6 +6621,45 @@
       "changeType": "content_change",
       "contentEvidence": {
         "status": "changed_content",
+        "beforeHash": "9e96a30d933d82d42a71213dad3c1729e200361567cde95ab77c3042ee4385cb",
+        "afterHash": "bbe24e6676d10ab059299e6761f20e5325792ba3da48e793b88d7bc6f681f747",
+        "changedFields": [
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-ACD9BD198D3A",
+      "entityId": "",
+      "brand": "Dreame",
+      "country": "法国",
+      "countryCode": "",
+      "siteId": "dreame-fr",
+      "channel": "official_site",
+      "actionType": "availability_change",
+      "stage": "not_launch_related",
+      "discoveredAt": "2026-11-22T22:40:47.968Z",
+      "publishDate": "",
+      "title": "法国 Dreame A2 两款割草机分类卡曾转为售罄",
+      "summary": "11 月 22 日两次保存的法国割草机分类页中，A2 3000 与 A2 1200 卡片由节省金额标识改为“Rupture de stock”，卡片仍列 939/1999 与 759/1399 欧元。之后页面还有反向变化；这只描述该观察区间，不能当作当前库存或价格。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://fr.dreametech.com/collections/robot-tondeuse"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "dreame-fr",
+          "url": "https://fr.dreametech.com/collections/robot-tondeuse",
+          "capturedAt": "2026-11-22T22:40:47.968Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T08:04:51.476Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
         "beforeHash": "b533f5af73b59887e037a1600988b89288c7f9790f704a7ba7d2047006e21fe0",
         "afterHash": "398cfc1789763a573a10d67a4d98813cc711b37fce09bb1c7ffb0e53fede3816",
         "changedFields": [
@@ -6742,6 +6781,86 @@
       "reviewedAt": "2026-11-23T08:40:08.189Z"
     },
     {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "db5927f99c5de012579a53530164e059e657b2ce552afed46edc6a3c1cb9120b",
+        "afterHash": "646593f40d012ed8272c70eac7f956472299b21285e9d567f41c2b1aa5df10da",
+        "changedFields": [
+          "offer",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-D5672AE7C390",
+      "entityId": "",
+      "brand": "Dreame",
+      "country": "德国",
+      "countryCode": "",
+      "siteId": "dreame-de",
+      "channel": "official_site",
+      "actionType": "availability_change",
+      "stage": "not_launch_related",
+      "discoveredAt": "2026-11-22T00:34:01.385Z",
+      "publishDate": "",
+      "title": "德国 Dreame A2 1200 分类卡曾转为售罄",
+      "summary": "11 月 21 日至 22 日保存的德国割草机分类页中，A2 1200 卡片由减 673.20 欧元标识改为“Ausverkauft”，标示价 725.80/1399 欧元未变。后续曾反向变化；此条仅为历史页面状态。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://de.dreametech.com/collections/roboticmower"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "dreame-de",
+          "url": "https://de.dreametech.com/collections/roboticmower",
+          "capturedAt": "2026-11-22T00:34:01.385Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T08:04:52.201Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "260bd63d880061019b683247080b5020e70339774caf29792bf9356230b6777c",
+        "afterHash": "c8b8c7541d868dee80b5d92c992662beb8e50a3144edc90dd81f557ca673e9d3",
+        "changedFields": [
+          "cta",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-0E38D80ED3AD",
+      "entityId": "",
+      "brand": "Mova",
+      "country": "德国",
+      "countryCode": "",
+      "siteId": "mova-de",
+      "channel": "official_site",
+      "actionType": "availability_change",
+      "stage": "not_launch_related",
+      "discoveredAt": "2026-11-20T20:36:38.497Z",
+      "publishDate": "",
+      "title": "德国 MOVA 600 Kit 分类卡曾恢复购买入口",
+      "summary": "11 月 20 日两次保存的德国割草机分类页中，MOVA 600 Kit 卡片由“Ausverkauft”改为“Jetzt kaufen”，599/1099 欧元价卡未变。后续页面又有状态变动；不能据此认定当前库存或首次开售。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://de.mova.tech/collections/robot-lawn-mower"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "mova-de",
+          "url": "https://de.mova.tech/collections/robot-lawn-mower",
+          "capturedAt": "2026-11-20T20:36:38.497Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T08:04:52.893Z"
+    },
+    {
       "changeType": "new_page",
       "actionId": "ACT-DA57E7221577",
       "entityId": "",
@@ -6860,6 +6979,45 @@
       ],
       "reviewStatus": "approved",
       "reviewedAt": "2026-12-04T07:41:23.673Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "76344759f345b5c5b59651f711cadec16494429a6c4e961c5472dbdfcfdb9d82",
+        "afterHash": "b6de57821f711c30a62a0034fe71e2dff8f80e9a0e460d7552377f7794614d1d",
+        "changedFields": [
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-A746F17C13C4",
+      "entityId": "",
+      "brand": "Eufy",
+      "country": "德国",
+      "countryCode": "",
+      "siteId": "eufy-de-anker",
+      "channel": "official_site",
+      "actionType": "page_change",
+      "stage": "not_launch_related",
+      "discoveredAt": "2026-11-20T12:01:31.298Z",
+      "publishDate": "",
+      "title": "德国 eufy 割草机分类页曾撤下 C15 含车库套装价卡",
+      "summary": "11 月 20 日两版德国割草机分类页中，C15 Standard 含车库套装卡片的“减 300 欧”和 699/999 欧价文消失；其他割草机主卡无同类变化。后来页面重新显示该价格，本条只记短暂页面陈列变化，不代表促销实际终止、结算价或现时状态。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://www.anker.com/de/collections/robot-lawn-mower"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "eufy-de-anker",
+          "url": "https://www.anker.com/de/collections/robot-lawn-mower",
+          "capturedAt": "2026-11-20T12:01:31.298Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T08:08:09.134Z"
     },
     {
       "actionId": "ACT-0F457065FDF4",
@@ -7286,6 +7444,114 @@
       "reviewedAt": "2026-11-20T08:37:30.838Z"
     },
     {
+      "actionId": "ACT-2309B18334F4",
+      "entityId": "",
+      "brand": "Mammotion",
+      "country": "英国",
+      "countryCode": "UK",
+      "siteId": "mammotion-uk-blog",
+      "channel": "blog",
+      "actionType": "content_publication",
+      "stage": "not_launch_related",
+      "discoveredAt": "2026-11-19T08:56:07.822Z",
+      "publishDate": "2026-11-19T07:36:55+00:00",
+      "title": "英国 Mammotion 发布割草机器人窄通道选购指南",
+      "marketingTheme": "unclassified",
+      "productExposure": [
+        {
+          "name": "LUBA 3 AWD",
+          "source": "article_body",
+          "excerpt": "ally narrower, depending on the model Mammotion's LUBA 3 AWD/ LUBA 4 AWD fit through gaps as narrow as approxi"
+        },
+        {
+          "name": "LUBA 4 AWD",
+          "source": "article_body",
+          "excerpt": "r, depending on the model Mammotion's LUBA 3 AWD/ LUBA 4 AWD fit through gaps as narrow as approximately 70 cm"
+        },
+        {
+          "name": "YUKA mini 2",
+          "source": "article_body",
+          "excerpt": "etRTK and Dual-Camera AI Vision. The more compact YUKA mini 2 range can work through narrower spaces. Depending"
+        }
+      ],
+      "summary": "英国 Mammotion 于 11 月 19 日发布窄通道选购指南，讨论通行宽度、导航与场地测量；文中宽度范围是选购参考，并非新型号或促销发布。",
+      "confidence": "review_confirmed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://uk.mammotion.com/blogs/news/how-narrow-a-passage-can-robot-lawn-mower-pass-through"
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "mammotion-uk-blog",
+          "url": "https://uk.mammotion.com/blogs/news/how-narrow-a-passage-can-robot-lawn-mower-pass-through",
+          "discoveredAt": "2026-11-19T08:56:07.822Z",
+          "publishDate": "2026-11-19T07:36:55+00:00"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T08:04:56.603Z"
+    },
+    {
+      "changeType": "content_updated",
+      "updatedAt": "2026-11-19T08:54:07+01:00",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "4e654ec29e4dc38ece498cb5acf5fba96853a4959c37a904cb93c794e178cb9d",
+        "afterHash": "f522bba00f48921db0553fa7c56e1de06a93421a31ce95c2366426ec5af3a9d6",
+        "changedFields": [
+          "body"
+        ],
+        "beforeExcerpt": " AWD ( navigation Tri-Fusion : RTK, LiDAR, vision) se situe dans la catégorie grand public standard, avec un passage d'environ 70 cm. Notre gamme YUKA mini 2, plus compacte, permet de franchir environ 55 cm — avec une nuance selon la version : le modèle 800 repose sur une triple vision associée au N",
+        "afterExcerpt": "/4 AWD ( navigation Tri-Fusion : RTK, LiDAR, vision) se situe dans la catégorie grand public standard, avec un passage d'environ 70 cm. Notre gamme YUKA mini 2, plus compacte, permet de franchir environ 55 cm — avec une nuance selon la version : le modèle 800 repose sur une triple vision associée au"
+      },
+      "actionId": "ACT-12E5F65FE935",
+      "entityId": "",
+      "brand": "Mammotion",
+      "country": "法国",
+      "countryCode": "FR",
+      "siteId": "mammotion-fr-blog",
+      "channel": "blog",
+      "actionType": "content_update",
+      "stage": "weak_signal",
+      "discoveredAt": "2026-11-19T08:56:07.822Z",
+      "publishDate": "2026-09-17T08:38:12+02:00",
+      "title": "法国 Mammotion 旧文将 LUBA 4 AWD 加入窄通道说明",
+      "marketingTheme": "unclassified",
+      "productExposure": [
+        {
+          "name": "LUBA 3",
+          "source": "article_body",
+          "excerpt": "pensé pour un portillon de jardin standard) Notre LUBA 3/4 AWD ( navigation Tri-Fusion : RTK, LiDAR, visio"
+        },
+        {
+          "name": "YUKA mini 2",
+          "source": "article_body",
+          "excerpt": "ard, avec un passage d'environ 70 cm. Notre gamme YUKA mini 2, plus compacte, permet de franchir environ 55 cm "
+        },
+        {
+          "name": "LUBA",
+          "source": "article_body",
+          "excerpt": " à choisir la navigation Tri-Fusion pour la gamme LUBA. RTK seul : précis dans l'absolu, mais dans un pa"
+        }
+      ],
+      "summary": "法国 Mammotion 9 月旧文在 11 月 18 至 19 日两版原件间，把多处“LUBA 3 AWD”改为“LUBA 3/4 AWD”，涉及约 70 厘米窄通道与 Tri-Fusion 导航的说明。这是官方文案新增型号提及的弱信号，不能据此认定 LUBA 4 AWD 已发布、可购买或性能经独立验证。",
+      "confidence": "review_confirmed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://fr.mammotion.com/blogs/news/robot-tondeuse-passage-etroit-largeur"
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "mammotion-fr-blog",
+          "url": "https://fr.mammotion.com/blogs/news/robot-tondeuse-passage-etroit-largeur",
+          "discoveredAt": "2026-11-19T08:56:07.822Z",
+          "publishDate": "2026-09-17T08:38:12+02:00"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T08:04:56.794Z"
+    },
+    {
       "changeType": "content_change",
       "contentEvidence": {
         "status": "changed_content",
@@ -7409,6 +7675,154 @@
       ],
       "reviewStatus": "approved",
       "reviewedAt": "2026-11-22T08:56:45.183Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "7edcaa257cf1f520dcfc15d419ff1b307921db7c12870c21eaa845a50878c204",
+        "afterHash": "2e961d311fb90c250fa3682f37a4f0f17ce38c6605d4a0ad44947f904a4e2f83",
+        "changedFields": [
+          "cta",
+          "availability",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-5CFF2F219ED1",
+      "entityId": "",
+      "brand": "Mammotion",
+      "country": "美国",
+      "countryCode": "",
+      "siteId": "mammotion-us",
+      "channel": "official_site",
+      "actionType": "availability_change",
+      "stage": "not_launch_related",
+      "discoveredAt": "2026-11-19T08:50:37.163Z",
+      "publishDate": "",
+      "title": "美国 Mammotion LUBA 2 AWD 三款 HX 版本显示售罄",
+      "summary": "11 月 19 日两次保存的美国 LUBA 2 AWD 商品页中，10000HX、5000HX、3000HX 型号选项新增“Out of Stock”，原显示的 4499、2999、2599 美元价码未变，购买入口相应消失。仅确认页面选项状态变化，不等于实际仓储。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://us.mammotion.com/products/luba-2-awd-robot-lawn-mower"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "mammotion-us",
+          "url": "https://us.mammotion.com/products/luba-2-awd-robot-lawn-mower",
+          "capturedAt": "2026-11-19T08:50:39.876Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T08:04:53.738Z"
+    },
+    {
+      "actionId": "ACT-903D181DD962",
+      "entityId": "",
+      "brand": "Mammotion",
+      "country": "英国",
+      "countryCode": "UK",
+      "siteId": "mammotion-uk-blog",
+      "channel": "blog",
+      "actionType": "content_publication",
+      "stage": "not_launch_related",
+      "discoveredAt": "2026-11-19T05:50:52.761Z",
+      "publishDate": "2026-11-19T03:42:24+00:00",
+      "title": "英国 Mammotion 发布泳池周边割草安全指南",
+      "marketingTheme": "unclassified",
+      "productExposure": [
+        {
+          "name": "YUKA mini 2",
+          "source": "article_body",
+          "excerpt": "before or after contact. For example, the current YUKA mini 2 specification states that its intelligent sensing"
+        }
+      ],
+      "summary": "英国 Mammotion 于 11 月 19 日发布泳池周边割草安全指南，说明至少 50 厘米安全间距及禁入区设置，属于使用指导内容，不是新品或优惠动态。",
+      "confidence": "review_confirmed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://uk.mammotion.com/blogs/news/robot-lawn-mower-pool-safety-distance"
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "mammotion-uk-blog",
+          "url": "https://uk.mammotion.com/blogs/news/robot-lawn-mower-pool-safety-distance",
+          "discoveredAt": "2026-11-19T05:50:52.761Z",
+          "publishDate": "2026-11-19T03:42:24+00:00"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T08:04:56.935Z"
+    },
+    {
+      "actionId": "ACT-C093FA661DC0",
+      "entityId": "",
+      "brand": "Mammotion",
+      "country": "英国",
+      "countryCode": "UK",
+      "siteId": "mammotion-uk-blog",
+      "channel": "blog",
+      "actionType": "content_publication",
+      "stage": "not_launch_related",
+      "discoveredAt": "2026-11-19T02:47:31.182Z",
+      "publishDate": "2026-11-19T02:32:31+00:00",
+      "title": "英国 Mammotion 发布割草机器人禁入区设置指南",
+      "marketingTheme": "unclassified",
+      "productExposure": [],
+      "summary": "英国 Mammotion 于 11 月 19 日发布禁入区设置指南，讲解在 Mammotion App 中避开花坛等区域的设置方法；没有新型号、价格或促销发布。",
+      "confidence": "review_confirmed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://uk.mammotion.com/blogs/news/how-to-set-robot-lawn-mower-no-go-zones"
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "mammotion-uk-blog",
+          "url": "https://uk.mammotion.com/blogs/news/how-to-set-robot-lawn-mower-no-go-zones",
+          "discoveredAt": "2026-11-19T02:47:31.182Z",
+          "publishDate": "2026-11-19T02:32:31+00:00"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T08:04:57.078Z"
+    },
+    {
+      "changeType": "new_page",
+      "contentEvidence": {
+        "status": "new_content",
+        "beforeHash": "",
+        "afterHash": "562f34d392f7c53d405868332e24ca8d4676b622b0a54da9a6690af9335e6835",
+        "changedFields": []
+      },
+      "updatedAt": "",
+      "actionId": "ACT-F2DA5D5DE6DA",
+      "entityId": "",
+      "brand": "Mova",
+      "country": "美国",
+      "countryCode": "",
+      "siteId": "mova-us",
+      "channel": "official_site",
+      "actionType": "content_publication",
+      "stage": "not_launch_related",
+      "discoveredAt": "2026-11-18T20:45:22.257Z",
+      "publishDate": "",
+      "title": "美国 MOVA 官网保存一英亩草坪割草机器人选购指南",
+      "summary": "美国 MOVA 官方博客新发现一篇面向约一英亩草坪的割草机器人选购指南，介绍面积、坡度、导航与 LiDAX Ultra 系列适配场景；未公布新型号、价格或促销。页面发布时间证据有冲突，不将 11 月 18 日抓取日写成发布日期。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://us.mova.tech/blogs/lawn-care/robot-mower-1-acre"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "mova-us",
+          "url": "https://us.mova.tech/blogs/lawn-care/robot-mower-1-acre",
+          "capturedAt": "2026-11-18T20:45:22.257Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T08:04:55.934Z"
     },
     {
       "changeType": "content_change",
