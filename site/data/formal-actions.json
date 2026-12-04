@@ -1,9 +1,1280 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-11-26T02:35:54.350Z",
+  "updatedAt": "2026-12-04T07:10:06Z",
   "actions": [
     {
-      "actionId": "ACT-EDM-C3FB963F5FC5",
+      "changeType": "content_updated",
+      "updatedAt": "2026-11-26T18:17:33-08:00",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "d11f14849be6a0b9fa2bb4ed409670096cb9a3bb6a72c6d35ce5b409110b5c7f",
+        "afterHash": "c6066236c80e042014e5b409b98f738bcc47cfbdf07f1e9ea1b618129e553622",
+        "changedFields": [
+          "body"
+        ],
+        "beforeExcerpt": "Q4 2026, while exact pricing and regional availability are still subject to market-specific announcements. LUBA 4 AWD Release Date. Mammotion introduced the LUBA 4 AWD series at IFA 2026 on September 4, 2026. The company currently states that pre-orders will open in Q4 2026. It has not published a s",
+        "afterExcerpt": "2027, while exact pricing and regional availability are still subject to market-specific announcements. LUBA 4 AWD Release Date. Mammotion introduced the LUBA 4 AWD series at IFA 2026 on September 4, 2026. The company currently states that pre-orders will open in 2027. It has not published a single "
+      },
+      "actionId": "ACT-3D83B580DBB9",
+      "entityId": "",
+      "brand": "Mammotion",
+      "country": "美国",
+      "countryCode": "US",
+      "siteId": "mammotion-us-blog",
+      "channel": "blog",
+      "actionType": "content_update",
+      "stage": "preorder",
+      "discoveredAt": "2026-12-04T06:38:12.260Z",
+      "publishDate": "2026-09-07T20:09:58-07:00",
+      "title": "美国 Mammotion 将 LUBA 4 AWD 预订预期改至 2027 年",
+      "marketingTheme": "unclassified",
+      "productExposure": [
+        {
+          "name": "LUBA 4 AWD",
+          "source": "feed_title",
+          "excerpt": "Mammotion LUBA 4 AWD: IFA 2026 Launch, Features, Specs, and Release Da"
+        },
+        {
+          "name": "LUBA 3 AWD",
+          "source": "article_body",
+          "excerpt": "r the applicable model and market. LUBA 4 AWD vs. LUBA 3 AWD: What's Changed? The LUBA 4 AWD builds on the LUB"
+        }
+      ],
+      "summary": "美国官方旧文章把 LUBA 4 AWD 预订时间由 2026 年第四季度改为 2027 年；文章原发于 9 月，正文更新标记为 11 月 26 日，不能称今日发布。",
+      "confidence": "review_confirmed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://us.mammotion.com/blogs/news/luba-4-awd"
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "mammotion-us-blog",
+          "url": "https://us.mammotion.com/blogs/news/luba-4-awd",
+          "discoveredAt": "2026-12-04T06:38:12.260Z",
+          "publishDate": "2026-09-07T20:09:58-07:00"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:50.837Z"
+    },
+    {
+      "changeType": "content_updated",
+      "updatedAt": "2026-11-27T07:10:55+00:00",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "a655ff63353457f6f08eeb97e66a9e0f9bbe2bd46123b82c9cfed22756f17ef6",
+        "afterHash": "8ec1ec54a2aca3737c69a2895e0e992bdb82860a010c79f4044a7196529f7bfc",
+        "changedFields": [
+          "body"
+        ],
+        "beforeExcerpt": "Unlock Our Biggest Savings of the Year on selected products at the official Mammotion online store. . . . 2. Discover Event Activities . Activity 1: Register as a Mammotion Member . New Mammotion members can take part in the Black Friday campaign by registering for a Mammotion account during the eve",
+        "afterExcerpt": "Invite friends to earn points and have the chance to receive complimentary gifts. . 4. Unlock Our Biggest Savings of the Year on selected products at the official Mammotion online store. . . . 2. Discover Event Activities . Activity 1: Register as a Mammotion Member . New Mammotion members can take "
+      },
+      "actionId": "ACT-CAE573426616",
+      "entityId": "",
+      "brand": "Mammotion",
+      "country": "英国",
+      "countryCode": "UK",
+      "siteId": "mammotion-uk-blog",
+      "channel": "blog",
+      "actionType": "content_update",
+      "stage": "announcement",
+      "discoveredAt": "2026-12-04T06:38:12.260Z",
+      "publishDate": "2026-11-03T06:27:21+00:00",
+      "title": "英国 Mammotion 黑五指南将下一代机型预期改为 2027 年初",
+      "marketingTheme": "unclassified",
+      "productExposure": [
+        {
+          "name": "YUKA mini",
+          "source": "article_body",
+          "excerpt": "00㎡) work best with compact models like Mammotion YUKA mini series. Larger gardens need stronger, long-range "
+        },
+        {
+          "name": "LUBA AWD",
+          "source": "article_body",
+          "excerpt": "eed stronger, long-range models such as Mammotion LUBA AWD series . 2. Slope Capability Check if your garden"
+        },
+        {
+          "name": "YUKA mini 2",
+          "source": "article_body",
+          "excerpt": "odel Ideal For Models Small and Medium Flat Lawns YUKA mini 2 Series Standard suburban and urban residential ga"
+        },
+        {
+          "name": "YUKA mini 2 1000",
+          "source": "article_body",
+          "excerpt": "ntial gardens with flat terrain and low inclines. YUKA mini 2 1000 Medium Uneven / Hilly Gardens LUBA mini 2 AWD Ser"
+        },
+        {
+          "name": "LUBA mini 2 AWD",
+          "source": "article_body",
+          "excerpt": "s. YUKA mini 2 1000 Medium Uneven / Hilly Gardens LUBA mini 2 AWD Series Mid-sized sloping gardens with bumpy groun"
+        },
+        {
+          "name": "LUBA mini 2 1000",
+          "source": "article_body",
+          "excerpt": "y traction and precise edge-cutting capabilities. LUBA mini 2 1000/1500 Uneven / Hilly Large Lawns LUBA 3 AWD Series"
+        },
+        {
+          "name": "LUBA 3 AWD",
+          "source": "article_body",
+          "excerpt": " LUBA mini 2 1000/1500 Uneven / Hilly Large Lawns LUBA 3 AWD Series Expansive properties and challenging terra"
+        },
+        {
+          "name": "LUBA 3 AWD 1500",
+          "source": "article_body",
+          "excerpt": "ep slopes, rough ground, or multi-level contours. LUBA 3 AWD 1500/3000/5000 1. For Small and Medium Flat Lawns Reco"
+        }
+      ],
+      "summary": "英国官方黑五指南把“下一代割草机计划于 2026 年初发布”改为“2027 年初”；属旧文修订及笼统产品预期，并非已发布具体型号。",
+      "confidence": "review_confirmed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://uk.mammotion.com/blogs/news/mammotion-black-friday-buying-guide"
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "mammotion-uk-blog",
+          "url": "https://uk.mammotion.com/blogs/news/mammotion-black-friday-buying-guide",
+          "discoveredAt": "2026-12-04T06:38:12.260Z",
+          "publishDate": "2026-11-03T06:27:21+00:00"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:52.191Z"
+    },
+    {
+      "changeType": "content_updated",
+      "updatedAt": "2026-11-27T09:30:04+01:00",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "911b4b284c633c954f0f16c24319a3c1b52b0a9d8d71b9671273ca29fa6f0b20",
+        "afterHash": "4b1be8a0430640413e288cb700b34653a02684c5d8dfb4a6e9b96328fc032169",
+        "changedFields": [
+          "headings",
+          "offer",
+          "body"
+        ],
+        "beforeExcerpt": ", récompenses de parrainage et événement de connexion quotidienne à durée limitée. . Du 10 au 30 novembre, une sélection de produits de la boutique en ligne officielle Mammotion participera également à nos plus grandes économies de l’année . . Nos prix les plus bas et nos meilleures offres globales ",
+        "afterExcerpt": " et récompenses de parrainage. . Du 10 au 30 novembre, profitez également de nos plus grandes économies de l’année sur une sélection de produits de la boutique en ligne officielle Mammotion. . Nos prix les plus bas et nos meilleures offres globales de l’année sur une sélection de produits de la bout"
+      },
+      "actionId": "ACT-8CDEA26976B8",
+      "entityId": "",
+      "brand": "Mammotion",
+      "country": "法国",
+      "countryCode": "FR",
+      "siteId": "mammotion-fr-blog",
+      "channel": "blog",
+      "actionType": "content_update",
+      "stage": "announcement",
+      "discoveredAt": "2026-12-04T06:38:12.260Z",
+      "publishDate": "2026-11-27T09:30:04+01:00",
+      "title": "法国 Mammotion 修订黑五指南的活动阶段和参与规则",
+      "marketingTheme": "unclassified",
+      "productExposure": [
+        {
+          "name": "YUKA mini",
+          "source": "article_body",
+          "excerpt": "ent aux modèles compacts comme la série Mammotion YUKA mini. Les grands jardins nécessitent des modèles plus "
+        },
+        {
+          "name": "LUBA AWD",
+          "source": "article_body",
+          "excerpt": "à plus grande portée, tels que la série Mammotion LUBA AWD. 2. Capacité de pente Vérifiez si votre jardin co"
+        },
+        {
+          "name": "YUKA mini 2",
+          "source": "article_body",
+          "excerpt": "Modèles Petites et moyennes pelouses plates Série YUKA mini 2 Jardins résidentiels urbains et périurbains stand"
+        },
+        {
+          "name": "YUKA mini 2 1000",
+          "source": "article_body",
+          "excerpt": "rbains standards, terrain plat et faibles pentes. YUKA mini 2 1000 Jardins moyens irréguliers/en pente Série LUBA mi"
+        },
+        {
+          "name": "LUBA mini 2 AWD",
+          "source": "article_body",
+          "excerpt": " 2 1000 Jardins moyens irréguliers/en pente Série LUBA mini 2 AWD Jardins de taille moyenne en pente, avec un sol b"
+        },
+        {
+          "name": "LUBA mini 2 1000",
+          "source": "article_body",
+          "excerpt": "orte motricité et une coupe des bordures précise. LUBA mini 2 1000/1500 Grandes pelouses irrégulières/en pente Série"
+        },
+        {
+          "name": "LUBA 3 AWD",
+          "source": "article_body",
+          "excerpt": "1500 Grandes pelouses irrégulières/en pente Série LUBA 3 AWD Grandes propriétés et terrains exigeants avec pen"
+        },
+        {
+          "name": "LUBA 3 AWD 1500",
+          "source": "article_body",
+          "excerpt": "tes raides, sol accidenté ou dénivelés multiples. LUBA 3 AWD 1500/3000/5000 1. Pour les petites et moyennes pelouse"
+        }
+      ],
+      "summary": "法国官方黑五指南将活动分期由三段改为两段，并修订会员抽奖与订阅参与说明；文章原发与修订均在 11 月，活动现已过期。",
+      "confidence": "review_confirmed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://fr.mammotion.com/blogs/news/guide-achat-black-friday"
+      ],
+      "evidenceRefs": [
+        {
+          "sourceId": "mammotion-fr-blog",
+          "url": "https://fr.mammotion.com/blogs/news/guide-achat-black-friday",
+          "discoveredAt": "2026-12-04T06:38:12.260Z",
+          "publishDate": "2026-11-27T09:30:04+01:00"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:52.768Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "5ed811f9043197706e1bdc9c17c7df15175126b3a618876630cab7269a814d0f",
+        "afterHash": "d92a7fa1d946bbe6c4b798295ba02657d6dc03fba061f9d448523711311fab51",
+        "changedFields": [
+          "offer",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-BD164D6092D7",
+      "entityId": "",
+      "brand": "Eufy",
+      "country": "法国",
+      "countryCode": "",
+      "siteId": "eufy-fr",
+      "channel": "official_site",
+      "actionType": "site_promotion_update",
+      "stage": "on_sale",
+      "discoveredAt": "2026-12-04T06:37:41.497Z",
+      "publishDate": "",
+      "title": "法国 Anker eufy 商品页新增最高 280 欧元满单优惠宣传",
+      "summary": "E18 割草机商品页新增全站“订单最高减 280 欧元”横幅；E18 主价格 1,599 欧元与预订状态未变。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://www.eufy.com/eu-fr/products/t2801ga1"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "eufy-fr",
+          "url": "https://www.eufy.com/eu-fr/products/t2801ga1",
+          "capturedAt": "2026-12-04T06:37:41.497Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:07:38.379Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "76344759f345b5c5b59651f711cadec16494429a6c4e961c5472dbdfcfdb9d82",
+        "afterHash": "cd3bbdf2a2d417fa6a1d6e06c8494b355d4b00190361954dd0de11a3f0dc5bba",
+        "changedFields": [
+          "headings",
+          "offer",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-5134AD70F639",
+      "entityId": "",
+      "brand": "Eufy",
+      "country": "德国",
+      "countryCode": "",
+      "siteId": "eufy-de-anker",
+      "channel": "official_site",
+      "actionType": "site_promotion_update",
+      "stage": "on_sale",
+      "discoveredAt": "2026-12-04T06:36:13.503Z",
+      "publishDate": "",
+      "title": "德国 Anker eufy 割草机分类页调整黑五后组合优惠",
+      "summary": "德国割草机分类页由 16 款变为 20 款；C15、E15、E18 原单机折扣卡片转为原价，新增带车库的 Deluxe 套装及其折扣。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://www.anker.com/de/collections/robot-lawn-mower"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "eufy-de-anker",
+          "url": "https://www.anker.com/de/collections/robot-lawn-mower",
+          "capturedAt": "2026-12-04T06:36:13.503Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:07:40.806Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "fd02250b9fa2146ab36e49334eb72f893b961b3c8333d511e256f86ba2f33eb4",
+        "afterHash": "b2cbcfb41912ff04a7fdb8dfd41015947835e701822d5c9a5686ab2a6205fda1",
+        "changedFields": [
+          "offer",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-EEA68F1353A2",
+      "entityId": "",
+      "brand": "Eufy",
+      "country": "德国",
+      "countryCode": "",
+      "siteId": "eufy-de-anker",
+      "channel": "official_site",
+      "actionType": "site_promotion_update",
+      "stage": "on_sale",
+      "discoveredAt": "2026-12-04T06:36:13.503Z",
+      "publishDate": "",
+      "title": "德国 Anker eufy E18 商品页可解锁优惠由 500 欧元缩至 200 欧元",
+      "summary": "E18 商品主价维持 1,599 欧元，页面购买条所示可解锁优惠由 500 欧元改为 200 欧元；不能当作标价变更。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://www.anker.com/de/products/t2801ga1"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "eufy-de-anker",
+          "url": "https://www.anker.com/de/products/t2801ga1",
+          "capturedAt": "2026-12-04T06:36:13.503Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:07:41.716Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "ddbb4e965ba8e8c6a5495cb344c2311d1c87af074915786e66af610ec8405c84",
+        "afterHash": "cfb13b1e9200846512e21e528c464d31156b48dfc6adf3e1ea377b0e702b6941",
+        "changedFields": [
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-F18D60CCB7CB",
+      "entityId": "",
+      "brand": "Dreame",
+      "country": "美国",
+      "countryCode": "",
+      "siteId": "dreame-us",
+      "channel": "official_site",
+      "actionType": "site_promotion_update",
+      "stage": "on_sale",
+      "discoveredAt": "2026-12-04T06:35:42.825Z",
+      "publishDate": "",
+      "title": "美国 Dreame A3 AWD 系列折扣收窄",
+      "summary": "割草机分类页 A3 AWD 1000/2000 组合展示价由 1,099.99 美元变为 1,399.99 美元，折扣由 900 美元缩至 600 美元；A3 AWD Pro 的变化另由商品页记录。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://yardcare.dreametech.com/collections/robot-lawn-mowers"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "dreame-us",
+          "url": "https://yardcare.dreametech.com/collections/robot-lawn-mowers",
+          "capturedAt": "2026-12-04T06:35:42.825Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:07:44.681Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "66dc8fc24493508fad91d7be1f377b586d56d155919226c38fd60315af524ea5",
+        "afterHash": "40f0a835572a706267171f6574039c16620dda1977a75d8f85b3eb2e50c36da4",
+        "changedFields": [
+          "offer",
+          "price",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-92580D1122AC",
+      "entityId": "",
+      "brand": "Dreame",
+      "country": "美国",
+      "countryCode": "",
+      "siteId": "dreame-us",
+      "channel": "official_site",
+      "actionType": "site_promotion_update",
+      "stage": "on_sale",
+      "discoveredAt": "2026-12-04T06:35:42.825Z",
+      "publishDate": "",
+      "title": "美国 Dreame A3 AWD Pro 商品价升至 2,279.99 美元",
+      "summary": "官方 A3 AWD Pro 商品页标价由 1,889.99 美元变为 2,279.99 美元，原比较价 3,199.99 美元不变，限时优惠文案撤下。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://yardcare.dreametech.com/products/a3-awd-pro-robot-lawn-mower"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "dreame-us",
+          "url": "https://yardcare.dreametech.com/products/a3-awd-pro-robot-lawn-mower",
+          "capturedAt": "2026-12-04T06:35:42.825Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:07:46.407Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "509e38f3667a127703cdc08200f90de702ff23ca1ca3e7dc7734823cbd88c23e",
+        "afterHash": "7b32b1c2e24d833d247496ac7e9e2fa1c67c3cc22ec631b1ba699824df5925f5",
+        "changedFields": [
+          "headings",
+          "cta",
+          "offer",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-543926C7D2B8",
+      "entityId": "",
+      "brand": "Dreame",
+      "country": "法国",
+      "countryCode": "",
+      "siteId": "dreame-fr",
+      "channel": "official_site",
+      "actionType": "site_promotion_update",
+      "stage": "on_sale",
+      "discoveredAt": "2026-12-04T06:35:20.969Z",
+      "publishDate": "",
+      "title": "法国 Dreame 割草机分类页撤下黑五折扣",
+      "summary": "法国割草机分类页 A2 1200 等型号的折扣卡片改为常规标价；此前 A2 1200 售罄状态仍持续。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://fr.dreametech.com/collections/robot-tondeuse"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "dreame-fr",
+          "url": "https://fr.dreametech.com/collections/robot-tondeuse",
+          "capturedAt": "2026-12-04T06:35:20.969Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:04.018Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "bd42ad199f0f40a2a5cd770df14c40afca60c4e68adb97d14e013c285f720c7d",
+        "afterHash": "17080c436ae0baa3ee4cde1358acf9f65d4b5bcbdfce91d5eedfd054f33ac319",
+        "changedFields": [
+          "headings",
+          "offer",
+          "price",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-C93AEB576FB9",
+      "entityId": "",
+      "brand": "Dreame",
+      "country": "法国",
+      "countryCode": "",
+      "siteId": "dreame-fr",
+      "channel": "official_site",
+      "actionType": "site_promotion_update",
+      "stage": "on_sale",
+      "discoveredAt": "2026-12-04T06:35:20.969Z",
+      "publishDate": "",
+      "title": "法国 Dreame A1 Pro 价格由 599 欧元回到 1,099 欧元",
+      "summary": "官方 A1 Pro 商品页同 SKU 可见价格由 599 欧元变为 1,099 欧元，原有 500 欧元优惠结束。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://fr.dreametech.com/products/robot-tondeuse-dreame-a1-pro"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "dreame-fr",
+          "url": "https://fr.dreametech.com/products/robot-tondeuse-dreame-a1-pro",
+          "capturedAt": "2026-12-04T06:35:20.969Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:05.392Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "fd1acc30a8faac70c262c81d427752acc5d692d1a1fe2d7b8708e9e76e51a3ad",
+        "afterHash": "129982335fb9718c6977634f55a6c68b627ed48591e47e6586f1df8b700d3a3d",
+        "changedFields": [
+          "headings",
+          "cta",
+          "offer",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-8B12452E0392",
+      "entityId": "",
+      "brand": "Dreame",
+      "country": "德国",
+      "countryCode": "",
+      "siteId": "dreame-de",
+      "channel": "official_site",
+      "actionType": "site_promotion_update",
+      "stage": "on_sale",
+      "discoveredAt": "2026-12-04T06:34:40.090Z",
+      "publishDate": "",
+      "title": "德国 Dreame 割草机分类页撤下部分折扣",
+      "summary": "德国割草机分类页 A2 1200 等型号的折扣标签撤下并显示常规价；A2 1200 的售罄状态仍持续。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://de.dreametech.com/collections/roboticmower"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "dreame-de",
+          "url": "https://de.dreametech.com/collections/roboticmower",
+          "capturedAt": "2026-12-04T06:34:40.090Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:06.632Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "c4be89fd6cb21e4dd41a518b0cd0898128b517eda783036d0d81b229a4fb988a",
+        "afterHash": "81ecc378a80b79a648ddc883dc36d072346fa2d17e8b96314dc403f9ea50acc0",
+        "changedFields": [
+          "headings",
+          "cta",
+          "offer",
+          "price",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-990B3125F236",
+      "entityId": "",
+      "brand": "Dreame",
+      "country": "德国",
+      "countryCode": "",
+      "siteId": "dreame-de",
+      "channel": "official_site",
+      "actionType": "site_promotion_update",
+      "stage": "on_sale",
+      "discoveredAt": "2026-12-04T06:34:40.090Z",
+      "publishDate": "",
+      "title": "德国 Dreame A1 Pro 价格由 579 欧元回到 999 欧元",
+      "summary": "德国 A1 Pro 商品页同 SKU 售价由 579 欧元变为 999 欧元，420 欧元优惠文案撤下。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://de.dreametech.com/products/dreame-roboticmower-a1-pro"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "dreame-de",
+          "url": "https://de.dreametech.com/products/dreame-roboticmower-a1-pro",
+          "capturedAt": "2026-12-04T06:34:40.090Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:07.399Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "56600d3f59ebb739311c84d7166d9102e53a95026bdc612ac98b4b888c3480bb",
+        "afterHash": "f2f57fc3410ca499a448357adc0fffe40c40a12754eb9c963b123ad2ccf01730",
+        "changedFields": [
+          "price",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-34F6DAEA6C7F",
+      "entityId": "",
+      "brand": "Ecovacs",
+      "country": "美国",
+      "countryCode": "",
+      "siteId": "ecovacs-us",
+      "channel": "official_site",
+      "actionType": "site_promotion_update",
+      "stage": "on_sale",
+      "discoveredAt": "2026-12-04T06:34:01.342Z",
+      "publishDate": "",
+      "title": "美国 Ecovacs GOAT A2000 LiDAR PRO 价格升至 1,999.99 美元",
+      "summary": "GOAT A2000 LiDAR PRO 同 SKU 商品页售价由 1,329 美元变为 1,999.99 美元；多个配件套装同步调价。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-a2000-lidar-pro"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "ecovacs-us",
+          "url": "https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-a2000-lidar-pro",
+          "capturedAt": "2026-12-04T06:34:22.225Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:15.212Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "2d2cb5692115da87d88b378d8952f689891f5c11437ff8dab34e6f86bf20a0bc",
+        "afterHash": "ca08cc1c5f1c079844da1e40c27ec35a6617b38a89da6c2c95e14628d5703021",
+        "changedFields": [
+          "price"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-73D4B18D5059",
+      "entityId": "",
+      "brand": "Ecovacs",
+      "country": "美国",
+      "countryCode": "",
+      "siteId": "ecovacs-us",
+      "channel": "official_site",
+      "actionType": "site_promotion_update",
+      "stage": "on_sale",
+      "discoveredAt": "2026-12-04T06:34:01.342Z",
+      "publishDate": "",
+      "title": "美国 Ecovacs GOAT A3000 LiDAR PRO 价格升至 2,499.99 美元",
+      "summary": "GOAT A3000 LiDAR PRO 同 SKU 商品页售价由 1,799 美元变为 2,499.99 美元；配件套装同步调价。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-a3000-lidar-pro"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "ecovacs-us",
+          "url": "https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-a3000-lidar-pro",
+          "capturedAt": "2026-12-04T06:34:27.302Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:21.143Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "8260239b61384105f30d1f0ad73585d0022c4e2a33c408eb205d8c456f9511db",
+        "afterHash": "f0bb55bf4997b87471b953a8aedec256dfb341bb1aab20b7a4d119aa202b0629",
+        "changedFields": [
+          "price",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-8B7946FBC3DA",
+      "entityId": "",
+      "brand": "Ecovacs",
+      "country": "美国",
+      "countryCode": "",
+      "siteId": "ecovacs-us",
+      "channel": "official_site",
+      "actionType": "site_promotion_update",
+      "stage": "on_sale",
+      "discoveredAt": "2026-12-04T06:34:01.342Z",
+      "publishDate": "",
+      "title": "美国 Ecovacs GOAT O1000 LiDAR PRO 价格升至 1,499.99 美元",
+      "summary": "GOAT O1000 LiDAR PRO 同 SKU 商品页售价由 949 美元变为 1,499.99 美元；配件套装同步调价。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-o1000-lidar-pro"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "ecovacs-us",
+          "url": "https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-o1000-lidar-pro",
+          "capturedAt": "2026-12-04T06:34:30.543Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:21.888Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "b5b8d5754e0cbabc3ade51785c2132e352dc0075a1cafcf6dc9c442d7a95abca",
+        "afterHash": "8b1d3c9a3a08875cf9a468bbe2badc12f2f9fbb913b2e998b3d4bcac44ad189c",
+        "changedFields": [
+          "price"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-2DA4E7B99CF3",
+      "entityId": "",
+      "brand": "Ecovacs",
+      "country": "美国",
+      "countryCode": "",
+      "siteId": "ecovacs-us",
+      "channel": "official_site",
+      "actionType": "site_promotion_update",
+      "stage": "on_sale",
+      "discoveredAt": "2026-12-04T06:34:01.342Z",
+      "publishDate": "",
+      "title": "美国 Ecovacs GOAT O1000 RTK 价格升至 999.99 美元",
+      "summary": "GOAT O1000 RTK 同 SKU 商品页售价由 630 美元变为 999.99 美元；配件套装同步调价。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-o1000-rtk"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "ecovacs-us",
+          "url": "https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-o1000-rtk",
+          "capturedAt": "2026-12-04T06:34:32.274Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:22.490Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "93acd9e4b9c7f4ce24d64ebc7b622c692868b2363e8430ec575e5d573dd1cb19",
+        "afterHash": "55da2f42bd46f6f9b6244c3e8ae3c719ef4441ce2ed18863799111c5475efb9c",
+        "changedFields": [
+          "headings",
+          "cta",
+          "offer",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-CF49CF619186",
+      "entityId": "",
+      "brand": "Mova",
+      "country": "法国",
+      "countryCode": "",
+      "siteId": "mova-fr",
+      "channel": "official_site",
+      "actionType": "site_promotion_update",
+      "stage": "on_sale",
+      "discoveredAt": "2026-12-04T06:33:19.649Z",
+      "publishDate": "",
+      "title": "法国 MOVA 割草机分类页撤下黑五与车库加购优惠",
+      "summary": "法国 MOVA 割草机分类页撤下“黑五最后机会”和车库赠送或 1 欧元加购文案，多款型号恢复常规价；LiDAX Ultra 800 单机另显示 599 欧元，不能概括为全线涨价。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://fr.mova.tech/collections/robot-lawn-mower"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "mova-fr",
+          "url": "https://fr.mova.tech/collections/robot-lawn-mower",
+          "capturedAt": "2026-12-04T06:33:19.649Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:23.153Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "8def6be4fbad364ae667d2c2eee49707d6725ede524ffb0d024c2581a7be09e1",
+        "afterHash": "29243c3751a4df8aa76c6d6b74e516ca5236edaa1ae379abce3bca7a1d326ac3",
+        "changedFields": [
+          "title",
+          "cta",
+          "offer",
+          "price",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-7E4CE0E570BA",
+      "entityId": "",
+      "brand": "Mova",
+      "country": "法国",
+      "countryCode": "",
+      "siteId": "mova-fr",
+      "channel": "official_site",
+      "actionType": "site_promotion_update",
+      "stage": "on_sale",
+      "discoveredAt": "2026-12-04T06:33:19.649Z",
+      "publishDate": "",
+      "title": "法国 MOVA 在售 Dreame A3 AWD Pro 3500 价格升至 2,599 欧元",
+      "summary": "法国 MOVA 所售 Dreame A3 AWD Pro 3500 同 SKU 商品页价格由 1,999 欧元变为 2,599 欧元，原 5 欧元车库加购优惠撤下。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://fr.mova.tech/products/dreame-robot-tondeuse-a3-awd-pro-3500"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "mova-fr",
+          "url": "https://fr.mova.tech/products/dreame-robot-tondeuse-a3-awd-pro-3500",
+          "capturedAt": "2026-12-04T06:33:19.649Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:27.361Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "34b25e884f4236295a49d51f10622db6561e4f7480326a62f924a0cf6fde244c",
+        "afterHash": "7f79f18789ea56bd7b96d49f4045c76131836157db50c6329ae4ef15885f6cdf",
+        "changedFields": [
+          "headings",
+          "cta",
+          "offer",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-666FA26EA4D3",
+      "entityId": "",
+      "brand": "Mova",
+      "country": "德国",
+      "countryCode": "",
+      "siteId": "mova-de",
+      "channel": "official_site",
+      "actionType": "site_promotion_update",
+      "stage": "on_sale",
+      "discoveredAt": "2026-12-04T06:32:39.395Z",
+      "publishDate": "",
+      "title": "德国 MOVA 割草机分类页撤下黑五和多款优惠",
+      "summary": "德国 MOVA 割草机分类页撤下“最高减 700 欧元”及 1 欧元配件宣传，多款 LiDAX 型号由折扣价回到常规价。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://de.mova.tech/collections/robot-lawn-mower"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "mova-de",
+          "url": "https://de.mova.tech/collections/robot-lawn-mower",
+          "capturedAt": "2026-12-04T06:32:39.395Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:27.871Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "119c5d1b766a38249b09bda4d89ca2c7251a3cd6525a134d94af3e3dfab8e904",
+        "afterHash": "48945a6643053bde7c7a064faf2149bc95a5310abbfc7b1d284d5d0ac5c63361",
+        "changedFields": [
+          "cta",
+          "offer",
+          "price",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-54B5D4FBCC48",
+      "entityId": "",
+      "brand": "Mova",
+      "country": "德国",
+      "countryCode": "",
+      "siteId": "mova-de",
+      "channel": "official_site",
+      "actionType": "site_promotion_update",
+      "stage": "on_sale",
+      "discoveredAt": "2026-12-04T06:32:39.395Z",
+      "publishDate": "",
+      "title": "德国 MOVA LiDAX Ultra AWD 商品价升至 1,599 欧元",
+      "summary": "德国 LiDAX Ultra AWD 同 SKU 商品页主价由 1,299 欧元变为 1,599 欧元，原捆绑优惠文案撤下。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://de.mova.tech/products/lidax-ultra-awd-maehroboter"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "mova-de",
+          "url": "https://de.mova.tech/products/lidax-ultra-awd-maehroboter",
+          "capturedAt": "2026-12-04T06:32:39.395Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:28.414Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "d5105f65cd3c6293cdb0090f468beedb9318646a3835ad93679dfca18ca1586e",
+        "afterHash": "b984fe6d14b6d2c5dc60fafba1eda37e3ae4e92ad5532506cecb39c60f58d544",
+        "changedFields": [
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-42DFB7DCFB83",
+      "entityId": "",
+      "brand": "Mova",
+      "country": "美国",
+      "countryCode": "",
+      "siteId": "mova-us",
+      "channel": "official_site",
+      "actionType": "site_promotion_update",
+      "stage": "on_sale",
+      "discoveredAt": "2026-12-04T06:32:27.242Z",
+      "publishDate": "",
+      "title": "美国 MOVA 割草机分类页撤下黑五优惠",
+      "summary": "美国 MOVA 割草机分类页撤下“最高减 550 美元”黑五横幅，LiDAX Ultra 1000 等规格由折扣价回到常规价。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://us.mova.tech/collections/robotic-lawn-mower"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "mova-us",
+          "url": "https://us.mova.tech/collections/robotic-lawn-mower",
+          "capturedAt": "2026-12-04T06:32:27.242Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:31.252Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "dff56dde2e916f707131a0e7db090baffc82cb05e229d80ed53dfc92a85a4ca0",
+        "afterHash": "2ac9f59d93c4cf02c6f5b81b0a2b0dea2388a50fb981f2dac8f304d062a5b90c",
+        "changedFields": [
+          "price",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-71001597F767",
+      "entityId": "",
+      "brand": "Mova",
+      "country": "美国",
+      "countryCode": "",
+      "siteId": "mova-us",
+      "channel": "official_site",
+      "actionType": "site_promotion_update",
+      "stage": "on_sale",
+      "discoveredAt": "2026-12-04T06:32:27.242Z",
+      "publishDate": "",
+      "title": "美国 MOVA LiDAX Pro 800 商品价回到 1,099 美元",
+      "summary": "美国 LiDAX Pro 800 同 SKU 商品页主价由 764 美元变为 1,099 美元，优惠结束。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://us.mova.tech/products/mova-lidax-pro-800-robotic-lawn-mower"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "mova-us",
+          "url": "https://us.mova.tech/products/mova-lidax-pro-800-robotic-lawn-mower",
+          "capturedAt": "2026-12-04T06:32:27.242Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:31.815Z"
+    },
+    {
+      "changeType": "new_page",
+      "actionId": "ACT-457BC2D8AFBC",
+      "entityId": "",
+      "brand": "Mammotion",
+      "country": "法国",
+      "countryCode": "",
+      "siteId": "mammotion-fr",
+      "channel": "official_site",
+      "actionType": "content_publication",
+      "stage": "weak_signal",
+      "discoveredAt": "2026-12-04T06:32:12.974Z",
+      "publishDate": "",
+      "title": "法国 Mammotion 官网出现空的 LUBA 4 AWD 分类页",
+      "summary": "法国官方站新发现名为 LUBA 4 AWD 的分类 URL，页面显示 0 件商品和“此分类为空”；只能视为公开页面的弱信号，不能据此称新品已上市或 12 月 4 日发布。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://fr.mammotion.com/collections/luba-4-awd"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "mammotion-fr",
+          "url": "https://fr.mammotion.com/collections/luba-4-awd",
+          "capturedAt": "2026-12-04T06:32:16.327Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:32.192Z"
+    },
+    {
+      "changeType": "new_page",
+      "actionId": "ACT-9C24899EEB0C",
+      "entityId": "",
+      "brand": "Mammotion",
+      "country": "法国",
+      "countryCode": "",
+      "siteId": "mammotion-fr",
+      "channel": "official_site",
+      "actionType": "content_publication",
+      "stage": "weak_signal",
+      "discoveredAt": "2026-12-04T06:32:12.974Z",
+      "publishDate": "",
+      "title": "法国 Mammotion 官网出现空的 LUBA mini 2X AWD 分类页",
+      "summary": "法国官方站新发现名为 LUBA mini 2X AWD 的分类 URL，页面显示 0 件商品和“此分类为空”；不能据此称新品已上市或 12 月 4 日发布。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://fr.mammotion.com/collections/luba-mini-2x-awd"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "mammotion-fr",
+          "url": "https://fr.mammotion.com/collections/luba-mini-2x-awd",
+          "capturedAt": "2026-12-04T06:32:16.903Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:32.727Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "2ccb71f74b03cd579c2584cb7bbd0f272e77f9ac593b87f3096f1b8ae178fae9",
+        "afterHash": "9dfd461c7f08087062eb90f594c6ec395854ebae651482404dd44a406fb3128d",
+        "changedFields": [
+          "cta",
+          "offer",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-EDB83B25C113",
+      "entityId": "",
+      "brand": "Mammotion",
+      "country": "法国",
+      "countryCode": "",
+      "siteId": "mammotion-fr",
+      "channel": "official_site",
+      "actionType": "site_promotion_update",
+      "stage": "on_sale",
+      "discoveredAt": "2026-12-04T06:32:12.974Z",
+      "publishDate": "",
+      "title": "法国 Mammotion 首页撤下黑五倒计时与低价赠品宣传",
+      "summary": "法国 Mammotion 首页撤下黑五倒计时及“全年最低价和赠品”横幅；页面变化只定位在前后两次留存之间。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://fr.mammotion.com/"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "mammotion-fr",
+          "url": "https://fr.mammotion.com/",
+          "capturedAt": "2026-12-04T06:32:15.601Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:34.311Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "1b6077a1a67faf4b285165bbf6620b474909073e1a6dbe0d4d58b62d91317d65",
+        "afterHash": "3575d6c6cd4a31a3eccb14a10bfa8184268562defafe6e098e3b7c278d103fff",
+        "changedFields": [
+          "cta",
+          "offer",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-84C58FB6AEEF",
+      "entityId": "",
+      "brand": "Mammotion",
+      "country": "英国",
+      "countryCode": "",
+      "siteId": "mammotion-uk",
+      "channel": "official_site",
+      "actionType": "site_promotion_update",
+      "stage": "on_sale",
+      "discoveredAt": "2026-12-04T06:32:08.294Z",
+      "publishDate": "",
+      "title": "英国 Mammotion 首页撤下黑五最高减 450 英镑宣传",
+      "summary": "英国 Mammotion 首页撤下“最高减 450 英镑加赠品”黑五活动入口；前后留存不证明准确撤下日期。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://uk.mammotion.com/"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "mammotion-uk",
+          "url": "https://uk.mammotion.com/",
+          "capturedAt": "2026-12-04T06:32:10.778Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:36.388Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "43230f70a7288602d29b93e6f4dc0899077103cf66d0763f0041741fd61ffdfb",
+        "afterHash": "8070b39f3ad6289043c622ac7df7cef498e12d1d2689ae84e79233de5b5f7ffa",
+        "changedFields": [
+          "headings",
+          "cta",
+          "offer",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-9CD08DA77D9C",
+      "entityId": "",
+      "brand": "Mammotion",
+      "country": "德国",
+      "countryCode": "",
+      "siteId": "mammotion-de",
+      "channel": "official_site",
+      "actionType": "site_promotion_update",
+      "stage": "on_sale",
+      "discoveredAt": "2026-12-04T06:32:02.836Z",
+      "publishDate": "",
+      "title": "德国 Mammotion 首页撤下黑五活动并调高多款展示价",
+      "summary": "德国 Mammotion 首页撤下“最高减 650 欧元加赠品”黑五活动入口，多款 LUBA/YUKA 商品展示价上调约 100 欧元；具体修改日未知。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://de.mammotion.com/"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "mammotion-de",
+          "url": "https://de.mammotion.com/",
+          "capturedAt": "2026-12-04T06:32:05.451Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:38.117Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "768f474807464116bb620b899b319a3bf384be99830710a1e28925fde7673746",
+        "afterHash": "5b8cd2adac621e0e2c5a68b599a6409e939e4bd14f1846527dac0d28fcd992a2",
+        "changedFields": [
+          "headings",
+          "cta",
+          "offer",
+          "availability",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-0EAE1C9EBB9C",
+      "entityId": "",
+      "brand": "Mammotion",
+      "country": "德国",
+      "countryCode": "",
+      "siteId": "mammotion-de",
+      "channel": "official_site",
+      "actionType": "availability_update",
+      "stage": "announcement",
+      "discoveredAt": "2026-12-04T06:32:02.836Z",
+      "publishDate": "",
+      "title": "德国 Mammotion LUBA 2 AWD 商品页变为售罄",
+      "summary": "德国 LUBA 2 AWD 同 SKU 商品页由有货变为无货，售价仍为 2,499 欧元；黑五站点横幅撤下是另一市场级变化。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://de.mammotion.com/products/luba-2-awd-maehroboter"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "mammotion-de",
+          "url": "https://de.mammotion.com/products/luba-2-awd-maehroboter",
+          "capturedAt": "2026-12-04T06:32:07.966Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:38.591Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "29ea33dcbf51fe6d00b681c933a25bd05d13413f80fe762b34de53d1ac390aca",
+        "afterHash": "bcd8dd22a98222d73d25ee44153c3249b3321ac3152ba0d45a965a33b072dc6d",
+        "changedFields": [
+          "cta",
+          "offer",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-D60AFDFFEFEB",
+      "entityId": "",
+      "brand": "Mammotion",
+      "country": "美国",
+      "countryCode": "",
+      "siteId": "mammotion-us",
+      "channel": "official_site",
+      "actionType": "site_promotion_update",
+      "stage": "on_sale",
+      "discoveredAt": "2026-12-04T06:31:58.297Z",
+      "publishDate": "",
+      "title": "美国 Mammotion 首页撤下最高减 850 美元宣传",
+      "summary": "美国 Mammotion 首页撤下“最高减 850 美元”促销横幅，未据页面留存推断具体撤下日期。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://us.mammotion.com/"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "mammotion-us",
+          "url": "https://us.mammotion.com/",
+          "capturedAt": "2026-12-04T06:32:00.642Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:39.537Z"
+    },
+    {
+      "actionId": "ACT-EDM-D17918A24D5B",
       "entityId": "",
       "brand": "Mova",
       "brandRole": "competitor",
@@ -11,12 +1282,12 @@
       "countryCode": "US",
       "siteId": "edm-private",
       "channel": "edm",
-      "actionType": "email_campaign",
+      "actionType": "promotion",
       "stage": "promotion",
-      "discoveredAt": "2026-11-26T02:04:04.062Z",
-      "publishDate": "2026-11-25T19:03:10.000Z",
-      "title": "MOVA 美国黑五结束提醒：邮件标示活动至11月30日",
-      "summary": "11月25日邮件提醒黑五即将结束，主视觉标示11月19日至30日。三款LiDAX割草机价格与1美元车库加购沿用已收录优惠，本次仅记录截止提醒，不重复计为降价。",
+      "discoveredAt": "2026-12-04T06:18:21.382Z",
+      "publishDate": "2026-11-30T08:01:15.000Z",
+      "title": "MOVA 美国黑五最后一天：LiDAX Ultra 1000 $799",
+      "summary": "11月30日美国邮件将 LiDAX Ultra 1000 割草机器人列为 $799，划线 $1,299，减 $500，并展示加 $1 购 MMGM10 车库；主视觉写活动至11月30日。此前官网记录在11月18日至19日的保存区间曾为 $853，本条仅说明11月30日邮件宣传价，不能认定结算价或当天调价。",
       "confidence": "review_confirmed",
       "confidenceScore": null,
       "sourceUrls": [],
@@ -27,8 +1298,260 @@
         }
       ],
       "reviewStatus": "approved",
-      "reviewedAt": "2026-11-26T02:06:00.407Z",
-      "detailRef": "./data/edm-details/EDM-C3FB963F5FC5.json"
+      "reviewedAt": "2026-12-04T06:29:59.175Z",
+      "detailRef": "./data/edm-details/EDM-D17918A24D5B.json"
+    },
+    {
+      "actionId": "ACT-EDM-90E51D6FBC98",
+      "entityId": "",
+      "brand": "Mova",
+      "brandRole": "competitor",
+      "country": "美国",
+      "countryCode": "US",
+      "siteId": "edm-private",
+      "channel": "edm",
+      "actionType": "promotion",
+      "stage": "promotion",
+      "discoveredAt": "2026-12-04T06:18:21.367Z",
+      "publishDate": "2026-11-28T08:00:37.000Z",
+      "title": "MOVA 美国黑五邮件：LiDAX Ultra 2000 AWD $1,799",
+      "summary": "11月28日美国邮件的 LiDAX Ultra 2000 AWD 割草机器人产品卡列 $1,799、划线 $2,299、减 $500，并展示加 $1 购 MMGM30 车库。活动主视觉写11月19日至30日。该 AWD 型号与已收录 $1,099 的 Ultra 2000 非 AWD 型号不同，不视为同 SKU 调价。",
+      "confidence": "review_confirmed",
+      "confidenceScore": null,
+      "sourceUrls": [],
+      "evidenceRefs": [
+        {
+          "sourceId": "edm-private",
+          "access": "private"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T06:29:59.164Z",
+      "detailRef": "./data/edm-details/EDM-90E51D6FBC98.json"
+    },
+    {
+      "actionId": "ACT-EDM-731BA91E271F",
+      "entityId": "",
+      "brand": "Dreame",
+      "brandRole": "competitor",
+      "country": "法国",
+      "countryCode": "FR",
+      "siteId": "edm-private",
+      "channel": "edm",
+      "actionType": "promotion",
+      "stage": "promotion",
+      "discoveredAt": "2026-12-04T06:18:21.357Z",
+      "publishDate": "2026-11-27T07:33:41.000Z",
+      "title": "Dreame 法国黑五邮件：A1 Pro 割草机器人 €599",
+      "summary": "11月27日法国邮件将 A1 Pro 割草机器人列为 €599，划线 €1,099，标示减 €500；单品图片标示优惠至11月30日。此前10月30日同型号邮件为 €799，本条记录邮件宣传价，不推断实时官网售价或确切调价日。",
+      "confidence": "review_confirmed",
+      "confidenceScore": null,
+      "sourceUrls": [],
+      "evidenceRefs": [
+        {
+          "sourceId": "edm-private",
+          "access": "private"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T06:29:59.149Z",
+      "detailRef": "./data/edm-details/EDM-731BA91E271F.json"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "67a177244779cb03b7206149a8f006f8adb295f5d8fd75b149afb70b3050d3ab",
+        "afterHash": "509e38f3667a127703cdc08200f90de702ff23ca1ca3e7dc7734823cbd88c23e",
+        "changedFields": [
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-67D8969C1FE2",
+      "entityId": "",
+      "brand": "Dreame",
+      "country": "法国",
+      "countryCode": "",
+      "siteId": "dreame-fr",
+      "channel": "official_site",
+      "actionType": "availability_change",
+      "stage": "announcement",
+      "discoveredAt": "2026-11-27T02:12:06.959Z",
+      "publishDate": "",
+      "title": "法国 Dreame A2 1200 在官方割草机分类页显示售罄",
+      "summary": "前后原件显示 A2 1200 从可售折扣条目变为“Rupture de stock”，页面仍列 759 欧元促销价与 1,399 欧元原价。变化发生在 11 月 26 日至 27 日两次留存之间，具体修改时间未公布。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://fr.dreametech.com/collections/robot-tondeuse"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "dreame-fr",
+          "url": "https://fr.dreametech.com/collections/robot-tondeuse",
+          "capturedAt": "2026-11-27T02:12:06.959Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:41.670Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "07f21ae6f2790ff85a105cdaa6aa5b048c9576de9e4dd5476da77a0223729b6c",
+        "afterHash": "fd1acc30a8faac70c262c81d427752acc5d692d1a1fe2d7b8708e9e76e51a3ad",
+        "changedFields": [
+          "offer",
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-46E503C1FB63",
+      "entityId": "",
+      "brand": "Dreame",
+      "country": "德国",
+      "countryCode": "",
+      "siteId": "dreame-de",
+      "channel": "official_site",
+      "actionType": "availability_change",
+      "stage": "announcement",
+      "discoveredAt": "2026-11-27T02:11:57.675Z",
+      "publishDate": "",
+      "title": "德国 Dreame A2 1200 在官方割草机分类页显示售罄",
+      "summary": "前后原件显示 A2 1200 的分类卡片从折扣展示变为“售罄”，卡片仍列 725.80 欧元促销价与 1,399 欧元原价。变化发生在两次留存之间，具体修改时间未公布。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://de.dreametech.com/collections/roboticmower"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "dreame-de",
+          "url": "https://de.dreametech.com/collections/roboticmower",
+          "capturedAt": "2026-11-27T02:11:57.675Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:42.337Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "9e6cf46f8b6f06ffdc189dd3303aafe3c536072f494e85d00c2943c66e95dfc6",
+        "afterHash": "6df27072ea14f21a88b1e6049ab2806031b6b3179f811f3f134fbcffcdc82972",
+        "changedFields": [
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-E807334A44E7",
+      "entityId": "",
+      "brand": "Mova",
+      "country": "法国",
+      "countryCode": "",
+      "siteId": "mova-fr",
+      "channel": "official_site",
+      "actionType": "promotion",
+      "stage": "on_sale",
+      "discoveredAt": "2026-11-26T10:07:59.247Z",
+      "publishDate": "",
+      "title": "法国 MOVA 黑五活动横幅改为“最后机会”",
+      "summary": "A3 AWD Pro 3500 商品页顶部黑五横幅从“年度最佳优惠”改为“最后机会”，商品主区未见价格或优惠变化。该宣传变化发生在两次页面留存之间，具体修改时间未公布。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://fr.mova.tech/products/dreame-robot-tondeuse-a3-awd-pro-3500"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "mova-fr",
+          "url": "https://fr.mova.tech/products/dreame-robot-tondeuse-a3-awd-pro-3500",
+          "capturedAt": "2026-11-26T10:07:59.247Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:46.377Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "808e50f7a29a2d229f404c0199f77d9ac3239bf119bcfedb1f0d3355db778a44",
+        "afterHash": "3c2194afe061327bd3708f29c8166afa20da0b4d17e70e1808c19529eeb97841",
+        "changedFields": [
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-5E8CB576A762",
+      "entityId": "",
+      "brand": "Mova",
+      "country": "美国",
+      "countryCode": "",
+      "siteId": "mova-us",
+      "channel": "official_site",
+      "actionType": "promotion",
+      "stage": "on_sale",
+      "discoveredAt": "2026-11-26T10:06:53.586Z",
+      "publishDate": "",
+      "title": "美国 MOVA LiDAX Ultra 1000 规格降至 799 美元",
+      "summary": "官方商品页 LiDAX Ultra 1000 规格由 853 美元、优惠 446 美元调整为 799 美元、优惠 500 美元，原价均为 1,299 美元。变化发生在两次留存之间，具体修改时间未公布。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://us.mova.tech/products/mova-lidax-pro-800-robotic-lawn-mower"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "mova-us",
+          "url": "https://us.mova.tech/products/mova-lidax-pro-800-robotic-lawn-mower",
+          "capturedAt": "2026-11-26T10:06:53.586Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:47.868Z"
+    },
+    {
+      "changeType": "content_change",
+      "contentEvidence": {
+        "status": "changed_content",
+        "beforeHash": "3cc04772bdf68e9667115e349976c9cf47db034eb1342eaa4c27b29918a98dbf",
+        "afterHash": "af1340f08271fde43649f435f8ec00f297b9161ea4285eb8d6022b44e24d93f5",
+        "changedFields": [
+          "body"
+        ]
+      },
+      "updatedAt": "",
+      "actionId": "ACT-A980DC2A649D",
+      "entityId": "",
+      "brand": "Mammotion",
+      "country": "法国",
+      "countryCode": "",
+      "siteId": "mammotion-fr",
+      "channel": "official_site",
+      "actionType": "promotion",
+      "stage": "on_sale",
+      "discoveredAt": "2026-11-26T10:06:50.433Z",
+      "publishDate": "",
+      "title": "法国 Mammotion 首页新增全年低价与赠品宣传",
+      "summary": "官方首页新增“全年最低价，并为部分型号提供赠品”的促销宣传。只能确定文案在两次页面留存之间出现，具体上线时间未公布。",
+      "confidence": "reviewed",
+      "confidenceScore": null,
+      "sourceUrls": [
+        "https://fr.mammotion.com/"
+      ],
+      "evidenceRefs": [
+        {
+          "siteId": "mammotion-fr",
+          "url": "https://fr.mammotion.com/",
+          "capturedAt": "2026-11-26T10:06:52.585Z"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-12-04T07:08:49.759Z"
     },
     {
       "changeType": "new_page",
@@ -389,6 +1912,34 @@
       ],
       "reviewStatus": "approved",
       "reviewedAt": "2026-11-26T02:22:32.549739Z"
+    },
+    {
+      "actionId": "ACT-EDM-C3FB963F5FC5",
+      "entityId": "",
+      "brand": "Mova",
+      "brandRole": "competitor",
+      "country": "美国",
+      "countryCode": "US",
+      "siteId": "edm-private",
+      "channel": "edm",
+      "actionType": "email_campaign",
+      "stage": "promotion",
+      "discoveredAt": "2026-11-26T02:04:04.062Z",
+      "publishDate": "2026-11-25T19:03:10.000Z",
+      "title": "MOVA 美国黑五结束提醒：邮件标示活动至11月30日",
+      "summary": "11月25日邮件提醒黑五即将结束，主视觉标示11月19日至30日。三款LiDAX割草机价格与1美元车库加购沿用已收录优惠，本次仅记录截止提醒，不重复计为降价。",
+      "confidence": "review_confirmed",
+      "confidenceScore": null,
+      "sourceUrls": [],
+      "evidenceRefs": [
+        {
+          "sourceId": "edm-private",
+          "access": "private"
+        }
+      ],
+      "reviewStatus": "approved",
+      "reviewedAt": "2026-11-26T02:06:00.407Z",
+      "detailRef": "./data/edm-details/EDM-C3FB963F5FC5.json"
     },
     {
       "changeType": "content_change",

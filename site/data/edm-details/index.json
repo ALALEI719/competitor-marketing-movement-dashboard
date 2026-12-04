@@ -329,6 +329,39 @@
       "subject": "🔥⏳A Little Reminder: Black Friday Is Almost Over",
       "summary": "11月25日邮件提醒黑五即将结束，主视觉标示11月19日至30日。三款LiDAX割草机价格与1美元车库加购沿用已收录优惠，本次仅记录截止提醒，不重复计为降价。",
       "detailRef": "./data/edm-details/EDM-C3FB963F5FC5.json"
+    },
+    {
+      "actionId": "ACT-EDM-731BA91E271F",
+      "recordId": "EDM-731BA91E271F",
+      "brand": "Dreame",
+      "brandRole": "competitor",
+      "country": "法国",
+      "sentAt": "2026-11-27T07:33:41.000Z",
+      "subject": "🔥 Black Friday, c’est aujourd’hui ! Jusqu’à 1 060 € de réduction",
+      "summary": "11月27日法国邮件将 A1 Pro 割草机器人列为 €599，划线 €1,099，标示减 €500；单品图片标示优惠至11月30日。此前10月30日同型号邮件为 €799，本条记录邮件宣传价，不推断实时官网售价或确切调价日。",
+      "detailRef": "./data/edm-details/EDM-731BA91E271F.json"
+    },
+    {
+      "actionId": "ACT-EDM-90E51D6FBC98",
+      "recordId": "EDM-90E51D6FBC98",
+      "brand": "Mova",
+      "brandRole": "competitor",
+      "country": "美国",
+      "sentAt": "2026-11-28T08:00:37.000Z",
+      "subject": "⏰72 Hours Left! Your Black Friday Last Call",
+      "summary": "11月28日美国邮件的 LiDAX Ultra 2000 AWD 割草机器人产品卡列 $1,799、划线 $2,299、减 $500，并展示加 $1 购 MMGM30 车库。活动主视觉写11月19日至30日。该 AWD 型号与已收录 $1,099 的 Ultra 2000 非 AWD 型号不同，不视为同 SKU 调价。",
+      "detailRef": "./data/edm-details/EDM-90E51D6FBC98.json"
+    },
+    {
+      "actionId": "ACT-EDM-D17918A24D5B",
+      "recordId": "EDM-D17918A24D5B",
+      "brand": "Mova",
+      "brandRole": "competitor",
+      "country": "美国",
+      "sentAt": "2026-11-30T08:01:15.000Z",
+      "subject": "🚨 Final 24 Hours! Black Friday Ends Soon",
+      "summary": "11月30日美国邮件将 LiDAX Ultra 1000 割草机器人列为 $799，划线 $1,299，减 $500，并展示加 $1 购 MMGM10 车库；主视觉写活动至11月30日。此前官网记录在11月18日至19日的保存区间曾为 $853，本条仅说明11月30日邮件宣传价，不能认定结算价或当天调价。",
+      "detailRef": "./data/edm-details/EDM-D17918A24D5B.json"
     }
   ]
 }

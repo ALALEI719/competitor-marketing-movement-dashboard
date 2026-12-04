@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-11-26T10:18:53.161Z",
+  "generatedAt": "2026-12-04T07:04:32.796Z",
   "entries": {
     "a3bcf7804ee70db1": {
       "url": "https://us.mammotion.com/",
@@ -8,16 +8,6 @@
       "brand": "Mammotion",
       "country": "美国",
       "captures": [
-        {
-          "capturedAt": "2026-09-21T09:26:43.214Z",
-          "reason": "baseline_homepage",
-          "sourceObservedAt": "baseline",
-          "title": "Robot Lawn Mowers & Robotic Pool Cleaners | Mammotion US",
-          "matchedTerm": "",
-          "viewportScreenshot": "data/evidence/screenshots/mammotion-us-a3bcf7804ee70db1-2026-09-21T09-26-43-214Z-viewport.jpg",
-          "keyRegionScreenshot": "",
-          "previousViewportScreenshot": ""
-        },
         {
           "capturedAt": "2026-09-28T08:48:36.974Z",
           "reason": "content_change",
@@ -57,6 +47,16 @@
           "viewportScreenshot": "data/evidence/screenshots/mammotion-us-a3bcf7804ee70db1-2026-11-25T02-30-53-586Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": "data/evidence/screenshots/mammotion-us-a3bcf7804ee70db1-2026-11-09T09-59-46-340Z-viewport.jpg"
+        },
+        {
+          "capturedAt": "2026-12-04T07:01:46.534Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:31:58.297Z",
+          "title": "Robot Lawn Mowers & Robotic Pool Cleaners | Mammotion US",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/mammotion-us-a3bcf7804ee70db1-2026-12-04T07-01-46-534Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/mammotion-us-a3bcf7804ee70db1-2026-11-25T02-30-53-586Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -67,16 +67,6 @@
       "brand": "Mammotion",
       "country": "德国",
       "captures": [
-        {
-          "capturedAt": "2026-09-21T09:26:53.285Z",
-          "reason": "baseline_homepage",
-          "sourceObservedAt": "baseline",
-          "title": "Mähroboter & Poolroboter für Garten und Pool | Mammotion DE",
-          "matchedTerm": "",
-          "viewportScreenshot": "data/evidence/screenshots/mammotion-de-af416e59d4744994-2026-09-21T09-26-53-285Z-viewport.jpg",
-          "keyRegionScreenshot": "",
-          "previousViewportScreenshot": ""
-        },
         {
           "capturedAt": "2026-10-12T09:27:34.526Z",
           "reason": "content_change",
@@ -116,6 +106,16 @@
           "viewportScreenshot": "data/evidence/screenshots/mammotion-de-af416e59d4744994-2026-11-19T10-51-55-461Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": "data/evidence/screenshots/mammotion-de-af416e59d4744994-2026-11-18T10-48-20-355Z-viewport.jpg"
+        },
+        {
+          "capturedAt": "2026-12-04T07:00:55.212Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:32:02.836Z",
+          "title": "Mähroboter & Poolroboter für Garten und Pool | Mammotion DE",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/mammotion-de-af416e59d4744994-2026-12-04T07-00-55-212Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/mammotion-de-af416e59d4744994-2026-11-19T10-51-55-461Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -2098,6 +2098,16 @@
           "viewportScreenshot": "data/evidence/screenshots/mammotion-de-fd3b8de65fb26233-2026-11-18T10-48-35-978Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": ""
+        },
+        {
+          "capturedAt": "2026-12-04T07:01:02.394Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:32:02.836Z",
+          "title": "Mammotion LUBA 2 AWD Mähroboter | Mammotion DE",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/mammotion-de-fd3b8de65fb26233-2026-12-04T07-01-02-394Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/mammotion-de-fd3b8de65fb26233-2026-11-18T10-48-35-978Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -2117,6 +2127,16 @@
           "viewportScreenshot": "data/evidence/screenshots/dreame-us-f5712794e0081f62-2026-11-19T10-49-10-953Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": ""
+        },
+        {
+          "capturedAt": "2026-12-04T06:56:04.977Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:35:42.825Z",
+          "title": "Robot Lawn Mowers – Dreame Yard Care",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/dreame-us-f5712794e0081f62-2026-12-04T06-56-04-977Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/dreame-us-f5712794e0081f62-2026-11-19T10-49-10-953Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -2136,6 +2156,16 @@
           "viewportScreenshot": "data/evidence/screenshots/dreame-us-01e168cbbee9948f-2026-11-19T10-49-16-122Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": ""
+        },
+        {
+          "capturedAt": "2026-12-04T06:56:10.076Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:35:42.825Z",
+          "title": "Dreame A3 AWD Pro Robot Lawn Mower – Dreame Yard Care",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/dreame-us-01e168cbbee9948f-2026-12-04T06-56-10-076Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/dreame-us-01e168cbbee9948f-2026-11-19T10-49-16-122Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -2203,6 +2233,16 @@
           "viewportScreenshot": "data/evidence/screenshots/dreame-us-513df35e44e69446-2026-11-19T10-49-34-339Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": ""
+        },
+        {
+          "capturedAt": "2026-12-04T06:56:54.507Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:35:42.825Z",
+          "title": "Best Robot Lawn Mower Without Perimeter Wire – Dreame Yard Care",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/dreame-us-513df35e44e69446-2026-12-04T06-56-54-507Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/dreame-us-513df35e44e69446-2026-11-19T10-49-34-339Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -2232,6 +2272,16 @@
           "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-8d0701296ae2fe9e-2026-11-25T10-42-28-819Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-8d0701296ae2fe9e-2026-11-19T10-49-38-698Z-viewport.jpg"
+        },
+        {
+          "capturedAt": "2026-12-04T06:57:19.336Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:34:01.342Z",
+          "title": "Shop Robotic Lawn Mowers (ECOVACS GOAT) - ECOVACS US",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-8d0701296ae2fe9e-2026-12-04T06-57-19-336Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-8d0701296ae2fe9e-2026-11-25T10-42-28-819Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -2261,6 +2311,16 @@
           "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-b269a931d85cdc1a-2026-11-25T10-42-32-966Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-b269a931d85cdc1a-2026-11-19T10-49-42-828Z-viewport.jpg"
+        },
+        {
+          "capturedAt": "2026-12-04T06:57:23.593Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:34:01.342Z",
+          "title": "GOAT A2000 LiDAR PRO Robot Lawn Mower + Blade Kit*2 Sets - ECOVACS US",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-b269a931d85cdc1a-2026-12-04T06-57-23-593Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-b269a931d85cdc1a-2026-11-25T10-42-32-966Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -2290,6 +2350,16 @@
           "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-2fc983c2720ae130-2026-11-25T10-42-36-777Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-2fc983c2720ae130-2026-11-19T10-49-46-762Z-viewport.jpg"
+        },
+        {
+          "capturedAt": "2026-12-04T06:57:27.900Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:34:01.342Z",
+          "title": "GOAT A2000 LiDAR PRO Robot Lawn Mower + Garage - ECOVACS US",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-2fc983c2720ae130-2026-12-04T06-57-27-900Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-2fc983c2720ae130-2026-11-25T10-42-36-777Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -2319,6 +2389,16 @@
           "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-88dfda5c49888092-2026-11-25T10-42-40-407Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-88dfda5c49888092-2026-11-19T10-49-50-724Z-viewport.jpg"
+        },
+        {
+          "capturedAt": "2026-12-04T06:57:32.257Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:34:01.342Z",
+          "title": "GOAT A2000 LiDAR PRO Robot Lawn Mower + Garage + Blade Kit*2 Sets - ECOVACS US",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-88dfda5c49888092-2026-12-04T06-57-32-257Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-88dfda5c49888092-2026-11-25T10-42-40-407Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -2348,6 +2428,16 @@
           "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-d855440e2ef79fd3-2026-11-25T10-42-44-210Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-d855440e2ef79fd3-2026-11-19T10-49-54-736Z-viewport.jpg"
+        },
+        {
+          "capturedAt": "2026-12-04T06:57:36.508Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:34:01.342Z",
+          "title": "Official Exclusive - GOAT A3000 LiDAR PRO + Blade Kit*2 Sets - ECOVACS US",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-d855440e2ef79fd3-2026-12-04T06-57-36-508Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-d855440e2ef79fd3-2026-11-25T10-42-44-210Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -2377,6 +2467,16 @@
           "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-9e79b52c47d0e402-2026-11-25T10-42-47-750Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-9e79b52c47d0e402-2026-11-19T10-49-58-717Z-viewport.jpg"
+        },
+        {
+          "capturedAt": "2026-12-04T06:57:40.792Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:34:01.342Z",
+          "title": "Official Exclusive - GOAT A3000 LiDAR PRO Package - ECOVACS US",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-9e79b52c47d0e402-2026-12-04T06-57-40-792Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-9e79b52c47d0e402-2026-11-25T10-42-47-750Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -2406,6 +2506,16 @@
           "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-b4cab8cdd51b10fc-2026-11-25T10-42-51-325Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-b4cab8cdd51b10fc-2026-11-19T10-50-02-595Z-viewport.jpg"
+        },
+        {
+          "capturedAt": "2026-12-04T06:57:45.134Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:34:01.342Z",
+          "title": "Official Exclusive - GOAT O1000 LiDAR PRO + Blade Kit*2 Sets - ECOVACS US",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-b4cab8cdd51b10fc-2026-12-04T06-57-45-134Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-b4cab8cdd51b10fc-2026-11-25T10-42-51-325Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -2435,6 +2545,16 @@
           "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-217654cb52f1ab5d-2026-11-25T10-42-54-994Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-217654cb52f1ab5d-2026-11-19T10-50-06-430Z-viewport.jpg"
+        },
+        {
+          "capturedAt": "2026-12-04T06:57:49.285Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:34:01.342Z",
+          "title": "GOAT O1000 LiDAR PRO Robot Lawn Mower + Garage + Blade Kit*2 Sets - ECOVACS US",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-217654cb52f1ab5d-2026-12-04T06-57-49-285Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-217654cb52f1ab5d-2026-11-25T10-42-54-994Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -2464,6 +2584,16 @@
           "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-0b8f7e0e8a6ede96-2026-11-25T10-42-58-665Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-0b8f7e0e8a6ede96-2026-11-19T10-50-10-384Z-viewport.jpg"
+        },
+        {
+          "capturedAt": "2026-12-04T06:57:53.517Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:34:01.342Z",
+          "title": "Official Exclusive - ECOVACS GOAT O1000 RTK Care Kit + Wall Mount - ECOVACS US",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-0b8f7e0e8a6ede96-2026-12-04T06-57-53-517Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-0b8f7e0e8a6ede96-2026-11-25T10-42-58-665Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -2493,6 +2623,16 @@
           "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-0c775ad511c19d32-2026-11-25T10-43-02-298Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-0c775ad511c19d32-2026-11-19T10-50-14-227Z-viewport.jpg"
+        },
+        {
+          "capturedAt": "2026-12-04T06:57:57.694Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:34:01.342Z",
+          "title": "GOAT A2000 LiDAR PRO Robot Lawn Mower - ECOVACS US",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-0c775ad511c19d32-2026-12-04T06-57-57-694Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-0c775ad511c19d32-2026-11-25T10-43-02-298Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -2522,6 +2662,16 @@
           "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-5b47ffdf66c7315a-2026-11-25T10-43-09-716Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-5b47ffdf66c7315a-2026-11-19T10-50-18-563Z-viewport.jpg"
+        },
+        {
+          "capturedAt": "2026-12-04T06:58:02.137Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:34:01.342Z",
+          "title": "GOAT A3000 LiDAR Robot Lawn Mower (3/4 Acre, High-Performance, Edge Cutting) - ECOVACS US",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-5b47ffdf66c7315a-2026-12-04T06-58-02-137Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-5b47ffdf66c7315a-2026-11-25T10-43-09-716Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -2551,6 +2701,16 @@
           "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-61bab63ee7651688-2026-11-25T10-43-13-174Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-61bab63ee7651688-2026-11-19T10-50-22-389Z-viewport.jpg"
+        },
+        {
+          "capturedAt": "2026-12-04T06:58:06.232Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:34:01.342Z",
+          "title": "GOAT A3000 LiDAR PRO Robot Lawn Mower (360° LiDAR Navigation, Trimmer Mowing, TrueEdge Precision) - ECOVACS US",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-61bab63ee7651688-2026-12-04T06-58-06-232Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-61bab63ee7651688-2026-11-25T10-43-13-174Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -2580,6 +2740,16 @@
           "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-b6a471ac2cd99294-2026-11-25T10-43-20-295Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-b6a471ac2cd99294-2026-11-19T10-50-26-571Z-viewport.jpg"
+        },
+        {
+          "capturedAt": "2026-12-04T06:58:10.546Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:34:01.342Z",
+          "title": "GOAT O1000 LiDAR PRO Robot Lawn Mower - ECOVACS US",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-b6a471ac2cd99294-2026-12-04T06-58-10-546Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-b6a471ac2cd99294-2026-11-25T10-43-20-295Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -2609,6 +2779,16 @@
           "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-8e7b3561366336f2-2026-11-25T10-43-24-105Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-8e7b3561366336f2-2026-11-19T10-50-30-685Z-viewport.jpg"
+        },
+        {
+          "capturedAt": "2026-12-04T06:58:14.917Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:34:01.342Z",
+          "title": "GOAT O1000 RTK Care Kit (45% Slope Climbing,Narrow Path Navigation) - ECOVACS US",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/ecovacs-us-8e7b3561366336f2-2026-12-04T06-58-14-917Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/ecovacs-us-8e7b3561366336f2-2026-11-25T10-43-24-105Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -2648,6 +2828,16 @@
           "viewportScreenshot": "data/evidence/screenshots/mova-fr-e37c4a07dd208544-2026-11-26T02-19-37-330Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": "data/evidence/screenshots/mova-fr-e37c4a07dd208544-2026-11-25T02-27-57-400Z-viewport.jpg"
+        },
+        {
+          "capturedAt": "2026-12-04T06:58:19.426Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:33:19.649Z",
+          "title": "LiDAX Ultra Série Robot tondeuse sans fil périphérique | MOVA France",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/mova-fr-e37c4a07dd208544-2026-12-04T06-58-19-426Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/mova-fr-e37c4a07dd208544-2026-11-26T02-19-37-330Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -3153,6 +3343,16 @@
           "viewportScreenshot": "data/evidence/screenshots/mova-fr-26cb139866e2ee79-2026-11-22T10-24-17-054Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": ""
+        },
+        {
+          "capturedAt": "2026-12-04T07:01:57.871Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-11-27T02:10:45.672Z",
+          "title": "Cadeau exclusif pour la série LiDAX Ultra AWD | MOVA France",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/mova-fr-26cb139866e2ee79-2026-12-04T07-01-57-871Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/mova-fr-26cb139866e2ee79-2026-11-22T10-24-17-054Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -3172,6 +3372,16 @@
           "viewportScreenshot": "data/evidence/screenshots/mova-fr-44d651581481647f-2026-11-22T10-24-24-720Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": ""
+        },
+        {
+          "capturedAt": "2026-12-04T06:58:33.130Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-11-27T02:10:45.672Z",
+          "title": "Disque de coupe avec 6 lames pour robot tondeuse MOVA | MOVA France",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/mova-fr-44d651581481647f-2026-12-04T06-58-33-130Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/mova-fr-44d651581481647f-2026-11-22T10-24-24-720Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -3278,6 +3488,16 @@
           "viewportScreenshot": "data/evidence/screenshots/mova-de-e0e609295d565379-2026-11-22T10-24-48-358Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": ""
+        },
+        {
+          "capturedAt": "2026-12-04T06:59:15.481Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:32:39.395Z",
+          "title": "MOVA 600 Roboter-Rasenmäher Frühjahrs-Spezial | MOVA Deutschland",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/mova-de-e0e609295d565379-2026-12-04T06-59-15-481Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/mova-de-e0e609295d565379-2026-11-22T10-24-48-358Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -3829,6 +4049,16 @@
           "viewportScreenshot": "data/evidence/screenshots/mammotion-fr-dabcc1f06866de82-2026-11-25T10-43-36-684Z-viewport.jpg",
           "keyRegionScreenshot": "",
           "previousViewportScreenshot": ""
+        },
+        {
+          "capturedAt": "2026-12-04T06:59:50.668Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-11-27T02:09:32.174Z",
+          "title": "LUBA 2 AWD | Robot Tondeuse Sans Fil Périphérique Mammotion",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/mammotion-fr-dabcc1f06866de82-2026-12-04T06-59-50-668Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": "data/evidence/screenshots/mammotion-fr-dabcc1f06866de82-2026-11-25T10-43-36-684Z-viewport.jpg"
         }
       ],
       "entityId": ""
@@ -4060,6 +4290,443 @@
         }
       ],
       "entityId": "EUF-UNKNOWN-479E373F"
+    },
+    "bfce248abf3b6e57": {
+      "url": "https://www.eufy.com/eu-fr/products/t2801ga1",
+      "siteId": "eufy-fr",
+      "brand": "Eufy",
+      "country": "法国",
+      "captures": [
+        {
+          "capturedAt": "2026-12-04T06:55:51.326Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:37:41.497Z",
+          "title": "eufy Robot tondeuse E18 | Sans câble, sans RTK, sans problème de signal - eufy France",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/eufy-fr-bfce248abf3b6e57-2026-12-04T06-55-51-326Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": ""
+        }
+      ],
+      "entityId": ""
+    },
+    "cefbfa6fcdb2b7b7": {
+      "url": "https://www.anker.com/de/products/t2801ga1",
+      "siteId": "eufy-de-anker",
+      "brand": "Eufy",
+      "country": "德国",
+      "captures": [
+        {
+          "capturedAt": "2026-12-04T06:55:59.539Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:36:13.503Z",
+          "title": "eufy Mähroboter E18 | KI-Navigation, ohne Kabel",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/eufy-de-anker-cefbfa6fcdb2b7b7-2026-12-04T06-55-59-539Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": ""
+        }
+      ],
+      "entityId": ""
+    },
+    "5e5a7e4debfd19a0": {
+      "url": "https://yardcare.dreametech.com/collections/lidar-robot-mower",
+      "siteId": "dreame-us",
+      "brand": "Dreame",
+      "country": "美国",
+      "captures": [
+        {
+          "capturedAt": "2026-12-04T06:56:16.491Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:35:42.825Z",
+          "title": "LiDAR Robot Mower – Dreame Yard Care",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/dreame-us-5e5a7e4debfd19a0-2026-12-04T06-56-16-491Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": ""
+        }
+      ],
+      "entityId": ""
+    },
+    "b717d4d6ba11d70e": {
+      "url": "https://yardcare.dreametech.com/collections/obstacle-avoidance-robot-mower",
+      "siteId": "dreame-us",
+      "brand": "Dreame",
+      "country": "美国",
+      "captures": [
+        {
+          "capturedAt": "2026-12-04T06:56:21.625Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:35:42.825Z",
+          "title": "Robot Mowers With Obstacle Avoidance – Dreame Yard Care",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/dreame-us-b717d4d6ba11d70e-2026-12-04T06-56-21-625Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": ""
+        }
+      ],
+      "entityId": ""
+    },
+    "0fecaa0a9066503b": {
+      "url": "https://yardcare.dreametech.com/collections/robot-lawn-mower-1-acre",
+      "siteId": "dreame-us",
+      "brand": "Dreame",
+      "country": "美国",
+      "captures": [
+        {
+          "capturedAt": "2026-12-04T06:56:26.479Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:35:42.825Z",
+          "title": "Robot Mower 1 Acre: Wire-Free Coverage – Dreame Yard Care",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/dreame-us-0fecaa0a9066503b-2026-12-04T06-56-26-479Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": ""
+        }
+      ],
+      "entityId": ""
+    },
+    "412dd45153c10baf": {
+      "url": "https://yardcare.dreametech.com/collections/robot-lawn-mower-a3-awd-pro-series",
+      "siteId": "dreame-us",
+      "brand": "Dreame",
+      "country": "美国",
+      "captures": [
+        {
+          "capturedAt": "2026-12-04T06:56:31.366Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:35:42.825Z",
+          "title": "Robot Lawn Mower: A3 AWD Pro Series – Dreame Yard Care",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/dreame-us-412dd45153c10baf-2026-12-04T06-56-31-366Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": ""
+        }
+      ],
+      "entityId": ""
+    },
+    "ea6d622352beeb2e": {
+      "url": "https://yardcare.dreametech.com/collections/robot-lawn-mower-a3-awd-series",
+      "siteId": "dreame-us",
+      "brand": "Dreame",
+      "country": "美国",
+      "captures": [
+        {
+          "capturedAt": "2026-12-04T06:56:35.845Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:35:42.825Z",
+          "title": "Robot Lawn Mower: A3 AWD Series – Dreame Yard Care",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/dreame-us-ea6d622352beeb2e-2026-12-04T06-56-35-845Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": ""
+        }
+      ],
+      "entityId": ""
+    },
+    "77b9c74d0e14ce3e": {
+      "url": "https://yardcare.dreametech.com/collections/robot-lawn-mower-for-hills",
+      "siteId": "dreame-us",
+      "brand": "Dreame",
+      "country": "美国",
+      "captures": [
+        {
+          "capturedAt": "2026-12-04T06:56:40.097Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:35:42.825Z",
+          "title": "Best Robot Lawn Mowers for Hills & Steep Slopes – Dreame Yard Care",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/dreame-us-77b9c74d0e14ce3e-2026-12-04T06-56-40-097Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": ""
+        }
+      ],
+      "entityId": ""
+    },
+    "0b1c0780fc9bfbef": {
+      "url": "https://yardcare.dreametech.com/collections/robot-lawn-mower-half-acre",
+      "siteId": "dreame-us",
+      "brand": "Dreame",
+      "country": "美国",
+      "captures": [
+        {
+          "capturedAt": "2026-12-04T06:56:44.946Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:35:42.825Z",
+          "title": "Robot Lawn Mowers for a Half Acre – Dreame Yard Care",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/dreame-us-0b1c0780fc9bfbef-2026-12-04T06-56-44-946Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": ""
+        }
+      ],
+      "entityId": ""
+    },
+    "9a87adfe3154381d": {
+      "url": "https://yardcare.dreametech.com/collections/robot-mowers-for-large-lawns",
+      "siteId": "dreame-us",
+      "brand": "Dreame",
+      "country": "美国",
+      "captures": [
+        {
+          "capturedAt": "2026-12-04T06:56:49.796Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:35:42.825Z",
+          "title": "Robot Mowers for Large Lawn – Dreame Yard Care",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/dreame-us-9a87adfe3154381d-2026-12-04T06-56-49-796Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": ""
+        }
+      ],
+      "entityId": ""
+    },
+    "540197838f017483": {
+      "url": "https://de.dreametech.com/products/dreame-roboticmower-a1-pro",
+      "siteId": "dreame-de",
+      "brand": "Dreame",
+      "country": "德国",
+      "captures": [
+        {
+          "capturedAt": "2026-12-04T06:56:59.311Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-11-27T02:11:57.675Z",
+          "title": "Dreame föhn mit diffusor – Dreame roboticmower a1 pro entdecken – Dreame Germany",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/dreame-de-540197838f017483-2026-12-04T06-56-59-311Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": ""
+        }
+      ],
+      "entityId": ""
+    },
+    "e0c049975cca5f98": {
+      "url": "https://de.mova.tech/products/lidax-ultra-awd-maehroboter",
+      "siteId": "mova-de",
+      "brand": "Mova",
+      "country": "德国",
+      "captures": [
+        {
+          "capturedAt": "2026-12-04T06:58:39.986Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:32:39.395Z",
+          "title": "LiDAX Ultra AWD Mähroboter – Allrad trifft intelligente Präzision | MOVA Deutschland",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/mova-de-e0c049975cca5f98-2026-12-04T06-58-39-986Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": ""
+        }
+      ],
+      "entityId": ""
+    },
+    "9edb3ef1b227d713": {
+      "url": "https://de.mova.tech/products/mahrobotergarage-a1pro-a3-awd-pro-3500-a3-awd-pro-5000",
+      "siteId": "mova-de",
+      "brand": "Mova",
+      "country": "德国",
+      "captures": [
+        {
+          "capturedAt": "2026-12-04T06:58:55.653Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:32:39.395Z",
+          "title": "Mährobotergarage A1Pro/A3 AWD Pro 3500/A3 AWD Pro 5000",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/mova-de-9edb3ef1b227d713-2026-12-04T06-58-55-653Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": ""
+        }
+      ],
+      "entityId": ""
+    },
+    "64ade8054fb60078": {
+      "url": "https://de.mova.tech/products/mova-3a-ladestation-fur-lidax-ultra-800-1200-1600",
+      "siteId": "mova-de",
+      "brand": "Mova",
+      "country": "德国",
+      "captures": [
+        {
+          "capturedAt": "2026-12-04T06:59:01.959Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:32:39.395Z",
+          "title": "MOVA 3A-Ladestation für LiDAX Ultra 800/1200/1600",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/mova-de-64ade8054fb60078-2026-12-04T06-59-01-959Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": ""
+        }
+      ],
+      "entityId": ""
+    },
+    "677608118ccc92cb": {
+      "url": "https://de.mova.tech/products/mova-3a-ladestation-fur-mova-viax-250",
+      "siteId": "mova-de",
+      "brand": "Mova",
+      "country": "德国",
+      "captures": [
+        {
+          "capturedAt": "2026-12-04T06:59:08.480Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:32:39.395Z",
+          "title": "MOVA 3A Ladestation für MOVA Viax 250",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/mova-de-677608118ccc92cb-2026-12-04T06-59-08-480Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": ""
+        }
+      ],
+      "entityId": ""
+    },
+    "ccfbab08a0533a12": {
+      "url": "https://fr.mammotion.com/collections/luba-4-awd",
+      "siteId": "mammotion-fr",
+      "brand": "Mammotion",
+      "country": "法国",
+      "captures": [
+        {
+          "capturedAt": "2026-12-04T06:59:26.218Z",
+          "reason": "new_page",
+          "sourceObservedAt": "2026-12-04T06:32:12.974Z",
+          "title": "LUBA 4 AWD",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/mammotion-fr-ccfbab08a0533a12-2026-12-04T06-59-26-218Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": ""
+        }
+      ],
+      "entityId": ""
+    },
+    "9659b6f2084c723c": {
+      "url": "https://fr.mammotion.com/collections/luba-mini-2x-awd",
+      "siteId": "mammotion-fr",
+      "brand": "Mammotion",
+      "country": "法国",
+      "captures": [
+        {
+          "capturedAt": "2026-12-04T06:59:31.496Z",
+          "reason": "new_page",
+          "sourceObservedAt": "2026-12-04T06:32:12.974Z",
+          "title": "LUBA mini 2X AWD",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/mammotion-fr-9659b6f2084c723c-2026-12-04T06-59-31-496Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": ""
+        }
+      ],
+      "entityId": ""
+    },
+    "21f81a28685056e8": {
+      "url": "https://fr.mammotion.com/products/kit-dentretien-du-robot-tondeuse",
+      "siteId": "mammotion-fr",
+      "brand": "Mammotion",
+      "country": "法国",
+      "captures": [
+        {
+          "capturedAt": "2026-12-04T06:59:37.023Z",
+          "reason": "product_candidate:MAM-UNKNOWN-9CDB8FA3",
+          "sourceObservedAt": "2026-12-04T06:32:12.974Z",
+          "title": "Kit d'entretien du robot tondeuse丨Mammotion FR",
+          "matchedTerm": "en savoir plus",
+          "viewportScreenshot": "data/evidence/screenshots/mammotion-fr-21f81a28685056e8-2026-12-04T06-59-37-023Z-viewport.jpg",
+          "keyRegionScreenshot": "data/evidence/screenshots/mammotion-fr-21f81a28685056e8-2026-12-04T06-59-37-023Z-key.jpg",
+          "previousViewportScreenshot": ""
+        }
+      ],
+      "entityId": "MAM-UNKNOWN-9CDB8FA3"
+    },
+    "a2c64de1c7b77039": {
+      "url": "https://fr.mammotion.com/blogs/news/robot-tondeuse-4x4-pour-terrain-en-pente",
+      "siteId": "mammotion-fr",
+      "brand": "Mammotion",
+      "country": "法国",
+      "captures": [
+        {
+          "capturedAt": "2026-12-04T06:59:44.697Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-12-04T06:32:12.974Z",
+          "title": "Robot tondeuse 4x4 pour terrain en pente : traction AWD",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/mammotion-fr-a2c64de1c7b77039-2026-12-04T06-59-44-697Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": ""
+        }
+      ],
+      "entityId": ""
+    },
+    "01fd66f482f7b939": {
+      "url": "https://de.mammotion.com/products/mammotion-crossbody-tasche",
+      "siteId": "mammotion-de",
+      "brand": "Mammotion",
+      "country": "德国",
+      "captures": [
+        {
+          "capturedAt": "2026-12-04T07:00:33.579Z",
+          "reason": "product_candidate:MAM-UNKNOWN-61DF6B4E",
+          "sourceObservedAt": "2026-12-04T06:32:02.836Z",
+          "title": "MAMMOTION Crossbody-Tasche | Mammotion DE",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/mammotion-de-01fd66f482f7b939-2026-12-04T07-00-33-579Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": ""
+        }
+      ],
+      "entityId": "MAM-UNKNOWN-61DF6B4E"
+    },
+    "0825e05679d5ce28": {
+      "url": "https://de.mammotion.com/products/mammotion-faltbarer-reisebecher",
+      "siteId": "mammotion-de",
+      "brand": "Mammotion",
+      "country": "德国",
+      "captures": [
+        {
+          "capturedAt": "2026-12-04T07:00:40.739Z",
+          "reason": "product_candidate:MAM-UNKNOWN-F2BA0554",
+          "sourceObservedAt": "2026-12-04T06:32:02.836Z",
+          "title": "MAMMOTION Faltbarer Reisebecher | Mammotion DE",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/mammotion-de-0825e05679d5ce28-2026-12-04T07-00-40-739Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": ""
+        }
+      ],
+      "entityId": "MAM-UNKNOWN-F2BA0554"
+    },
+    "2a63f1218658ff70": {
+      "url": "https://de.mammotion.com/products/mammotion-reinigungsset-fur-mahroboter",
+      "siteId": "mammotion-de",
+      "brand": "Mammotion",
+      "country": "德国",
+      "captures": [
+        {
+          "capturedAt": "2026-12-04T07:00:48.009Z",
+          "reason": "product_candidate:MAM-UNKNOWN-E09AB15A",
+          "sourceObservedAt": "2026-12-04T06:32:02.836Z",
+          "title": "MAMMOTION Reinigungsset für Mähroboter | Mammotion DE",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/mammotion-de-2a63f1218658ff70-2026-12-04T07-00-48-009Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": ""
+        }
+      ],
+      "entityId": "MAM-UNKNOWN-E09AB15A"
+    },
+    "532392e2b992ff4a": {
+      "url": "https://www.anker.com/de/products/bundle-t280b3a1-1-t292a311-1-t292e041-1-t290v011-1",
+      "siteId": "eufy-de-anker",
+      "brand": "Eufy",
+      "country": "德国",
+      "captures": [
+        {
+          "capturedAt": "2026-12-04T07:01:52.990Z",
+          "reason": "content_change",
+          "sourceObservedAt": "2026-11-27T02:12:28.208Z",
+          "title": "eufy C15 Mähroboter 500m² | Ohne Begrenzungskabel & TrueVision KI",
+          "matchedTerm": "",
+          "viewportScreenshot": "data/evidence/screenshots/eufy-de-anker-532392e2b992ff4a-2026-12-04T07-01-52-990Z-viewport.jpg",
+          "keyRegionScreenshot": "",
+          "previousViewportScreenshot": ""
+        }
+      ],
+      "entityId": ""
     }
   }
 }

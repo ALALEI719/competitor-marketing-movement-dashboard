@@ -1,0 +1,277 @@
+{
+  "schemaVersion": "1.0",
+  "recordId": "EDM-731BA91E271F",
+  "actionId": "ACT-EDM-731BA91E271F",
+  "brand": "Dreame",
+  "brandRole": "competitor",
+  "country": "法国",
+  "sentAt": "2026-11-27T07:33:41.000Z",
+  "subject": "🔥 Black Friday, c’est aujourd’hui ! Jusqu’à 1 060 € de réduction",
+  "contentSummary": "11月27日法国邮件将 A1 Pro 割草机器人列为 €599，划线 €1,099，标示减 €500；单品图片标示优惠至11月30日。此前10月30日同型号邮件为 €799，本条记录邮件宣传价，不推断实时官网售价或确切调价日。",
+  "bodyParagraphs": [
+    "11月27日黑五邮件的 A1 Pro 产品卡标示 €599、划线 €1,099、减 €500，活动日期为11月16日至30日。",
+    "对照已收录10月30日法国 EDM 同型号 €799，本封出现较低邮件宣传价；不能据此单独认定网站结算价或价格变更发生在11月27日。",
+    "邮件为跨品类黑五广告，其他家电、扫地机器人与泳池机器人图不作为本次割草机动作。"
+  ],
+  "images": [
+    {
+      "index": 0,
+      "src": "./data/edm-assets/EDM-731BA91E271F/image-01.png",
+      "description": "黑五主视觉，活动至11月30日，含割草机器人小图"
+    },
+    {
+      "index": 1,
+      "src": "./data/edm-assets/EDM-731BA91E271F/image-02.png",
+      "description": "闪购宣传图"
+    },
+    {
+      "index": 2,
+      "src": "./data/edm-assets/EDM-731BA91E271F/image-03.png",
+      "description": "更多优惠按钮图"
+    },
+    {
+      "index": 3,
+      "src": "./data/edm-assets/EDM-731BA91E271F/image-04.png",
+      "description": "畅销品标题图"
+    },
+    {
+      "index": 4,
+      "src": "./data/edm-assets/EDM-731BA91E271F/image-05.png",
+      "description": "Matrix10 Ultra 扫地机器人产品卡"
+    },
+    {
+      "index": 5,
+      "src": "./data/edm-assets/EDM-731BA91E271F/image-06.png",
+      "description": "T16 Pro Heat 洗地机产品卡"
+    },
+    {
+      "index": 6,
+      "src": "./data/edm-assets/EDM-731BA91E271F/image-07.png",
+      "description": "A1 Pro 割草机器人产品卡，€599，划线 €1,099，减 €500，11月16日至30日，€1 车库加购"
+    },
+    {
+      "index": 7,
+      "src": "./data/edm-assets/EDM-731BA91E271F/image-08.png",
+      "description": "TP20 空气净化器产品卡"
+    },
+    {
+      "index": 8,
+      "src": "./data/edm-assets/EDM-731BA91E271F/image-09.png",
+      "description": "跨品类优惠标题"
+    },
+    {
+      "index": 9,
+      "src": "./data/edm-assets/EDM-731BA91E271F/image-10.png",
+      "description": "扫地机器人分类图"
+    },
+    {
+      "index": 10,
+      "src": "./data/edm-assets/EDM-731BA91E271F/image-11.png",
+      "description": "洗地机分类图"
+    },
+    {
+      "index": 11,
+      "src": "./data/edm-assets/EDM-731BA91E271F/image-12.png",
+      "description": "吸尘器分类图"
+    },
+    {
+      "index": 12,
+      "src": "./data/edm-assets/EDM-731BA91E271F/image-13.png",
+      "description": "厨房小家电分类图"
+    },
+    {
+      "index": 13,
+      "src": "./data/edm-assets/EDM-731BA91E271F/image-14.png",
+      "description": "个人护理分类图"
+    },
+    {
+      "index": 14,
+      "src": "./data/edm-assets/EDM-731BA91E271F/image-15.png",
+      "description": "割草机器人分类图，未另列价格"
+    },
+    {
+      "index": 15,
+      "src": "./data/edm-assets/EDM-731BA91E271F/image-16.png",
+      "description": "泳池机器人分类图"
+    },
+    {
+      "index": 16,
+      "src": "./data/edm-assets/EDM-731BA91E271F/image-17.png",
+      "description": "大型家电分类图"
+    },
+    {
+      "index": 17,
+      "src": "./data/edm-assets/EDM-731BA91E271F/image-18.png",
+      "description": "吹风机分类图"
+    },
+    {
+      "index": 18,
+      "src": "./data/edm-assets/EDM-731BA91E271F/image-19.png",
+      "description": "空气处理分类图"
+    },
+    {
+      "index": 19,
+      "src": "./data/edm-assets/EDM-731BA91E271F/image-20.png",
+      "description": "结束提醒与保障说明"
+    },
+    {
+      "index": 25,
+      "src": "./data/edm-assets/EDM-731BA91E271F/image-26.png",
+      "description": "Pinterest 社交图标"
+    }
+  ],
+  "recipientDetailsIncluded": false,
+  "externalLinksIncluded": false,
+  "imageLayout": {
+    "type": "stack",
+    "children": [
+      {
+        "type": "image",
+        "index": 0
+      },
+      {
+        "type": "image",
+        "index": 1
+      },
+      {
+        "type": "image",
+        "index": 2
+      },
+      {
+        "type": "image",
+        "index": 3
+      },
+      {
+        "type": "row",
+        "widths": [
+          50,
+          50
+        ],
+        "children": [
+          {
+            "type": "image",
+            "index": 4
+          },
+          {
+            "type": "image",
+            "index": 5
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "widths": [
+          50,
+          50
+        ],
+        "children": [
+          {
+            "type": "image",
+            "index": 6
+          },
+          {
+            "type": "image",
+            "index": 7
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "index": 8
+      },
+      {
+        "type": "row",
+        "widths": [
+          50,
+          50
+        ],
+        "children": [
+          {
+            "type": "image",
+            "index": 9
+          },
+          {
+            "type": "image",
+            "index": 10
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "widths": [
+          50,
+          50
+        ],
+        "children": [
+          {
+            "type": "image",
+            "index": 11
+          },
+          {
+            "type": "image",
+            "index": 12
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "widths": [
+          50,
+          50
+        ],
+        "children": [
+          {
+            "type": "image",
+            "index": 13
+          },
+          {
+            "type": "image",
+            "index": 14
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "widths": [
+          50,
+          50
+        ],
+        "children": [
+          {
+            "type": "image",
+            "index": 15
+          },
+          {
+            "type": "image",
+            "index": 16
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "widths": [
+          50,
+          50
+        ],
+        "children": [
+          {
+            "type": "image",
+            "index": 17
+          },
+          {
+            "type": "image",
+            "index": 18
+          }
+        ]
+      },
+      {
+        "type": "image",
+        "index": 19
+      },
+      {
+        "type": "image",
+        "index": 25
+      }
+    ]
+  }
+}
